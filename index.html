@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Team Christine Lozada Operations Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;800&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: the founder's and team's operations page, read in two minutes
+   IDEA the daily program slipped under the cabin door: what needs you, what happens when
+   PICTURE per tab: the decision queue, the week grid, the people bars, the weekly charts
+   COLOUR white ground, ink #141824, red #d6001c for her asks, sea #0f6e8c for the team
+   TYPE Red Hat Display 800 + Red Hat Text
+   LAYOUT red header with the finding and tabs; cards in two or three columns, one on phones */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1118);--ink:light-dark(#141824,#eef1f6);--mut:light-dark(#5b6272,#9aa3b4);--line:light-dark(#e3e6ec,#252c3a);--pan:light-dark(#f5f7fa,#151b26);--red:light-dark(#d6001c,#ff4d63);--redt:light-dark(#fde8eb,#3a1218);--sea:light-dark(#0f6e8c,#5cc3e0);--seat:light-dark(#e3f2f7,#10303b);--ok:light-dark(#1d7a4a,#5fd39a);--okt:light-dark(#e4f4ea,#123222);--warn:light-dark(#a35b00,#f0b45a);--warnt:light-dark(#fdf1e0,#3a2a10)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Red Hat Display",system-ui,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
+h1{font-size:clamp(34px,6vw,68px);font-weight:800;text-wrap:balance;line-height:1.02;max-width:16ch}
+.weekline{margin:16px 0 0;max-width:72ch}
+.wk{display:inline-block;background:#fff;color:#a8001a;font:800 15px "Red Hat Display",sans-serif;padding:4px 12px;border-radius:99px}
+.weekline p{margin:8px 0 0;font-size:clamp(17px,1.8vw,20px);color:#fff;line-height:1.4}
+.hstats{display:flex;flex-wrap:wrap;gap:8px 22px;margin:16px 0 18px}
+.hstats div{color:#ffe3e6;font-size:14px}
+.hstats b{display:block;color:#fff;font:800 26px/1.1 "Red Hat Display",sans-serif}
+.pbk{display:grid;grid-template-columns:repeat(auto-fill,minmax(15em,1fr));gap:12px}
+.pb{display:block;text-decoration:none;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;min-height:44px}
+.pb:hover{border-color:var(--sea)}
+.pb b{display:block;font-size:16px}
+.pb small{display:block;color:var(--mut);font-size:13px;margin-top:2px}
+.pb em{font-style:normal;font-size:12px;font-weight:700;color:var(--sea)}
+.wf{display:grid;grid-template-columns:2.4em minmax(0,1fr);gap:2px 10px;padding:8px 0;border-top:1px solid var(--line)}
+.wf:first-child{border-top:0}
+.wf span{font:800 16px "Red Hat Display",sans-serif;color:var(--red)}
+.wf small{grid-column:2;color:var(--mut);font-size:13px}
+.wfgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 24px}
+@media(max-width:900px){.wfgrid{grid-template-columns:minmax(0,1fr)}}
+h2{font-size:21px;font-weight:800;margin-bottom:10px}
+a{color:inherit}
+.band{padding:clamp(20px,3vw,36px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{background:#d6001c;color:#fff;padding-bottom:0}
+.brand{font:600 14px "Red Hat Text",sans-serif;color:#ffd0d6;margin:0 0 6px}
+header p{margin:8px 0 16px;color:#ffe3e6;max-width:70ch}
+.tabs{display:flex;flex-wrap:wrap;gap:2px}
+.stt{font-size:12px;font-weight:700;padding:2px 8px;border-radius:99px;white-space:nowrap}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:2px 0}.stack td::before{content:attr(data-l)': ';color:var(--mut);font-size:12px}}
+.tabs button{flex:none;font:600 15px "Red Hat Text",sans-serif;color:#fff;background:transparent;border:0;padding:12px 15px;min-height:44px;border-radius:10px 10px 0 0;cursor:pointer}
+.tabs button:hover{background:#ffffff22}
+.tabs button[aria-selected=true]{background:var(--bg);color:var(--ink)}
+.tabs button:focus-visible{outline:3px solid #fff;outline-offset:-3px}
+.meta{font-size:13px;color:var(--mut);margin:0 0 14px}
+.grid{display:grid;gap:16px;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);align-items:start}
+.grid2{display:grid;gap:16px;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+.grid3{display:grid;gap:16px;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}
+.mt{margin-top:16px}
+@media(max-width:900px){.grid,.grid2,.grid3{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--pan);border:1px solid var(--line);border-radius:14px;padding:18px}
+.k{display:grid;grid-template-columns:repeat(auto-fit,minmax(8em,1fr));gap:12px;margin-bottom:16px}
+.k div{background:var(--pan);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.k strong{display:block;font:800 clamp(26px,3.2vw,36px)/1 "Red Hat Display",sans-serif;white-space:nowrap}
+.k span{font-size:13px;color:var(--mut)}
+.k .hot strong{color:var(--red)}
+.k em{display:block;font-style:normal;font-size:13px;font-weight:700;margin-top:2px}
+.up{color:var(--ok)}.dn{color:var(--red)}
+.q{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;padding:12px 0;border-top:1px solid var(--line)}
+.q:first-of-type{border-top:0}
+.pill{font-size:12px;font-weight:700;padding:2px 8px;border-radius:99px;white-space:nowrap;align-self:start;margin-top:2px}
+.High,.red{background:var(--redt);color:var(--red)}.Medium,.warn{background:var(--warnt);color:var(--warn)}.Low{background:var(--seat);color:var(--sea)}.ok{background:var(--okt);color:var(--ok)}
+.q b{font-weight:600}
+.q .act{grid-column:2;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--mut)}
+.q .act a,.lk{font-weight:700;color:var(--sea);text-decoration:none}
+.q .act a:hover,.lk:hover{text-decoration:underline}
+.late{color:var(--red);font-weight:700}
+details summary{cursor:pointer;font-weight:700;color:var(--sea);padding:10px 0;min-height:44px}
+.day{padding:10px 0;border-top:1px solid var(--line)}
+.day:first-of-type{border-top:0}
+.day h4{margin:0 0 4px;font:700 14px "Red Hat Text",sans-serif}
+.day.today h4{color:var(--red)}
+.ev{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:8px;font-size:15px;padding:3px 0}
+.ev .t{color:var(--mut);white-space:nowrap;font-size:14px}
+.ev small,.li small{display:block;color:var(--mut);font-size:13px}
+.live{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--red);margin-right:6px;vertical-align:1px}
+.who{display:grid;grid-template-columns:6.5em minmax(0,1fr) 3em;gap:12px;align-items:center;padding:9px 0 2px}
+.who em{font-style:normal;text-align:right;font-size:14px;color:var(--mut);font-variant-numeric:tabular-nums}
+.bar{height:14px;border-radius:7px;background:var(--line);overflow:hidden;display:flex}
+.bar i{display:block;height:100%}
+.leg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mut);margin-top:10px}
+.leg span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;background:var(--c);vertical-align:-1px}
+.li{padding:9px 0;border-top:1px solid var(--line);font-size:15px}
+.li:first-of-type{border-top:0}
+.li a{text-decoration:none;font-weight:600}
+.li a:hover{text-decoration:underline}
+.sbar{display:flex;height:28px;border-radius:8px;overflow:hidden;margin:6px 0 8px}
+.sbar i{display:grid;place-items:center;color:#fff;font:700 13px "Red Hat Text",sans-serif;font-style:normal}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;font-size:13px;color:var(--mut);font-weight:700;padding:8px 6px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cell{display:inline-grid;place-items:center;min-width:28px;height:28px;border-radius:7px;font-weight:700;font-size:13px;background:var(--seat);color:var(--sea)}
+.cell.z{background:transparent;color:var(--line)}
+.cols{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:6px;align-items:end;height:180px;padding-top:18px}
+.col{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;gap:2px}
+.col i{display:block;width:100%;max-width:34px;border-radius:5px 5px 0 0;background:var(--sea);position:relative}
+.col i.b{background:var(--red)}
+.col i.part{opacity:.45}
+.col i span{position:absolute;top:-17px;left:50%;transform:translateX(-50%);font:700 12px "Red Hat Text",sans-serif;color:var(--ink);font-style:normal;white-space:nowrap}
+.xl{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:6px;font-size:12px;color:var(--mut);text-align:center;margin-top:4px}
+.pair{display:flex;gap:2px;width:100%;justify-content:center;align-items:flex-end;height:100%}
+.pair i{max-width:16px}
+.hrow{display:grid;grid-template-columns:9em minmax(0,1fr) 3em;gap:10px;align-items:center;padding:5px 0;font-size:14px}
+.hrow em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.hb{height:12px;border-radius:6px;background:var(--sea)}
+.empty{font-size:14px;color:var(--mut);border:1px dashed var(--line);border-radius:10px;padding:12px;margin-top:8px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.filters button{font:600 14px "Red Hat Text",sans-serif;min-height:40px;padding:0 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 14px}
+.hd span{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px}
+.btn{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:8px;background:var(--sea);color:#fff!important;font-weight:700;font-size:14px;text-decoration:none}
+.btn:hover{filter:brightness(1.1)}
+.person h2{margin-bottom:2px}
+.person .role{font-size:13px;color:var(--mut);margin:0 0 10px}
+.mini{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.mini span{font-size:13px;font-weight:700;padding:3px 9px;border-radius:99px;background:var(--bg);border:1px solid var(--line)}
+.grp{font:700 13px "Red Hat Text",sans-serif;color:var(--mut);margin:10px 0 0}
+[hidden]{display:none!important}
+@media(max-width:600px){.hrow{grid-template-columns:7em minmax(0,1fr) 2.5em}.xl span:nth-child(even){visibility:hidden}}
+@media(prefers-reduced-motion:no-preference){.bar i,.sbar i{transition:width .5s ease}}
+</style></head><body>
+<header class="band"><div class="wrap">
+<h1>Team Christine Lozada Operations Dashboard</h1>
+<div class="weekline"><span class="wk" id="wklabel">Loading this week</span><p id="wkfocus"></p></div>
+<div class="hstats" id="hstats"></div>
+<nav class="tabs" role="tablist" id="tabs"></nav>
+</div></header>
+<main class="band"><div class="wrap">
+<p class="meta" id="meta"></p>
+
+<section data-v="today">
+ <div class="k" id="todayk"></div>
+ <div class="grid">
+  <div class="card"><div class="hd"><h2>Needs you</h2><span id="declinks"></span></div><p class="meta" style="margin:0 0 4px">Answer on the card, the team sees it there. "Open" goes straight to the thing to look at.</p><div id="dec"></div></div>
+  <div class="card"><h2>Next 7 days</h2><div id="cal"></div><p class="meta" style="margin:10px 0 0"><span class="live"></span>goes live</p></div>
+ </div>
+</section>
+
+<section data-v="week" hidden>
+ <div class="grid">
+  <div class="card"><h2>This week's priorities</h2><div id="pri"></div></div>
+  <div class="card"><h2>Scheduled posts per day</h2><div class="scroll"><table id="wgrid"></table></div><p class="meta" style="margin:8px 0 0">From Hootsuite. YouTube and email come from their cards.</p></div>
+ </div>
+ <div class="card mt"><h2>Every scheduled post, by day</h2><div id="plist"></div></div>
+</section>
+
+<section data-v="team" hidden>
+ <div class="k" id="teamk"></div>
+ <div class="grid">
+  <div class="card"><h2>Who has what</h2><div id="crew"></div><div class="leg" id="leg"></div></div>
+  <div class="card"><div class="hd"><h2>Your requests, where they stand</h2><span id="reqlink"></span></div><div class="sbar" id="sbar"></div><div class="leg" id="sleg"></div><div id="req" style="margin-top:8px"></div></div>
+ </div>
+ <div class="grid2 mt" id="pcards"></div>
+ <div class="grid3 mt">
+  <div class="card"><h2>Overdue on the team</h2><div id="over"></div></div>
+  <div class="card"><h2>Done, waiting for your review</h2><p class="meta" style="margin:0 0 4px" id="revnote"></p><div id="rev"></div></div>
+  <div class="card"><h2>Cards to tidy</h2><p class="meta" style="margin:0 0 4px">Done in real life, card not moved. Sophia's list.</p><div id="tidy"></div></div>
+ </div>
+</section>
+
+<section data-v="youtube" hidden>
+ <div class="k" id="ytk"></div>
+ <div class="grid">
+  <div class="card"><h2 id="yth">YouTube views per week</h2><div id="ytc"></div></div>
+  <div class="card"><h2>Video pipeline</h2><div id="vids"></div></div>
+ </div>
+ <p class="empty" id="ytmore"></p>
+</section>
+
+<section data-v="social" hidden>
+ <div class="grid2">
+  <div class="card"><h2>Views per account, last full week</h2><div class="scroll"><table id="acct"></table></div><p class="meta" style="margin:8px 0 0">Kathleen enters these each Monday; YouTube fills itself. Accounts in a fixed order, not ranked.</p></div>
+  <div class="card"><h2>Hootsuite queue, next 7 days</h2><div id="queue"></div></div>
+ </div>
+ <p class="empty" id="socmore"></p>
+</section>
+
+<section data-v="money" hidden>
+ <div class="k" id="bkk"></div>
+ <div class="grid">
+  <div class="card"><h2 id="bkh">Inquiries and bookings per week</h2><div id="bkc"></div><div class="leg"><span style="--c:var(--sea)">Inquiries</span><span style="--c:var(--red)">Bookings</span><span style="--c:var(--line)">Faded: this week so far</span></div></div>
+  <div class="card"><h2>Where last week's inquiries heard about you</h2><div id="heard"></div><p class="meta" style="margin:8px 0 0">One answer per inquiry, not the whole journey.</p></div>
+ </div>
+ <div class="grid2 mt">
+  <div class="card"><h2>Email sends coming up</h2><div id="emails"></div></div>
+  <div class="card"><h2>Not here yet</h2><div id="moneymore"></div></div>
+ </div>
+</section>
+
+<section data-v="blog" hidden>
+ <div class="k" id="blk"></div>
+ <div class="grid">
+  <div class="card"><h2>Blog pipeline, whose turn</h2><p class="meta" style="margin:0 0 4px" id="blqn"></p><div id="blp"></div></div>
+  <div class="card"><h2>Published in the last 60 days</h2><div id="blpub"></div></div>
+ </div>
+ <div class="grid2 mt">
+  <div class="card"><h2>Blog cards to tidy</h2><p class="meta" style="margin:0 0 4px">Where the queue, the Notion card and the live site disagree. Sophia's list.</p><div id="bltidy"></div></div>
+  <div class="card"><h2>Not here yet</h2><div id="blmore"></div></div>
+ </div>
+</section>
+
+<section data-v="playbooks" hidden>
+ <div class="card"><div class="hd"><h2>The 15 team workflows</h2><span id="tplink"></span></div><p class="meta" style="margin:0 0 6px" id="tpdesc"></p><div class="wfgrid" id="wfs"></div></div>
+ <div class="card mt"><h2>Playbooks by channel</h2><div class="pbk" id="pbs"></div></div>
+ <div class="grid mt">
+  <div class="card"><h2>Routine how-tos</h2><p class="meta" style="margin:0 0 4px" id="hnote"></p><div id="hows"></div></div>
+  <div class="card"><h2>Who does what, and how long it takes</h2><div id="tpteam"></div></div>
+ </div>
+ <div class="card mt"><div class="hd"><h2>Automations: what runs on its own</h2></div><p class="meta" style="margin:0 0 8px" id="aunote"></p><div class="scroll"><table class="stack" id="auto"></table></div></div>
+ <div class="card mt"><div class="hd"><h2>Lined up to automate</h2><span id="ausrc"></span></div><p class="meta" style="margin:0 0 8px" id="candnote"></p><div id="cands"></div></div>
+</section>
+
+<section data-v="menu" hidden>
+ <h2>Everything on this dashboard, and what could come next</h2>
+ <div class="filters" id="flt"></div>
+ <div class="scroll"><table id="menu"></table></div>
+</section>
+</div></main>
+
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const url=u=>typeof u==='string'&&u.startsWith('https://')?esc(u):'';
+const A=(u,t,c='')=>url(u)?`<a class="${c}" href="${url(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t);
+const $=id=>document.getElementById(id);
+const V=[["today","Today"],["week","This week"],["team","Team"],["youtube","YouTube"],["social","Socials"],["money","Bookings & email"],["blog","Blog"],["playbooks","Playbooks"],["menu","All possibilities"]];
+const tabs=$('tabs');
+tabs.innerHTML=V.map(([id,l])=>`<button role="tab" id="t-${id}" data-id="${id}" aria-selected="false">${l}</button>`).join('');
+const show=id=>{if(!V.some(v=>v[0]===id))id='today';document.querySelectorAll('[data-v]').forEach(s=>s.hidden=s.dataset.v!==id);tabs.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',b.dataset.id===id));};
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b){history.replaceState(null,'','#'+b.dataset.id);show(b.dataset.id);}});
+window.addEventListener('hashchange',()=>show(location.hash.slice(1)));
+show(location.hash.slice(1));
+
+const D=s=>{const [y,m,d]=s.slice(0,10).split('-').map(Number);return new Date(Date.UTC(y,m-1,d));};
+const iso=dt=>dt.toISOString().slice(0,10);
+const fmt=s=>D(s).toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric',timeZone:'UTC'});
+const short=s=>D(s).toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'});
+const days=(a,b)=>Math.round((D(a)-D(b))/864e5);
+const n=v=>v==null?'':Number(v).toLocaleString('en-US');
+const kn=v=>v>=1e6?(v/1e6).toFixed(1)+'M':v>=1e4?Math.round(v/1e3)+'k':n(v);
+const avg=a=>a.reduce((x,y)=>x+y,0)/a.length;
+const chg=(v,b)=>{if(!b)return '';const p=Math.round((v-b)/b*100);return `<em class="${p>=0?'up':'dn'}">${p>=0?'+':''}${p}% vs 4-wk avg</em>`;};
+const kp=(id,a)=>{$(id).innerHTML=a.map(([v,l,h,c])=>`<div class="${h?'hot':''}"><strong>${esc(v)}</strong><span>${esc(l)}</span>${c||''}</div>`).join('')};
+const li=(u,t,s)=>`<div class="li">${A(u,t)}${s?`<small>${s}</small>`:''}</div>`;
+
+const render=d=>{
+ const asof=d.asof,rank={High:0,Medium:1,Low:2};
+ const dec=[...d.decisions].sort((a,b)=>(rank[a.urgency]-rank[b.urgency])||((a.due||'9')<(b.due||'9')?-1:1));
+ const hi=dec.filter(x=>x.urgency==='High').length,late=dec.filter(x=>x.due&&x.due<asof).length,wk7=dec.filter(x=>x.due&&days(x.due,asof)<=7).length;
+ const wk=d.week||{};
+ $('wklabel').textContent=wk.label||`Week of ${short(asof)}`;
+ $('wkfocus').textContent=wk.focus||d.note||'';
+ const ld=(d.weekly||[]).filter(w=>w.views!=null).slice(-1)[0];
+ $('hstats').innerHTML=[[dec.length,'waiting on Christine'],[hi,'urgent'],...(ld?[[ld.inq,'inquiries last week'],[ld.book,'bookings last week']]:[]),[(d.posts||[]).reduce((a,p)=>a+p.where.length,0),'posts queued, next 7 days']].map(([v,l])=>`<div><b>${esc(v)}</b>${esc(l)}</div>`).join('');
+ $('meta').textContent=`Updated ${new Date(d.updated).toLocaleString('en-US',{weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit',timeZone:'America/New_York'})} ET by ${d.updated_by}. Sources: Notion, Hootsuite, the content calendar and the Inquiries, Bookings & Views sheet.`;
+
+ // Today
+ kp('todayk',[[late,'asks past their date',late>0],[wk7,'asks due in the next 7 days'],[dec.filter(x=>x.type==='Decision').length,'are yes/no decisions']]);
+ const row=x=>{const ld=x.due&&x.due<asof;return `<div class="q"><span class="pill ${esc(x.urgency)}">${esc(x.urgency)}</span><b>${esc(x.ask)}</b><div class="act">${x.due?`<span class="${ld?'late':''}">${ld?'Was due ':'Due '}${esc(short(x.due))}</span>`:''}<span>${esc(x.type)}</span>${url(x.card)?A(x.card,'Answer on card'):''}${url(x.item)?A(x.item,'Open'):''}</div></div>`;};
+ const top=dec.filter(x=>x.urgency!=='Low'),low=dec.filter(x=>x.urgency==='Low');
+ $('dec').innerHTML=top.map(row).join('')+(low.length?`<details><summary>${low.length} low-priority asks, whenever you have a minute</summary>${low.map(row).join('')}</details>`:'');
+ const by={};d.schedule.forEach(e=>(by[e.when]=by[e.when]||[]).push(e));
+ $('cal').innerHTML=Object.keys(by).sort().map(k=>`<div class="day ${k===asof?'today':''}"><h4>${k===asof?'Today, ':''}${esc(fmt(k))}</h4>${by[k].map(e=>`<div class="ev"><span class="t">${esc(e.time)}</span><span>${e.kind==='live'?'<span class="live"></span>':''}${A(e.link,e.what)}${e.who?`<small>${esc(e.who)}</small>`:''}</span></div>`).join('')}</div>`).join('');
+
+ // This week
+ $('pri').innerHTML=(d.priorities||[]).map(p=>`<div class="q"><span class="pill ${esc(p.c)}">${esc(p.s)}</span><b>${A(p.url,p.t)}</b><div class="act"><span>${esc(p.d)}</span></div></div>`).join('');
+ const wd=[...Array(7)].map((_,i)=>{const t=D(asof);t.setUTCDate(t.getUTCDate()+i);return iso(t);});
+ const plat=['Facebook','Instagram','TikTok','Pinterest'];
+ const cnt={};(d.posts||[]).forEach(p=>p.where.forEach(w=>{const k=w.split(' ')[0]+'|'+p.when.slice(0,10);cnt[k]=(cnt[k]||0)+1;}));
+ const extra={YouTube:(d.videos||[]).filter(v=>v.live).map(v=>v.live),Email:(d.emails||[]).map(e=>e.when)};
+ const cellv=v=>`<span class="cell ${v?'':'z'}">${v||'0'}</span>`;
+ $('wgrid').innerHTML=`<thead><tr><th></th>${wd.map(x=>`<th class="n">${esc(D(x).toLocaleDateString('en-US',{weekday:'short',timeZone:'UTC'}))}<br>${esc(short(x))}</th>`).join('')}</tr></thead><tbody>${plat.map(p=>`<tr><td><b>${p}</b></td>${wd.map(x=>`<td class="n">${cellv(cnt[p+'|'+x])}</td>`).join('')}</tr>`).join('')}${Object.entries(extra).map(([p,a])=>`<tr><td><b>${p}</b></td>${wd.map(x=>`<td class="n">${cellv(a.filter(y=>y===x).length)}</td>`).join('')}</tr>`).join('')}</tbody>`;
+ const pb={};(d.posts||[]).forEach(p=>(pb[p.when.slice(0,10)]=pb[p.when.slice(0,10)]||[]).push(p));
+ $('plist').innerHTML=Object.keys(pb).sort().map(k=>`<div class="day ${k===asof?'today':''}"><h4>${esc(fmt(k))}</h4>${pb[k].map(p=>{const h=+p.when.slice(11,13),m=p.when.slice(14,16);return `<div class="ev"><span class="t">${(h%12||12)}:${m} ${h<12?'AM':'PM'}</span><span>${esc(p.text)}<small>${esc(p.where.join(', '))}</small></span></div>`}).join('')}</div>`).join('');
+
+ // Team
+ const ppl=['Kathleen','Leoven','Fred','Sophia'],B=[['To do','var(--mut)'],['Doing','var(--sea)'],['Sophia QA','var(--warn)'],['Christine','var(--red)']];
+ const cnt2=p=>B.map(([s])=>d.cards.filter(c=>c.s===s&&c.p.includes(p)).length);
+ const max=Math.max(...ppl.map(p=>cnt2(p).reduce((a,b)=>a+b,0)));
+ $('crew').innerHTML=ppl.map(p=>{const c=cnt2(p),t=c.reduce((a,b)=>a+b,0);return `<div class="who"><b>${p}</b><div class="bar" style="width:${Math.max(t/max*100,4)}%">${c.map((v,i)=>v?`<i title="${B[i][0]}: ${v}" style="width:${v/t*100}%;background:${B[i][1]}"></i>`:'').join('')}</div><em>${t}</em></div><div style="font-size:13px;color:var(--mut);margin:0 0 6px">${c.map((v,i)=>v?`${v} ${B[i][0]==='Christine'?'with you':B[i][0].toLowerCase()}`:'').filter(Boolean).join(' · ')}${d.routines[p]?` · plus ${d.routines[p]} routines`:''}</div>`}).join('');
+ $('leg').innerHTML=B.map(([s,c])=>`<span style="--c:${c}">${s==='Christine'?'Waiting on you':s}</span>`).join('');
+ const withCL=d.cards.filter(c=>c.s==='Christine'),over=d.cards.filter(c=>c.due&&c.due<asof&&(c.s==='To do'||c.s==='Doing')).sort((a,b)=>a.due<b.due?-1:1);
+ const rc=d.request_counts,rtot=Object.values(rc).reduce((a,b)=>a+b,0);
+ kp('teamk',[[withCL.length,'cards waiting on you',1],[over.length,'overdue on the team',over.length>0],[d.cards.filter(c=>c.s==='Sophia QA').length,"in Sophia's QA"],[rtot,'requests tracked']]);
+ const SC={'Waiting on Christine':'var(--red)','In progress':'var(--sea)','With the team':'var(--ok)','Waiting on someone else':'var(--warn)','Not started':'var(--mut)'};
+ $('sbar').innerHTML=Object.entries(rc).map(([k,v])=>v?`<i style="width:${v/rtot*100}%;background:${SC[k]||'var(--mut)'}" title="${esc(k)}">${v}</i>`:'').join('');
+ $('sleg').innerHTML=Object.keys(rc).map(k=>`<span style="--c:${SC[k]||'var(--mut)'}">${esc(k)}</span>`).join('');
+ $('req').innerHTML=d.requests.map(r=>li(r.url,r.r,`${esc(r.s)} · ${esc(r.o)} · ${esc(r.u)}`)).join('');
+ const cli=c=>li(c.url,c.n,`${esc(c.p.join(', ')||'Unassigned')}${c.due?` · <span class="${c.due<asof?'late':''}">${c.due<asof?days(asof,c.due)+' days over':'due '+esc(short(c.due))}</span>`:''}`);
+ $('over').innerHTML=over.length?over.map(cli).join(''):'<p class="meta">Nothing overdue.</p>';
+ const old=withCL.filter(c=>c.due&&days(asof,c.due)>14).length;
+ $('revnote').textContent=`${withCL.length} cards across Kathleen's, Sophia's and Fred's boards. ${old} have waited more than 2 weeks.`;
+ const ws=[...withCL].sort((a,b)=>(a.due||'0')<(b.due||'0')?-1:1);
+ $('rev').innerHTML=ws.slice(0,8).map(cli).join('')+(ws.length>8?`<details><summary>${ws.length-8} more</summary>${ws.slice(8).map(cli).join('')}</details>`:'');
+ $('tidy').innerHTML=d.tidy.map(t=>li(t.url,t.n,esc(t.why))).join('');
+ const L=d.links||{};
+ $('declinks').innerHTML=A(L.issues,'Issues Log: Needs Christine','lk')+A(L.requests,'Requests board','lk');
+ $('reqlink').innerHTML=A(L.requests,'Open the Requests board','lk');
+ const G=[['Doing','Doing'],['To do','To do'],['Sophia QA',"In Sophia's QA"],['Christine','Done, waiting on Christine']];
+ $('pcards').innerHTML=(d.people||[]).map(p=>{const mine=d.cards.filter(c=>c.p.includes(p.n));const ov=mine.filter(c=>c.due&&c.due<asof&&(c.s==='To do'||c.s==='Doing')).length;
+  return `<div class="card person"><div class="hd"><h2>${esc(p.n)}</h2>${url(p.board)?`<a class="btn" href="${url(p.board)}" target="_blank" rel="noopener">Open ${esc(p.board_name)}</a>`:''}</div><p class="role">${esc(p.role)}</p><div class="mini">${G.map(([s,l])=>{const k=mine.filter(c=>c.s===s).length;return k?`<span>${k} ${esc(l.replace(/^[DT]/,c=>c.toLowerCase()))}</span>`:''}).join('')}${ov?`<span class="late">${ov} overdue</span>`:''}${d.routines[p.n]?`<span>${d.routines[p.n]} routines</span>`:''}</div>${G.map(([s,l])=>{const a=mine.filter(c=>c.s===s).sort((x,y)=>(x.due||'9')<(y.due||'9')?-1:1);if(!a.length)return '';const body=a.slice(0,4).map(cli).join('')+(a.length>4?`<details><summary>${a.length-4} more</summary>${a.slice(4).map(cli).join('')}</details>`:'');return `<p class="grp">${esc(l)}</p>${body}`}).join('')||'<p class="meta">No open cards.</p>'}</div>`}).join('');
+
+ // Weekly series
+ const W=d.weekly||[],full=W.filter(w=>w.views!=null),cur=W[W.length-1],part=cur&&cur.views==null?cur:null;
+ const last=full[full.length-1],prev=full.slice(-5,-1);
+ const cols=(rows,fn,lab)=>{const mx=Math.max(...rows.flatMap(fn).map(x=>x.v||0))||1;return `<div class="cols" style="--n:${rows.length}">${rows.map(r=>`<div class="col"><div class="pair">${fn(r).map(x=>`<i class="${x.c||''} ${r===part?'part':''}" style="height:${(x.v||0)/mx*100}%;${x.c?'':'max-width:34px'}" title="${esc(x.t)}: ${n(x.v)}">${x.lab?`<span>${esc(x.lab)}</span>`:''}</i>`).join('')}</div></div>`).join('')}</div><div class="xl" style="--n:${rows.length}">${rows.map(r=>`<span>${esc(short(r.start))}</span>`).join('')}</div>`;};
+
+ // YouTube
+ if(last){
+  const yv=last.acct.YouTube,ya=avg(prev.map(w=>w.acct.YouTube));
+  const hy=last.heard.YouTube;
+  kp('ytk',[[kn(yv),`views, week of ${short(last.start)}`,0,chg(yv,ya)],[last.long,'long-form uploads'],[last.shorts,'Shorts'],[hy,'inquiries said YouTube']]);
+  $('yth').textContent=`YouTube views per week, last ${full.length}`;
+  $('ytc').innerHTML=cols(full,w=>[{v:w.acct.YouTube,t:'YouTube views',lab:kn(w.acct.YouTube)}]);
+ }
+ $('vids').innerHTML=(d.videos||[]).map(v=>{const lt=/was due/.test(v.stage);return li(v.url,v.n,`${v.live?`<b>Live ${esc(fmt(v.live))}</b> · `:''}<span class="${lt?'late':''}">${esc(v.stage)}</span> · ${esc(v.who)}`)}).join('');
+ $('ytmore').innerHTML=`Watch time, subscribers gained, top videos and the creator lane live on ${A(d.links.monday,"Christine's Monday Dashboard",'lk')}, which reads the YouTube Analytics login on her computer.`;
+
+ // Socials
+ if(last){
+  const ac=Object.keys(last.acct);
+  $('acct').innerHTML=`<thead><tr><th>Account</th><th class="n">Views</th><th class="n">4-wk avg</th><th class="n">Change</th></tr></thead><tbody>${ac.map(a=>{const v=last.acct[a],b=prev.map(w=>w.acct[a]).filter(x=>x!=null),m=b.length?avg(b):null,p=v!=null&&m?Math.round((v-m)/m*100):null;return `<tr><td>${esc(a)}</td><td class="n">${v==null?'not entered':n(v)}</td><td class="n">${m==null?'':n(Math.round(m))}</td><td class="n ${p==null?'':p>=0?'up':'dn'}">${p==null?'':(p>=0?'+':'')+p+'%'}</td></tr>`}).join('')}</tbody>`;
+ }
+ $('queue').innerHTML=(d.queue||[]).map(q=>`<div class="hrow"><span>${esc(q.acct)}</span><div class="bar"><i style="width:${q.days/7*100}%;background:${q.days>=6?'var(--ok)':q.days>=3?'var(--warn)':'var(--red)'}"></i></div><em>${q.posts}</em></div>`).join('')+`<p class="meta" style="margin:6px 0 10px">Bar: days of the next 7 with a post. Number: posts queued.</p>`+(d.queue_missing||[]).map(q=>li(null,q.acct,esc(q.why))).join('');
+ $('socmore').innerHTML=`Follower counts and engagement need Hootsuite Advanced Analytics, which team@ doesn't have. The Facebook group pulse and the comment tone live on ${A(d.links.monday,"Christine's Monday Dashboard",'lk')}.`;
+
+ // Bookings & email
+ if(last){
+  const ia=avg(prev.map(w=>w.inq)),ba=avg(prev.map(w=>w.book));
+  kp('bkk',[[last.inq,`inquiries, week of ${short(last.start)}`,0,chg(last.inq,ia)],[last.book,'bookings',0,chg(last.book,ba)],[part?part.inq:'',part?`inquiries so far this week`:'']].filter(x=>x[0]!==''));
+  const rows=W.slice(-12);
+  $('bkh').textContent=`Inquiries and bookings, last ${rows.length} weeks`;
+  $('bkc').innerHTML=cols(rows,w=>[{v:w.inq,t:'Inquiries',lab:w.inq},{v:w.book,t:'Bookings',c:'b'}]);
+  const hv=Object.entries(last.heard),hm=Math.max(...hv.map(x=>x[1]||0))||1;
+  $('heard').innerHTML=hv.map(([k,v])=>`<div class="hrow"><span>${esc(k)}</span><div class="hb" style="width:${(v||0)/hm*100}%"></div><em>${n(v)}</em></div>`).join('');
+ }
+ $('emails').innerHTML=(d.emails||[]).map(e=>li(null,`${fmt(e.when)}: ${e.what}`,esc(e.status))).join('');
+ $('moneymore').innerHTML=li(d.links.tracker,'Inquiries, Bookings & Views sheet','The source for the numbers on this tab')+li(d.links.monday,"Email list growth and open rates","On Christine's Monday Dashboard (Kit)")+li(null,'Ad spend and leads','Google Ads and Meta Ads are not connected yet')+li(null,'Inbox and WhatsApp waiting','Gmail drafts and WhatsApp Business are not connected yet');
+
+ // Blog
+ const bl=d.blog;
+ if(bl){
+  const p30=bl.published.filter(p=>days(asof,p.date)<=30).length,qc=bl.queue_counts||{};
+  const wc=bl.pipeline.filter(p=>p.who==='Christine').length;
+  kp('blk',[[p30,'posts live or republished, last 30 days'],[wc,'waiting on you',1],[bl.pipeline.length,'in the pipeline'],[qc.Live||'','live from the build queue']].filter(x=>x[0]!==''));
+  $('blqn').innerHTML=`From the ${A(bl.queue,'BLOG BUILD QUEUE','lk')} and the Notion cards.`;
+  const order={Christine:0,Kathleen:1,Leoven:2,Sophia:3};
+  $('blp').innerHTML=[...bl.pipeline].sort((a,b)=>(order[a.who]??9)-(order[b.who]??9)).map(p=>`<div class="q"><span class="pill ${p.who==='Christine'?'red':'Low'}">${esc(p.who==='Christine'?'You':p.who)}</span><b>${A(p.url,p.n)}</b><div class="act"><span class="${p.flag?'late':''}">${esc(p.stage)}</span></div></div>`).join('');
+  const pb=[...bl.published].sort((a,b)=>a.date<b.date?1:-1);
+  const pl=p=>li(p.url,p.t,esc(fmt(p.date)));
+  $('blpub').innerHTML=pb.slice(0,10).map(pl).join('')+(pb.length>10?`<details><summary>${pb.length-10} more</summary>${pb.slice(10).map(pl).join('')}</details>`:'');
+  $('bltidy').innerHTML=(bl.tidy||[]).map(t=>li(t.url,t.n,esc(t.why))).join('');
+  $('blmore').innerHTML=li(null,'Visits and searches per post','Needs Google Search Console access for team@. Waiting on Christine.')+li(null,'Unpublished WordPress drafts','The WordPress login in the team workspace was refused (401), so drafts come from the cards and the queue instead.');
+ }
+
+ // Playbooks
+ const P=d.playbooks;
+ if(P){
+  $('tplink').innerHTML=url(P.team.url)?`<a class="btn" href="${url(P.team.url)}" target="_blank" rel="noopener">Open the ${esc(P.team.n)}</a>`:'';
+  $('tpdesc').textContent=P.team.d;
+  $('wfs').innerHTML=P.workflows.map(([no,n,w])=>`<div class="wf"><span>${esc(no)}</span><b>${esc(n)}</b><small>${esc(w)}</small></div>`).join('');
+  $('pbs').innerHTML=P.channel.map(p=>`<a class="pb" href="${url(p.url)}" target="_blank" rel="noopener"><em>${esc(p.area)}</em><b>${esc(p.n)}</b><small>${esc(p.d)}</small></a>`).join('');
+  $('hnote').textContent=`The card holds the steps; the video shows it once. ${P.novideo.Kathleen} ${P.novideo.note}.`;
+  $('hows').innerHTML=P.howtos.map(h=>`<div class="li">${A(h.card,h.n)}<small>${esc(h.who)} · ${esc(h.f)}${url(h.vid)?` · <a class="lk" href="${url(h.vid)}" target="_blank" rel="noopener">Watch the how-to</a>`:''}</small></div>`).join('');
+  $('tpteam').innerHTML=P.team.map(t=>li(t.url,t.n,esc(t.d))).join('')+li(L.issues_all,'Issues Log','Where the team logs a question first; only Needs Christine reaches her');
+ }
+
+ // Automations
+ const AU=d.automations;
+ if(AU){
+  const run=AU.running,nc=run.filter(a=>a.st!=='Working').length;
+  $('aunote').textContent=`${run.length} automations. ${nc} have never been confirmed working: they run on Christine's computer, where team@ can't see the run log. Christine can check them in the Claude app under Scheduled.`;
+  const cls={'Working':'ok','Not confirmed':'warn'};
+  const H=['Automation','What it does','When','Runs on','Status','Note'];
+  $('auto').innerHTML=`<thead><tr>${H.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${run.map(a=>`<tr><td data-l="${H[0]}"><b>${esc(a.n)}</b></td><td data-l="${H[1]}">${esc(a.does)}</td><td data-l="${H[2]}">${esc(a.when)}</td><td data-l="${H[3]}">${esc(a.where)}</td><td data-l="${H[4]}"><span class="stt ${cls[a.st]||'red'}">${esc(a.st)}</span>${a.since?`<small style="display:block;color:var(--mut);font-size:12px">since ${esc(a.since)}</small>`:''}</td><td data-l="${H[5]}">${esc(a.note)}</td></tr>`).join('')}</tbody>`;
+  const good=AU.candidates.filter(c=>c.a==='Good candidate'),part=AU.candidates.filter(c=>c.a!=='Good candidate');
+  const sum=a=>Math.round(a.reduce((x,c)=>x+c.h,0));
+  $('candnote').textContent=`About ${sum(good)} hours a week of team time are marked good candidates, plus ${sum(part)} more that could be partly automated. Most of it is replying to DMs and comments.`;
+  $('ausrc').innerHTML=A(AU.source,'Recurring Tasks in Notion','lk');
+  const mx=Math.max(...AU.candidates.map(c=>c.h));
+  const crow=c=>`<div class="hrow" style="grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) 6.5em;white-space:normal"><span><b>${esc(c.n)}</b><small style="display:block;color:var(--mut);font-size:13px">${esc(c.how)}</small></span><div class="hb" style="width:${c.h/mx*100}%;background:${c.a==='Good candidate'?'var(--ok)':'var(--warn)'}"></div><em>${c.h<1?Math.round(c.h*60)+' min':c.h.toFixed(1)+' h'}/wk</em></div>`;
+  $('cands').innerHTML=`<p class="grp">Good candidates</p>${good.map(crow).join('')}<p class="grp">Partly</p>${part.map(crow).join('')}`;
+ }
+
+ // Menu
+ const lab={here:['ok','On this dashboard'],monday:['warn',"On Christine's Monday Dashboard"],wire:['red','Needs a new connection']};
+ const flt=$('flt');let curf='all';const M=d.menu||[];
+ flt.innerHTML=[['all','All '+M.length],...Object.keys(lab).map(k=>[k,lab[k][1]+' '+M.filter(m=>m[3]===k).length])].map(([k,l])=>`<button data-k="${k}" aria-pressed="${k==='all'}">${esc(l)}</button>`).join('');
+ const rm=()=>{$('menu').innerHTML=`<thead><tr><th>Panel</th><th>Tab</th><th>Pulls from</th><th>Status</th></tr></thead><tbody>${M.filter(m=>curf==='all'||m[3]===curf).map(([p,t,s,k])=>`<tr><td><b>${esc(p)}</b></td><td>${esc(t)}</td><td>${esc(s)}</td><td><span class="pill ${lab[k][0]}">${esc(lab[k][1])}</span></td></tr>`).join('')}</tbody>`;};
+ flt.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;curf=b.dataset.k;flt.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));rm();});
+ rm();
+};
+fetch('data.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).then(render).catch(()=>{$('wklabel').textContent='Data did not load';$('wkfocus').textContent='Ask Claude to refresh the dashboard.';});
+}
+</script>
+</body></html>
