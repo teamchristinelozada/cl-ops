@@ -229,7 +229,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 <script>
 {
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const url=u=>typeof u==='string'&&u.startsWith('https://')?esc(u):'';
+const url=u=>{if(typeof u!=='string'||!u.startsWith('https://'))return '';return esc(u.replace(/^https:\/\/app\.notion\.com\/([0-9a-f]{32})/,'https://app.notion.com/p/$1'));};
 const A=(u,t,c='')=>url(u)?`<a class="${c}" href="${url(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t);
 const $=id=>document.getElementById(id);
 const V=[["today","Today"],["week","This week"],["team","Team"],["youtube","YouTube"],["social","Socials"],["money","Bookings & email"],["blog","Blog"],["playbooks","Playbooks"],["menu","All possibilities"]];
