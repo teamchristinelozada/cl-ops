@@ -1,7 +1,7 @@
 {
  "asof": "2026-11-28",
- "updated": "2026-11-28T08:35:39Z",
- "updated_by": "Claude, refreshed with Sophia's Mac updates",
+ "updated": "2026-11-28T09:15:48Z",
+ "updated_by": "Claude, morning refresh",
  "note": "Black Friday Sale ends Thu 12/3.",
  "decisions": [
   {
@@ -2154,6 +2154,11 @@
     "url": "https://docs.google.com/spreadsheets/d/1Jq7nyGAtsy9AaKYiK0nh9DBUf956L851NjoS5pN_g0M/edit"
    },
    {
+    "n": "#23 Pajama Party and #24 Seriously Suite",
+    "why": "Both live (11/24 and 11/20), queue still says Done / Scheduled by CL",
+    "url": "https://docs.google.com/spreadsheets/d/1Jq7nyGAtsy9AaKYiK0nh9DBUf956L851NjoS5pN_g0M/edit"
+   },
+   {
     "n": "#42 and #44",
     "why": "Queue and Notion card disagree on where they are",
     "url": "https://docs.google.com/spreadsheets/d/1Jq7nyGAtsy9AaKYiK0nh9DBUf956L851NjoS5pN_g0M/edit"
@@ -2460,9 +2465,9 @@
     "does": "Refreshes this dashboard and its Notion copy",
     "when": "Daily, 5 PM Manila (about 4 AM ET)",
     "where": "Sophia's computer",
-    "st": "Not confirmed",
+    "st": "Working",
     "since": "Nov 28",
-    "note": "First scheduled run tonight; refreshed by hand on Nov 28"
+    "note": "First scheduled run Nov 28: calendar, Hootsuite, tracker and blog refreshed; Notion boards kept from the hand refresh (Notion query limit)"
    },
    {
     "n": "Inbox inquiry drafts",
