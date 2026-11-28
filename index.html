@@ -27,6 +27,7 @@ h1{font-size:clamp(34px,6vw,68px);font-weight:800;text-wrap:balance;line-height:
 .pb:hover{border-color:var(--sea)}
 .pb b{display:block;font-size:16px}
 .pb small{display:block;color:var(--mut);font-size:13px;margin-top:2px}
+.pb .lock{color:var(--warn);font-weight:700}
 .pb em{font-style:normal;font-size:12px;font-weight:700;color:var(--sea)}
 .wf{display:grid;grid-template-columns:2.4em minmax(0,1fr);gap:2px 10px;padding:8px 0;border-top:1px solid var(--line)}
 .wf:first-child{border-top:0}
@@ -323,7 +324,7 @@ const render=d=>{
   $('ytc').innerHTML=cols(full,w=>[{v:w.acct.YouTube,t:'YouTube views',lab:kn(w.acct.YouTube)}]);
  }
  $('vids').innerHTML=(d.videos||[]).map(v=>{const lt=/was due/.test(v.stage);return li(v.url,v.n,`${v.live?`<b>Live ${esc(fmt(v.live))}</b> · `:''}<span class="${lt?'late':''}">${esc(v.stage)}</span> · ${esc(v.who)}`)}).join('');
- $('ytmore').innerHTML=`Watch time, subscribers gained, top videos and the creator lane live on ${A(d.links.monday,"Christine's Monday Dashboard",'lk')}, which reads the YouTube Analytics login on her computer.`;
+ $('ytmore').innerHTML=`Watch time, subscribers gained, top videos and the creator lane live on ${A(d.links.monday,"Christine's Monday Dashboard",'lk')} (opens on her account only), which reads the YouTube Analytics login on her computer.`;
 
  // Socials
  if(last){
@@ -331,7 +332,7 @@ const render=d=>{
   $('acct').innerHTML=`<thead><tr><th>Account</th><th class="n">Views</th><th class="n">4-wk avg</th><th class="n">Change</th></tr></thead><tbody>${ac.map(a=>{const v=last.acct[a],b=prev.map(w=>w.acct[a]).filter(x=>x!=null),m=b.length?avg(b):null,p=v!=null&&m?Math.round((v-m)/m*100):null;return `<tr><td>${esc(a)}</td><td class="n">${v==null?'not entered':n(v)}</td><td class="n">${m==null?'':n(Math.round(m))}</td><td class="n ${p==null?'':p>=0?'up':'dn'}">${p==null?'':(p>=0?'+':'')+p+'%'}</td></tr>`}).join('')}</tbody>`;
  }
  $('queue').innerHTML=(d.queue||[]).map(q=>`<div class="hrow"><span>${esc(q.acct)}</span><div class="bar"><i style="width:${q.days/7*100}%;background:${q.days>=6?'var(--ok)':q.days>=3?'var(--warn)':'var(--red)'}"></i></div><em>${q.posts}</em></div>`).join('')+`<p class="meta" style="margin:6px 0 10px">Bar: days of the next 7 with a post. Number: posts queued.</p>`+(d.queue_missing||[]).map(q=>li(null,q.acct,esc(q.why))).join('');
- $('socmore').innerHTML=`Follower counts and engagement need Hootsuite Advanced Analytics, which team@ doesn't have. The Facebook group pulse and the comment tone live on ${A(d.links.monday,"Christine's Monday Dashboard",'lk')}.`;
+ $('socmore').innerHTML=`Follower counts and engagement need Hootsuite Advanced Analytics, which team@ doesn't have. The Facebook group pulse and the comment tone live on ${A(d.links.monday,"Christine's Monday Dashboard",'lk')} (opens on her account only).`;
 
  // Bookings & email
  if(last){
@@ -344,7 +345,7 @@ const render=d=>{
   $('heard').innerHTML=hv.map(([k,v])=>`<div class="hrow"><span>${esc(k)}</span><div class="hb" style="width:${(v||0)/hm*100}%"></div><em>${n(v)}</em></div>`).join('');
  }
  $('emails').innerHTML=(d.emails||[]).map(e=>li(null,`${fmt(e.when)}: ${e.what}`,esc(e.status))).join('');
- $('moneymore').innerHTML=li(d.links.tracker,'Inquiries, Bookings & Views sheet','The source for the numbers on this tab')+li(d.links.monday,"Email list growth and open rates","On Christine's Monday Dashboard (Kit)")+li(null,'Ad spend and leads','Google Ads and Meta Ads are not connected yet')+li(null,'Inbox and WhatsApp waiting','Gmail drafts and WhatsApp Business are not connected yet');
+ $('moneymore').innerHTML=li(d.links.tracker,'Inquiries, Bookings & Views sheet','The source for the numbers on this tab')+li(d.links.monday,"Email list growth and open rates","On Christine's Monday Dashboard (Kit). Opens on her account only")+li(null,'Ad spend and leads','Google Ads and Meta Ads are not connected yet')+li(null,'Inbox and WhatsApp waiting','Gmail drafts and WhatsApp Business are not connected yet');
 
  // Blog
  const bl=d.blog;
@@ -368,7 +369,7 @@ const render=d=>{
   $('tplink').innerHTML=url(P.team.url)?`<a class="btn" href="${url(P.team.url)}" target="_blank" rel="noopener">Open the ${esc(P.team.n)}</a>`:'';
   $('tpdesc').textContent=P.team.d;
   $('wfs').innerHTML=P.workflows.map(([no,n,w])=>`<div class="wf"><span>${esc(no)}</span><b>${esc(n)}</b><small>${esc(w)}</small></div>`).join('');
-  $('pbs').innerHTML=P.channel.map(p=>`<a class="pb" href="${url(p.url)}" target="_blank" rel="noopener"><em>${esc(p.area)}</em><b>${esc(p.n)}</b><small>${esc(p.d)}</small></a>`).join('');
+  $('pbs').innerHTML=P.channel.map(p=>`<a class="pb" href="${url(p.url)}" target="_blank" rel="noopener"><em>${esc(p.area)}</em><b>${esc(p.n)}</b><small>${esc(p.d)}</small>${p.access==='christine'?'<small class="lock">Opens on Christine&rsquo;s account only</small>':''}</a>`).join('');
   $('hnote').textContent=`The card holds the steps; the video shows it once. ${P.novideo.Kathleen} ${P.novideo.note}.`;
   $('hows').innerHTML=P.howtos.map(h=>`<div class="li">${A(h.card,h.n)}<small>${esc(h.who)} · ${esc(h.f)}${url(h.vid)?` · <a class="lk" href="${url(h.vid)}" target="_blank" rel="noopener">Watch the how-to</a>`:''}</small></div>`).join('');
   $('tpteam').innerHTML=P.team.map(t=>li(t.url,t.n,esc(t.d))).join('')+li(L.issues_all,'Issues Log','Where the team logs a question first; only Needs Christine reaches her');

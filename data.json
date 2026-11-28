@@ -205,12 +205,12 @@
    "item": "https://claude.ai/artifact/7ZZChaapTyDf2zErr2MtX9"
   },
   {
-   "ask": "Giveaway #7: delete the one YouTube Community countdown post the team can't remove",
+   "ask": "Giveaway #7: the YouTube Community countdown post's link no longer opens, so it may already be deleted. Confirm it's gone so the card can close",
    "urgency": "Medium",
    "type": "Review",
    "due": "2026-11-21",
    "card": "https://app.notion.com/p/41d98db6692b8133988fe766ffab2f75",
-   "item": "https://www.youtube.com/post/Ugkx_PBpmwG0OqanGgu5w1ZdA88pgnL4LrnZ"
+   "item": null
   },
   {
    "ask": "Adults-only 'who it's NOT for' video: fill [YOUR STORY] and [YOUR PICK], tick the check list before filming Dec 3",
@@ -1732,7 +1732,8 @@
   "monday": "https://claude.ai/artifact/V1ozVnuygXYiNMwNLGMFXN",
   "issues": "https://app.notion.com/p/41b98db6692b81b59ea1f9f0579922ab?v=41b98db6692b81b6b8d8000c6d15fed2",
   "issues_all": "https://app.notion.com/p/41b98db6692b81b59ea1f9f0579922ab",
-  "requests": "https://app.notion.com/p/41c98db6692b81b2b224ccae5989675c"
+  "requests": "https://app.notion.com/p/41c98db6692b81b2b224ccae5989675c",
+  "monday_note": "Opens on Christine's account only"
  },
  "menu": [
   [
@@ -2281,13 +2282,15 @@
     "n": "Blog Build Playbook",
     "d": "New posts, from video to the build doc Kathleen works from",
     "url": "https://claude.ai/artifact/JMd98YEDRaJSFtRD5yswei",
-    "area": "Blog"
+    "area": "Blog",
+    "access": "christine"
    },
    {
     "n": "Blog Rebuild Playbook",
     "d": "Refreshing posts that are already live",
     "url": "https://claude.ai/artifact/35FtwtZmchSmGQiwtTr8Xp",
-    "area": "Blog"
+    "area": "Blog",
+    "access": "christine"
    },
    {
     "n": "Blog Cleanup Playbook",
@@ -2299,7 +2302,8 @@
     "n": "Facebook Group Playbook",
     "d": "How the group performs, which post formats work, the weekly rhythm",
     "url": "https://claude.ai/artifact/SoVeGqNEZuWuowniZvSLen",
-    "area": "Facebook"
+    "area": "Facebook",
+    "access": "christine"
    },
    {
     "n": "Pinterest Playbook",
@@ -2311,25 +2315,29 @@
     "n": "Email Playbook",
     "d": "The newsletter and sequences",
     "url": "https://claude.ai/artifact/HNekxL5UvE86jFPmn5wL2e",
-    "area": "Email"
+    "area": "Email",
+    "access": "christine"
    },
    {
     "n": "Giveaway Playbook",
     "d": "The 15-post run, close week, winner and sail day",
     "url": "https://claude.ai/artifact/KsuwCJDtG5ziA5q4gA5XuL",
-    "area": "Giveaway"
+    "area": "Giveaway",
+    "access": "christine"
    },
    {
     "n": "Celebrity Playbook",
     "d": "Selling Celebrity Cruises alongside Virgin",
     "url": "https://claude.ai/artifact/B1g7vCLiwAkNntj2kjGNhR",
-    "area": "Celebrity"
+    "area": "Celebrity",
+    "access": "christine"
    },
    {
     "n": "Costa Rica Playbook",
     "d": "The Costa Rica content line",
     "url": "https://claude.ai/code/artifact/161bfed0-113b-459f-96e4-4604a7b36d3e",
-    "area": "Costa Rica"
+    "area": "Costa Rica",
+    "access": "christine"
    },
    {
     "n": "Muse (Meta AI) Playbook",
