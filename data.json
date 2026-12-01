@@ -9,7 +9,7 @@
    "urgency": "High",
    "type": "Review",
    "due": null,
-   "card": "https://app.notion.com/p/41c98db6692b81f49a41ce26086e7b12",
+   "card": "https://app.notion.com/p/42998db6692b815e82d6c9719c0d4631",
    "item": "https://claude.ai/artifact/7ZZChaapTyDf2zErr2MtX9"
   },
   {
@@ -17,7 +17,7 @@
    "urgency": "Medium",
    "type": "Decision",
    "due": "2026-12-03",
-   "card": "https://app.notion.com/p/42498db6692b818f8638c5cb6ffc0287",
+   "card": "https://app.notion.com/p/42998db6692b81fcaaefcbe397fd92f8",
    "item": "https://app.notion.com/p/42198db6692b81599f97d87914b7f17a"
   },
   {
@@ -25,7 +25,7 @@
    "urgency": "Medium",
    "type": "Review",
    "due": "2026-12-03",
-   "card": "https://app.notion.com/p/42398db6692b812bb138f2871ca323df",
+   "card": "https://app.notion.com/p/42998db6692b8115a918ebb484f692f6",
    "item": "https://app.notion.com/p/3cd98db6692b8125b635e972ef3f807a"
   },
   {
@@ -105,7 +105,7 @@
    "urgency": "Low",
    "type": "Decision",
    "due": null,
-   "card": "https://app.notion.com/p/41c98db6692b81c5994ed91b2648c9ff",
+   "card": "https://app.notion.com/p/42998db6692b81639ef6dc8f38554463",
    "item": "https://app.notion.com/p/41698db6692b815c9cd3fcb584d11e38"
   },
   {
@@ -1573,11 +1573,11 @@
  "queue_missing": [
   {
    "acct": "Instagram christinelozada",
-   "why": "Nothing scheduled. Open question to you: do we still post here?"
+   "why": "Paused on purpose: Christine is rebranding this account"
   },
   {
    "acct": "Pinterest christinelozada",
-   "why": "Nothing in Hootsuite. Pins are built every Thursday by Sophia"
+   "why": "Scheduled in Pinterest itself, not Hootsuite: 8 pins through 2026-12-11. Details on the This week tab"
   },
   {
    "acct": "YouTube",
@@ -1705,7 +1705,8 @@
   "issues": "https://app.notion.com/p/41b98db6692b81b59ea1f9f0579922ab?v=41b98db6692b81b6b8d8000c6d15fed2",
   "issues_all": "https://app.notion.com/p/41b98db6692b81b59ea1f9f0579922ab",
   "requests": "https://app.notion.com/p/41c98db6692b81b2b224ccae5989675c",
-  "monday_note": "Opens on Christine's account only"
+  "monday_note": "Opens on Christine's account only",
+  "claude": "https://claude.ai/artifact/W7xkeG232UbzDt4QnFW1uA"
  },
  "menu": [
   [
@@ -2543,5 +2544,111 @@
    }
   ],
   "source": "https://app.notion.com/p/41b98db6692b814fbd3deba160ac0365"
+ },
+ "pinterest": {
+  "made": 40,
+  "live": 32,
+  "scheduled": 8,
+  "through": "2026-12-11",
+  "days": {
+   "2026-10-19": 1,
+   "2026-10-20": 1,
+   "2026-10-21": 1,
+   "2026-10-22": 1,
+   "2026-10-23": 1,
+   "2026-10-26": 1,
+   "2026-10-27": 1,
+   "2026-10-28": 1,
+   "2026-10-29": 1,
+   "2026-10-30": 1,
+   "2026-11-02": 1,
+   "2026-11-03": 1,
+   "2026-11-04": 1,
+   "2026-11-05": 1,
+   "2026-11-06": 1,
+   "2026-11-09": 1,
+   "2026-11-10": 1,
+   "2026-11-11": 1,
+   "2026-11-12": 1,
+   "2026-11-13": 1,
+   "2026-11-16": 1,
+   "2026-11-17": 1,
+   "2026-11-18": 1,
+   "2026-11-19": 1,
+   "2026-11-20": 1,
+   "2026-11-23": 1,
+   "2026-11-24": 1,
+   "2026-11-25": 1,
+   "2026-11-26": 1,
+   "2026-11-27": 1,
+   "2026-11-30": 1,
+   "2026-12-01": 1,
+   "2026-12-02": 1,
+   "2026-12-03": 1,
+   "2026-12-04": 1,
+   "2026-12-07": 1,
+   "2026-12-08": 1,
+   "2026-12-09": 1,
+   "2026-12-10": 1,
+   "2026-12-11": 1
+  },
+  "missing": [
+   {
+    "t": "Which Virgin Voyages Suites Have a Pullout Couch (and Why RockStar Beds Don’t Split)",
+    "date": "2026-11-28",
+    "url": "https://christinelozada.com/virgin-voyages-suites-with-pullout-couch/",
+    "next": "Dec 14 to 18 batch (built Thu 12/3)"
+   },
+   {
+    "t": "The Virgin Voyages Pajama Party: What to Know Before Night One",
+    "date": "2026-11-24",
+    "url": "https://christinelozada.com/virgin-voyages-pajama-party/",
+    "next": "Dec 14 to 18 batch (built Thu 12/3)"
+   },
+   {
+    "t": "Virgin Voyages 2027: Everything Announced at Uncharted (Updated)",
+    "date": "2026-11-20",
+    "url": "https://christinelozada.com/virgin-voyages-whats-new/",
+    "next": "Dec 14 to 18 batch (built Thu 12/3)"
+   },
+   {
+    "t": "What Is MNVV on Virgin Voyages? (And Whether to Book Onboard)",
+    "date": "2026-11-02",
+    "url": "https://christinelozada.com/my-next-virgin-voyage/",
+    "next": "Dec 14 to 18 batch (built Thu 12/3)"
+   },
+   {
+    "t": "Virgin Voyages Europe vs the Caribbean: How the Sailing Actually Feels Different",
+    "date": "2026-10-27",
+    "url": "https://christinelozada.com/virgin-voyages-europe-vs-caribbean/",
+    "next": "Dec 14 to 18 batch (built Thu 12/3)"
+   },
+   {
+    "t": "Virgin Voyages Mediterranean Ports: Shuttle, Tender or Walk Off",
+    "date": "2026-10-16",
+    "url": "https://christinelozada.com/virgin-voyages-mediterranean-ports/",
+    "next": "Dec 21 to 25 batch (built Thu 12/10)"
+   },
+   {
+    "t": "Civitavecchia Cruise Port: What to Know Before You Get Off the Ship",
+    "date": "2026-10-09",
+    "url": "https://christinelozada.com/civitavecchia-cruise-port/",
+    "next": "Dec 21 to 25 batch (built Thu 12/10)"
+   },
+   {
+    "t": "Brilliant Lady Entertainment: What to Book First",
+    "date": "2026-10-06",
+    "url": "https://christinelozada.com/brilliant-lady-entertainment/",
+    "next": "Dec 21 to 25 batch (built Thu 12/10)"
+   }
+  ],
+  "log": "https://docs.google.com/spreadsheets/d/1nnBgHPDRNIWVuK_Q7EPMatCqODaQcp-qacvSV2uFuyA/edit",
+  "scheduled_url": "https://www.pinterest.com/christinelozada/scheduled-pins/",
+  "plan": [
+   "5 pins a week, one each weekday at 9 AM ET, scheduled in Pinterest itself (not Hootsuite). Built every Thursday for the week after next.",
+   "Rule from now on: every new blog post gets a pin in the first Thursday batch after it goes live, so no post waits more than about 2 weeks.",
+   "Dec 14 to 18 (built Thu 12/3): the 5 newest posts with no pin, listed here.",
+   "Dec 21 to 25 (built Thu 12/10): the rest, plus anything published by then (Halloween and Cabin Types once live). Scheduled ahead, so the holidays are covered."
+  ]
  }
 }

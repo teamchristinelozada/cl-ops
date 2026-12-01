@@ -116,6 +116,13 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
 .filters button{font:600 14px "Red Hat Text",sans-serif;min-height:40px;padding:0 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
 .filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.qc{display:flex;gap:8px;align-items:flex-start}
+.ck{width:20px;height:20px;margin:3px 0 0;accent-color:var(--red);cursor:pointer;flex:none}
+.ck:disabled{cursor:default}
+.q.done>b{text-decoration:line-through;opacity:.45}
+.q.done .act,.q.done .pill{opacity:.45}
+.cknote:empty{display:none}
+.pinlist .li small{display:inline}
 .hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 14px}
 .hd span{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px}
 .btn{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border-radius:8px;background:var(--sea);color:#fff!important;font-weight:700;font-size:14px;text-decoration:none}
@@ -141,7 +148,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 <section data-v="today">
  <div class="k" id="todayk"></div>
  <div class="grid">
-  <div class="card"><div class="hd"><h2>Needs you</h2><span id="declinks"></span></div><p class="meta" style="margin:0 0 4px">Answer on the card, the team sees it there. "Open" goes straight to the thing to look at.</p><div id="dec"></div></div>
+  <div class="card"><div class="hd"><h2>Needs you</h2><span id="declinks"></span></div><p class="meta" style="margin:0 0 4px">One place to answer: the Issues Log card (&ldquo;Answer&rdquo;). Sophia copies your answer to the team&rsquo;s card the same day. Tick the box when you&rsquo;re done with an item.</p><p class="meta cknote" id="cknote" style="margin:0 0 4px"></p><div id="dec"></div></div>
   <div class="card"><h2>Next 7 days</h2><div id="cal"></div><p class="meta" style="margin:10px 0 0"><span class="live"></span>goes live</p></div>
  </div>
 </section>
@@ -149,8 +156,9 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 <section data-v="week" hidden>
  <div class="grid">
   <div class="card"><h2>This week's priorities</h2><div id="pri"></div></div>
-  <div class="card"><h2>Scheduled posts per day</h2><div class="scroll"><table id="wgrid"></table></div><p class="meta" style="margin:8px 0 0">From Hootsuite. YouTube and email come from their cards.</p></div>
+  <div class="card"><h2>Scheduled posts per day</h2><div class="scroll"><table id="wgrid"></table></div><p class="meta" style="margin:8px 0 0">From Hootsuite and the Pinterest pin log. YouTube and email come from their cards.</p></div>
  </div>
+ <div class="card mt" id="pinbox" hidden><div class="hd"><h2>Pinterest</h2><span id="pinlinks"></span></div><div class="k" id="pink"></div><div class="grid2"><div><p class="grp">Recent blog posts with no pin yet</p><div id="pinmiss" class="pinlist"></div></div><div><p class="grp">The plan</p><div id="pinplan"></div></div></div></div>
  <div class="card mt"><h2>Every scheduled post, by day</h2><div id="plist"></div></div>
 </section>
 
@@ -253,6 +261,7 @@ const chg=(v,b)=>{if(!b)return '';const p=Math.round((v-b)/b*100);return `<em cl
 const kp=(id,a)=>{$(id).innerHTML=a.map(([v,l,h,c])=>`<div class="${h?'hot':''}"><strong>${esc(v)}</strong><span>${esc(l)}</span>${c||''}</div>`).join('')};
 const li=(u,t,s)=>`<div class="li">${A(u,t)}${s?`<small>${s}</small>`:''}</div>`;
 
+const CHK={};let ckOn=false,DB=null,ME=null;
 const render=d=>{
  const asof=d.asof,rank={High:0,Medium:1,Low:2};
  const dec=[...d.decisions].sort((a,b)=>(rank[a.urgency]-rank[b.urgency])||((a.due||'9')<(b.due||'9')?-1:1));
@@ -265,10 +274,32 @@ const render=d=>{
  $('meta').textContent=`Updated ${new Date(d.updated).toLocaleString('en-US',{weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit',timeZone:'America/New_York'})} ET by ${d.updated_by}. Sources: Notion, Hootsuite, the content calendar and the Inquiries, Bookings & Views sheet.`;
 
  // Today
+ const keyOf=x=>(String(x.card||'').match(/[0-9a-f]{32}/)||[''])[0];
+ const askOf={};dec.forEach(x=>{askOf[keyOf(x)]=x.ask;});
  kp('todayk',[[late,'asks past their date',late>0],[wk7,'asks due in the next 7 days'],[dec.filter(x=>x.type==='Decision').length,'are yes/no decisions']]);
- const row=x=>{const ld=x.due&&x.due<asof;return `<div class="q"><span class="pill ${esc(x.urgency)}">${esc(x.urgency)}</span><b>${esc(x.ask)}</b><div class="act">${x.due?`<span class="${ld?'late':''}">${ld?'Was due ':'Due '}${esc(short(x.due))}</span>`:''}<span>${esc(x.type)}</span>${url(x.card)?A(x.card,'Answer on card'):''}${url(x.item)?A(x.item,'Open'):''}</div></div>`;};
+ const row=x=>{const ld=x.due&&x.due<asof,k=keyOf(x),on=!!CHK[k];return `<div class="q ${on?'done':''}" data-k="${esc(k)}"><span class="qc"><input type="checkbox" class="ck" data-k="${esc(k)}" ${on?'checked':''} ${ckOn?'':'disabled'} aria-label="Done with this one"><span class="pill ${esc(x.urgency)}">${esc(x.urgency)}</span></span><b>${esc(x.ask)}</b><div class="act">${x.due?`<span class="${ld?'late':''}">${ld?'Was due ':'Due '}${esc(short(x.due))}</span>`:''}<span>${esc(x.type)}</span>${url(x.card)?A(x.card,'Answer'):''}${url(x.item)?A(x.item,'Open'):''}</div></div>`;};
  const top=dec.filter(x=>x.urgency!=='Low'),low=dec.filter(x=>x.urgency==='Low');
  $('dec').innerHTML=top.map(row).join('')+(low.length?`<details><summary>${low.length} low-priority asks, whenever you have a minute</summary>${low.map(row).join('')}</details>`:'');
+ const applyChecks=()=>{document.querySelectorAll('#dec .q').forEach(q=>{const on=!!CHK[q.dataset.k];q.classList.toggle('done',on);const c=q.querySelector('.ck');if(c){c.checked=on;c.disabled=!ckOn;}});};
+ const note=m=>{$('cknote').textContent=m||'';};
+ $('dec').addEventListener('change',async e=>{const c=e.target.closest('.ck');if(!c||!DB||!ckOn)return;const k=c.dataset.k;if(!k)return;const on=c.checked,prev=CHK[k];
+  if(on)CHK[k]={checked:true};else delete CHK[k];applyChecks();
+  try{if(on)await DB.doc('checks/'+k).set({checked:true,at:new Date().toISOString(),by:ME||'',ask:String(askOf[k]||'').slice(0,300)});else await DB.doc('checks/'+k).delete();}
+  catch(err){if(prev)CHK[k]=prev;else delete CHK[k];applyChecks();if(err&&err.code==='invalid_argument'){ckOn=false;applyChecks();note('This view can read the ticks but not save them. Ask Sophia to add you as an Editor.');}else note('That tick did not save. Try again in a moment.');}
+ });
+ (async()=>{
+  if(!(window.claude&&typeof window.claude.use==='function')){$('cknote').innerHTML=`To tick items off, open <a class="lk" href="${url(d.links&&d.links.claude)||'https://claude.ai/artifact/W7xkeG232UbzDt4QnFW1uA'}" target="_blank" rel="noopener">the Claude version</a> of this dashboard.`;return;}
+  let db=null,user=null;try{db=await window.claude.use('db');user=await window.claude.use('user');}catch(e){}
+  if(!db){note('Ticking is not switched on for this view yet. Sign in to claude.ai on the Claude version.');return;}
+  DB=db;try{ME=user?await user.id():null;}catch(e){}
+  let canW=null;try{canW=user?await user.can('data.write'):null;}catch(e){}
+  ckOn=canW!==false;applyChecks();
+  if(canW===false)note('Ticks show here, but only Christine and Sophia can tick.');
+  const t=setTimeout(()=>note('Saved ticks cannot be reached yet.'),10000);
+  db.collection('checks').onSnapshot(s=>{if(!s.metadata.fromCache){clearTimeout(t);if(canW!==false)note('');}
+   for(const k in CHK)delete CHK[k];s.docs.forEach(x=>{const v=x.data();if(v&&v.checked)CHK[x.id]=v;});applyChecks();},
+   e=>{clearTimeout(t);note('Ticks cannot be saved right now.');});
+ })();
  const by={};d.schedule.forEach(e=>(by[e.when]=by[e.when]||[]).push(e));
  $('cal').innerHTML=Object.keys(by).sort().map(k=>`<div class="day ${k===asof?'today':''}"><h4>${k===asof?'Today, ':''}${esc(fmt(k))}</h4>${by[k].map(e=>`<div class="ev"><span class="t">${esc(e.time)}</span><span>${e.kind==='live'?'<span class="live"></span>':''}${A(e.link,e.what)}${e.who?`<small>${esc(e.who)}</small>`:''}</span></div>`).join('')}</div>`).join('');
 
@@ -277,11 +308,18 @@ const render=d=>{
  const wd=[...Array(7)].map((_,i)=>{const t=D(asof);t.setUTCDate(t.getUTCDate()+i);return iso(t);});
  const plat=['Facebook','Instagram','TikTok','Pinterest'];
  const cnt={};(d.posts||[]).forEach(p=>p.where.forEach(w=>{const k=w.split(' ')[0]+'|'+p.when.slice(0,10);cnt[k]=(cnt[k]||0)+1;}));
+ const PI=d.pinterest||null;if(PI&&PI.days)Object.entries(PI.days).forEach(([k,v])=>{cnt['Pinterest|'+k]=(cnt['Pinterest|'+k]||0)+v;});
  const extra={YouTube:(d.videos||[]).filter(v=>v.live).map(v=>v.live),Email:(d.emails||[]).map(e=>e.when)};
  const cellv=v=>`<span class="cell ${v?'':'z'}">${v||'0'}</span>`;
  $('wgrid').innerHTML=`<thead><tr><th></th>${wd.map(x=>`<th class="n">${esc(D(x).toLocaleDateString('en-US',{weekday:'short',timeZone:'UTC'}))}<br>${esc(short(x))}</th>`).join('')}</tr></thead><tbody>${plat.map(p=>`<tr><td><b>${p}</b></td>${wd.map(x=>`<td class="n">${cellv(cnt[p+'|'+x])}</td>`).join('')}</tr>`).join('')}${Object.entries(extra).map(([p,a])=>`<tr><td><b>${p}</b></td>${wd.map(x=>`<td class="n">${cellv(a.filter(y=>y===x).length)}</td>`).join('')}</tr>`).join('')}</tbody>`;
  const pb={};(d.posts||[]).forEach(p=>(pb[p.when.slice(0,10)]=pb[p.when.slice(0,10)]||[]).push(p));
  $('plist').innerHTML=Object.keys(pb).sort().map(k=>`<div class="day ${k===asof?'today':''}"><h4>${esc(fmt(k))}</h4>${pb[k].map(p=>{const h=+p.when.slice(11,13),m=p.when.slice(14,16);return `<div class="ev"><span class="t">${(h%12||12)}:${m} ${h<12?'AM':'PM'}</span><span>${esc(p.text)}<small>${esc(p.where.join(', '))}</small></span></div>`}).join('')}</div>`).join('');
+
+ if(PI){$('pinbox').hidden=false;
+  kp('pink',[[PI.made,'pins made'],[PI.live,'live'],[PI.scheduled,`scheduled through ${short(PI.through)}`],[PI.missing.length,'recent posts without a pin',PI.missing.length>0]]);
+  $('pinlinks').innerHTML=A(PI.log,'Pin log','lk')+A(PI.scheduled_url,'Scheduled pins','lk');
+  $('pinmiss').innerHTML=PI.missing.map(p=>li(p.url,p.t,`Live ${esc(short(p.date))}${p.next?' · '+esc(p.next):''}`)).join('');
+  $('pinplan').innerHTML=(PI.plan||[]).map(s=>`<div class="li">${esc(s)}</div>`).join('');}
 
  // Team
  const ppl=['Kathleen','Leoven','Fred','Sophia'],B=[['To do','var(--mut)'],['Doing','var(--sea)'],['Sophia QA','var(--warn)'],['Christine','var(--red)']];
