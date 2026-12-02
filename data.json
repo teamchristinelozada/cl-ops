@@ -21,11 +21,11 @@
    "item": "https://claude.ai/artifact/7ZZChaapTyDf2zErr2MtX9"
   },
   {
-   "ask": "Video editor: your decision is waiting in Slack (group with Lala and Sophia) and WhatsApp. Reply there, not here.",
+   "ask": "A decision is waiting for you in Slack (group with Lala and Sophia) and WhatsApp. Reply there, not here.",
    "urgency": "High",
    "type": "Decision",
    "due": null,
-   "card": "https://app.notion.com/p/42a98db6692b81ba837fd008a84cb7e9",
+   "card": "https://app.notion.com/p/42a98db6692b813ea56ff70aabb153fd",
    "item": "https://christinelozada.slack.com/archives/C0CN2RMD21L/p1796154280893379"
   },
   {
@@ -458,7 +458,7 @@
   }
  ],
  "request_counts": {
-  "Waiting on Christine": 10,
+  "Waiting on Christine": 9,
   "In progress": 9,
   "With the team": 5,
   "Waiting on someone else": 2,
