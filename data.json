@@ -53,14 +53,6 @@
    "item": "https://claude.ai/artifact/N91ognkaGiqC1Z34wxi1B7"
   },
   {
-   "ask": "GIPHY: OK the redo list (18 new words) so it can go to Kevin, and skim the 150-shot list",
-   "urgency": "Medium",
-   "type": "Review",
-   "due": null,
-   "card": "https://app.notion.com/p/42698db6692b819794acdcd1880a4932",
-   "item": "https://docs.google.com/spreadsheets/d/1ZUhxE_c_gw2A_05ToTnOmo7Wg6ELfP7A9L6iXKw8eSs/edit"
-  },
-  {
    "ask": "FB group batch three (Dec 18 to Feb 11): read once, pick Monday photos, strike or reword",
    "urgency": "Low",
    "type": "Review",
@@ -93,60 +85,36 @@
    "item": "https://docs.google.com/document/d/1CtVxe-5UpKhoEQT37MPwQPEdKIdDkXRfDmiptqyGCYs/edit"
   },
   {
-   "ask": "VV Birthday Campaign: were the birthday posts made, or drop it?",
-   "urgency": "Low",
-   "type": "Question",
-   "due": null,
-   "card": "https://app.notion.com/p/41e98db6692b817baff9d5add0b1975f",
-   "item": "https://app.notion.com/p/02798db6692b83d18a530173f721a886"
-  },
-  {
-   "ask": "Costa Rica blog draft: go, or what to change?",
-   "urgency": "Low",
-   "type": "Review",
-   "due": null,
-   "card": "https://app.notion.com/p/41e98db6692b81a2ab07fd75299f13f4",
-   "item": "https://app.notion.com/p/3c598db6692b80598828ce72db3c8a85"
-  },
-  {
-   "ask": "Spotify upload: still on your list, or drop it?",
-   "urgency": "Low",
-   "type": "Decision",
-   "due": null,
-   "card": "https://app.notion.com/p/41e98db6692b81d0be54c2af139dc3b2",
-   "item": "https://app.notion.com/p/3d698db6692b800095adda74e14596d9"
-  },
-  {
-   "ask": "Giveaway playbook: paste the launch-day pin and YouTube Community steps",
-   "urgency": "Low",
-   "type": "Review",
-   "due": null,
-   "card": "https://app.notion.com/p/42298db6692b8186abb7e601a6869c56",
-   "item": "https://app.notion.com/p/41798db6692b816ebe7ffee6981359ce"
-  },
-  {
-   "ask": "Schedule YouTube Shorts in Hootsuite, yes or no? And delete the unlisted test Short in YouTube Studio",
-   "urgency": "Low",
-   "type": "Decision",
-   "due": null,
-   "card": "https://app.notion.com/p/42398db6692b811c8972ec1076a1ab1a",
-   "item": "https://app.notion.com/p/41d98db6692b81c18242d76db504b9b2"
-  },
-  {
-   "ask": "Blog to Facebook: approve the 45 posts in the sheet and give each one a date",
-   "urgency": "Low",
-   "type": "Review",
-   "due": null,
-   "card": "https://app.notion.com/p/42498db6692b81e49e86fc41623aa0b4",
-   "item": "https://docs.google.com/spreadsheets/d/1LCwa-VeuGvq9NSfHpj3zarsd8yovhPa3cy-7w7CgmEA/edit"
-  },
-  {
    "ask": "Alaska Food blog: keep, reword or remove the two 'my boyfriend' lines?",
    "urgency": "Low",
    "type": "Decision",
    "due": null,
    "card": "https://app.notion.com/p/42498db6692b81f585e9d4ffb1fddde3",
    "item": "https://app.notion.com/p/41a98db6692b818f9387c3293276e429"
+  },
+  {
+   "ask": "GIPHY: the redo list (18 new words, from your Loom) goes to Kevin unless you change any by Fri 12/4",
+   "urgency": "Low",
+   "type": "FYI",
+   "due": "2026-12-04",
+   "card": "https://app.notion.com/p/42698db6692b819794acdcd1880a4932",
+   "item": "https://docs.google.com/spreadsheets/d/1ZUhxE_c_gw2A_05ToTnOmo7Wg6ELfP7A9L6iXKw8eSs/edit"
+  },
+  {
+   "ask": "Costa Rica blog: Sophia QAs it and proposes a publish date. It goes ahead unless you object by Fri 12/4",
+   "urgency": "Low",
+   "type": "FYI",
+   "due": "2026-12-04",
+   "card": "https://app.notion.com/p/41e98db6692b81a2ab07fd75299f13f4",
+   "item": "https://app.notion.com/p/3c598db6692b80598828ce72db3c8a85"
+  },
+  {
+   "ask": "Blog to Facebook: Sophia dates the 45 posts (4 weeks apart per blog). Flag any row to change by Fri 12/4, otherwise they get scheduled",
+   "urgency": "Low",
+   "type": "FYI",
+   "due": "2026-12-04",
+   "card": "https://app.notion.com/p/42498db6692b81e49e86fc41623aa0b4",
+   "item": "https://docs.google.com/spreadsheets/d/1LCwa-VeuGvq9NSfHpj3zarsd8yovhPa3cy-7w7CgmEA/edit"
   },
   {
    "ask": "FYI: your Mediterranean 2028 reel (11/9) never posted on @virginvoyagestips, Kathleen re-posts it Mon 12/7",
@@ -163,14 +131,6 @@
    "due": "2026-12-14",
    "card": "https://app.notion.com/p/42a98db6692b81dea9c6fcc743aa6439",
    "item": "https://app.notion.com/p/3fb98db6692b818eaadccd0c1212c129"
-  },
-  {
-   "ask": "FYI: Giveaway #8 back on your FB Page; pin swaps in Fri 12/4 after Black Friday",
-   "urgency": "Low",
-   "type": "FYI",
-   "due": null,
-   "card": "https://app.notion.com/p/42398db6692b81f98fe2c02bf60659bf",
-   "item": "https://app.notion.com/p/41d98db6692b81d698aaddf2d1f5ac1c"
   },
   {
    "ask": "FYI: the 4 blog drafts are all set (1 live, 3 scheduled). Nothing needed",
