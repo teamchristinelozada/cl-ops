@@ -53,6 +53,14 @@
    "item": "https://docs.google.com/spreadsheets/d/1ZUhxE_c_gw2A_05ToTnOmo7Wg6ELfP7A9L6iXKw8eSs/edit"
   },
   {
+   "ask": "Video editor: your decision is in the Slack group with Lala and Sophia",
+   "urgency": "Medium",
+   "type": "Decision",
+   "due": null,
+   "card": "https://app.notion.com/p/42a98db6692b81ba837fd008a84cb7e9",
+   "item": "https://app.notion.com/p/42a98db6692b8140867bc339fde03b23"
+  },
+  {
    "ask": "FB group batch three (Dec 18 to Feb 11): read once, pick Monday photos, strike or reword",
    "urgency": "Low",
    "type": "Review",
@@ -450,7 +458,7 @@
   }
  ],
  "request_counts": {
-  "Waiting on Christine": 9,
+  "Waiting on Christine": 10,
   "In progress": 9,
   "With the team": 5,
   "Waiting on someone else": 2,
