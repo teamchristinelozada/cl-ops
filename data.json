@@ -21,6 +21,14 @@
    "item": "https://claude.ai/artifact/7ZZChaapTyDf2zErr2MtX9"
   },
   {
+   "ask": "Video editor: your decision is waiting in Slack (group with Lala and Sophia) and WhatsApp. Reply there, not here.",
+   "urgency": "High",
+   "type": "Decision",
+   "due": null,
+   "card": "https://app.notion.com/p/42a98db6692b81ba837fd008a84cb7e9",
+   "item": "https://christinelozada.slack.com/archives/C0CN2RMD21L/p1796154280893379"
+  },
+  {
    "ask": "The White Rooms post: are they on the 12/27 Resilient Lady sailing, and where are the other 32 Canon photos?",
    "urgency": "Medium",
    "type": "Question",
@@ -51,14 +59,6 @@
    "due": null,
    "card": "https://app.notion.com/p/42698db6692b819794acdcd1880a4932",
    "item": "https://docs.google.com/spreadsheets/d/1ZUhxE_c_gw2A_05ToTnOmo7Wg6ELfP7A9L6iXKw8eSs/edit"
-  },
-  {
-   "ask": "Video editor: your decision is in the Slack group with Lala and Sophia",
-   "urgency": "Medium",
-   "type": "Decision",
-   "due": null,
-   "card": "https://app.notion.com/p/42a98db6692b81ba837fd008a84cb7e9",
-   "item": "https://app.notion.com/p/42a98db6692b8140867bc339fde03b23"
   },
   {
    "ask": "FB group batch three (Dec 18 to Feb 11): read once, pick Monday photos, strike or reword",
