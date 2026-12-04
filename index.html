@@ -147,6 +147,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 
 <section data-v="today">
  <div class="k" id="todayk"></div>
+ <div class="card" id="hsbox" hidden style="margin-bottom:16px"><div class="hd"><h2>Hootsuite check</h2><span id="hslinks"></span></div><p class="meta" id="hsmeta" style="margin:0 0 6px"></p><div id="hsflags"></div><div id="hsdays" class="grid2" style="margin-top:10px"></div></div>
  <div class="grid">
   <div class="card"><div class="hd"><h2>Needs you</h2><span id="declinks"></span></div><p class="meta" style="margin:0 0 4px">One place to answer: the Issues Log card (&ldquo;Answer&rdquo;). Sophia copies your answer to the team&rsquo;s card the same day. Tick the box when you&rsquo;re done with an item.</p><p class="meta cknote" id="cknote" style="margin:0 0 4px"></p><div id="dec"></div></div>
   <div class="card"><h2>Next 7 days</h2><div id="cal"></div><p class="meta" style="margin:10px 0 0"><span class="live"></span>goes live</p></div>
@@ -438,6 +439,18 @@ const render=d=>{
  flt.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;curf=b.dataset.k;flt.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));rm();});
  rm();
 };
+fetch('hootsuite.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json();}).then(h=>{
+ const E=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+ const L=(u,t)=>u?`<a class="lk" href="${E(u)}" target="_blank" rel="noopener">${E(t)}</a>`:'';
+ const open=(h.flags||[]).filter(f=>f.status!=='Fixed'),urg=open.filter(f=>f.sev==='Urgent');
+ const cls={Urgent:'High','Fix today':'Medium','Heads up':'Low'};
+ document.getElementById('hslinks').innerHTML=[L(h.card,'Check card'),L(h.loom,'Your Loom')].filter(Boolean).join(' · ');
+ const when=new Date(h.checked_at);
+ document.getElementById('hsmeta').innerHTML=`<b>${E(open.length?open.length+' to look at'+(urg.length?', '+urg.length+' urgent':''):'All clear')}</b> · ${E(h.summary)} · Checked ${E(when.toLocaleString('en-US',{timeZone:'America/New_York',weekday:'short',hour:'numeric',minute:'2-digit'}))} ET for ${E(h.window)}. Next: ${E(h.next_check)}.`;
+ document.getElementById('hsflags').innerHTML=(h.flags||[]).map(f=>`<div class="li" style="display:flex;gap:8px;align-items:flex-start"><span class="pill ${f.status==='Fixed'?'ok':cls[f.sev]||'Low'}">${E(f.status==='Fixed'?'Fixed':f.sev)}</span><div><b>${E(f.when)}</b> · ${E(f.acct)} · ${E(f.post)}<br><small>${E(f.issue)}. ${E(f.fix)}${f.owner?' ('+E(f.owner)+')':''}</small></div></div>`).join('');
+ document.getElementById('hsdays').innerHTML=(h.days||[]).map(d=>`<div><p class="grp">${E(d.label)} · ${E(d.total)} posts</p>${(d.posts||[]).map(p=>`<div class="li"><b>${E(p.time)}</b> ${E(p.text)}<br><small>${E(p.where.join(', '))}</small></div>`).join('')}</div>`).join('');
+ document.getElementById('hsbox').hidden=false;
+}).catch(()=>{});
 fetch('data.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).then(render).catch(()=>{$('wklabel').textContent='Data did not load';$('wkfocus').textContent='Ask Claude to refresh the dashboard.';});
 }
 </script>
