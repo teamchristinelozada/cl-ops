@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-07",
- "updated": "2026-12-07T07:40:46Z",
+ "updated": "2026-12-07T09:17:27Z",
  "updated_by": "Claude, morning refresh",
  "note": "Every Dish at The Wake goes live Sat 12/12 and Fred's final is due Thu 12/10. 13 asks wait on Christine, none urgent; 4 passed their Fri 12/4 date.",
  "decisions": [
@@ -356,7 +356,7 @@
   }
  ],
  "request_counts": {
-  "Waiting on Christine": 12,
+  "Waiting on Christine": 13,
   "In progress": 7,
   "With the team": 7,
   "Waiting on someone else": 2,
@@ -401,7 +401,7 @@
    "p": [
     "Kathleen"
    ],
-   "due": "2026-12-15",
+   "due": "2026-12-16",
    "url": "https://app.notion.com/p/42f98db6692b8191bb34cd37631bec42"
   },
   {
@@ -417,7 +417,7 @@
   {
    "n": "Build 2 Canva cover templates: Cream band + Corner tag",
    "b": "Kathleen's Tasks",
-   "s": "To do",
+   "s": "Sophia QA",
    "p": [
     "Kathleen"
    ],
@@ -433,6 +433,16 @@
    ],
    "due": "2026-12-12",
    "url": "https://app.notion.com/p/42b98db6692b817e8b29e255b3f8d662"
+  },
+  {
+   "n": "Test music added in Hootsuite on one real reel",
+   "b": "Kathleen's Tasks",
+   "s": "To do",
+   "p": [
+    "Kathleen"
+   ],
+   "due": "2026-12-11",
+   "url": "https://app.notion.com/p/42f98db6692b81419d94eb56202fb8f3"
   },
   {
    "n": "Book a Cruise page: Christine's 11/25 updates",
@@ -567,16 +577,6 @@
    ],
    "due": "2026-10-09",
    "url": "https://app.notion.com/p/3e998db6692b800e96ebfb0776e7e2c4"
-  },
-  {
-   "n": "Wave Season deal emails",
-   "b": "Kathleen's Tasks",
-   "s": "Sophia QA",
-   "p": [
-    "Kathleen"
-   ],
-   "due": "2026-12-04",
-   "url": "https://app.notion.com/p/40598db6692b81178942e1e00db05d66"
   },
   {
    "n": "Lightroom: first-pass edit the 360 photos",
@@ -937,7 +937,7 @@
   },
   {
    "n": "Canva cover templates card",
-   "why": "Out to Kathleen (due 12/10) before Christine approved the cover looks; the Issues Log ask is still open",
+   "why": "Kathleen marked it done for Sophia's QA before Christine approved the cover looks; the Issues Log ask is still open, so hold QA until she answers",
    "url": "https://app.notion.com/p/42f98db6692b81a1a180f10b0d089440"
   },
   {
@@ -1657,7 +1657,7 @@
   {
    "when": "2026-12-04",
    "what": "Wave Season deal emails",
-   "status": "Kathleen's card is in Sophia's QA"
+   "status": "Done: Kathleen's card closed after QA"
   },
   {
    "when": "2026-12-06",
@@ -2373,7 +2373,7 @@
     "where": "Sophia's computer",
     "st": "Working",
     "since": "Nov 28",
-    "note": "Ran Nov 28, Dec 1 (twice), Dec 2 and Dec 7 (a catch-up at 3:32 PM Manila). No runs Dec 3 to 6 (computer off)"
+    "note": "Ran Nov 28, Dec 1 (twice), Dec 2 and Dec 7 (a 3:32 PM Manila catch-up, then the 5:14 PM run). No runs Dec 3 to 6 (computer off)"
    },
    {
     "n": "Inbox inquiry drafts",
