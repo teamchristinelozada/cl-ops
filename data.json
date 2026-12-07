@@ -1,27 +1,11 @@
 {
- "asof": "2026-12-04",
- "updated": "2026-12-04T15:30:00Z",
- "updated_by": "Claude, EOD refresh (Sophia)",
- "note": "Cabin Most People Regret is QA'd and goes live Sat 12/5, 9 AM ET. New for you: approve the photo size standards and the VV Tips cover looks (both by Wed 12/9). Your WhatsApp greeting still has the Black Friday line.",
+ "asof": "2026-12-07",
+ "updated": "2026-12-07T07:40:46Z",
+ "updated_by": "Claude, morning refresh",
+ "note": "Every Dish at The Wake goes live Sat 12/12 and Fred's final is due Thu 12/10. 13 asks wait on Christine, none urgent; 4 passed their Fri 12/4 date.",
  "decisions": [
   {
-   "ask": "Approve the photo size standards + card checklist (3 quick questions)",
-   "urgency": "Medium",
-   "type": "Decision",
-   "due": "2026-12-09",
-   "card": "https://app.notion.com/p/42c98db6692b81dc9c1ac5091a49ddfa",
-   "item": "https://app.notion.com/p/42c98db6692b8166ae8fed3e879c0065"
-  },
-  {
-   "ask": "Approve the new VV Tips Instagram cover looks (one look per post type), or say which to change",
-   "urgency": "Medium",
-   "type": "Decision",
-   "due": "2026-12-09",
-   "card": "https://app.notion.com/p/42c98db6692b81a28292d12d409cdd2c",
-   "item": "https://claude.ai/artifact/6AxCReZxryeEg9VLHsxC6Q"
-  },
-  {
-   "ask": "Review pile: 18 finished cards. Flag any that need more work; the 5 clean ones close Sat 12/5",
+   "ask": "Review pile: flag any of the 18 finished cards that need more work; Sophia closes the rest (was due Fri 12/4)",
    "urgency": "Medium",
    "type": "Review",
    "due": "2026-12-04",
@@ -29,23 +13,23 @@
    "item": "https://app.notion.com/p/42698db6692b818dae81ef01c9431018"
   },
   {
-   "ask": "The White Rooms post: are they on the 12/27 Resilient Lady sailing, and where are the other 32 Canon photos?",
+   "ask": "Approve the new VV Tips Instagram cover looks (one per post type), or say which to change. Kathleen's template card is due Thu 12/10",
    "urgency": "Medium",
-   "type": "Question",
-   "due": "2026-12-04",
-   "card": "https://app.notion.com/p/41b98db6692b81cc851deada1ca0ebaf",
-   "item": "https://app.notion.com/p/41c98db6692b810b93c9de7deb8cf8b2"
+   "type": "Decision",
+   "due": "2026-12-09",
+   "card": "https://app.notion.com/p/42c98db6692b81a28292d12d409cdd2c",
+   "item": "https://claude.ai/artifact/6AxCReZxryeEg9VLHsxC6Q"
   },
   {
-   "ask": "GIPHY: the redo list (18 new words) goes to Kevin unless you change any",
+   "ask": "Photo size standards: answer the 3 quick questions in a comment on the card",
    "urgency": "Medium",
-   "type": "FYI",
-   "due": "2026-12-04",
-   "card": "https://app.notion.com/p/42698db6692b819794acdcd1880a4932",
-   "item": "https://app.notion.com/p/42398db6692b81fe80cfc1595365fcc1"
+   "type": "Decision",
+   "due": "2026-12-09",
+   "card": "https://app.notion.com/p/42c98db6692b81dc9c1ac5091a49ddfa",
+   "item": "https://app.notion.com/p/42c98db6692b8166ae8fed3e879c0065"
   },
   {
-   "ask": "Hootsuite: reconnect 4 Instagram accounts (needs your verification, about one sitting)",
+   "ask": "Hootsuite: reconnect the 4 Instagram accounts (needs your login, about one sitting), virginvoyagestips first",
    "urgency": "Medium",
    "type": "Review",
    "due": null,
@@ -53,23 +37,7 @@
    "item": "https://app.notion.com/p/42b98db6692b81498b35c629078a2198"
   },
   {
-   "ask": "Muse: read the playbook, connect with the safe settings, pick 3 plays to pilot",
-   "urgency": "High",
-   "type": "Review",
-   "due": null,
-   "card": "https://app.notion.com/p/42998db6692b815e82d6c9719c0d4631",
-   "item": "https://app.notion.com/p/41c98db6692b81f49a41ce26086e7b12"
-  },
-  {
-   "ask": "Costa Rica blog: Sophia QAs it and proposes a publish date unless you object",
-   "urgency": "Low",
-   "type": "FYI",
-   "due": "2026-12-04",
-   "card": "https://app.notion.com/p/41e98db6692b81a2ab07fd75299f13f4",
-   "item": "https://app.notion.com/3c598db6692b80598828ce72db3c8a85"
-  },
-  {
-   "ask": "FB group batch three (Dec 18 to Feb 11): read once, pick Monday photos, strike or reword",
+   "ask": "FB group batch three (Dec 18 to Feb 11): read once, pick the Monday photos, strike or reword. Kathleen schedules it by Fri 12/11",
    "urgency": "Low",
    "type": "Review",
    "due": "2026-12-04",
@@ -77,7 +45,7 @@
    "item": "https://app.notion.com/p/3f798db6692b8158b79dd681007e0b26"
   },
   {
-   "ask": "Blog to Facebook: 99 posts dated Tue/Thu/Sat, Dec 8 to Jul 31. Flag any row",
+   "ask": "Blog to Facebook: 99 posts dated Tue/Thu/Sat from Tue 12/8. Flag any row you want changed (photo and fact flags are in the NOTES column)",
    "urgency": "Low",
    "type": "FYI",
    "due": "2026-12-04",
@@ -85,7 +53,15 @@
    "item": "https://app.notion.com/p/3dc98db6692b81389b3ac9d6ef656006"
   },
   {
-   "ask": "JC's number: check your hello@ email signature and saved templates for the old 762 number (1 minute)",
+   "ask": "Costa Rica blog: QA'd and set to publish Tue 12/8. Say so on the card only if you want changes or a hold",
+   "urgency": "Low",
+   "type": "FYI",
+   "due": "2026-12-04",
+   "card": "https://app.notion.com/p/41e98db6692b81a2ab07fd75299f13f4",
+   "item": "https://app.notion.com/p/3c598db6692b80598828ce72db3c8a85"
+  },
+  {
+   "ask": "JC's number: check your hello@ signature and saved templates for the old 762 number, then reply 'done' (1 minute)",
    "urgency": "Low",
    "type": "Question",
    "due": "2026-12-04",
@@ -93,7 +69,7 @@
    "item": "https://app.notion.com/p/42698db6692b819d90b5cf34e500cc98"
   },
   {
-   "ask": "Competitive watchlist: apply 4 adds and 7 moves in your watchlist.json before the Tue 12/15 digest?",
+   "ask": "Competitive watchlist: yes or no to applying 4 adds and 7 moves in your Claude's watchlist.json before the Tue 12/15 digest",
    "urgency": "Low",
    "type": "Question",
    "due": "2026-12-14",
@@ -101,7 +77,7 @@
    "item": "https://app.notion.com/p/3fb98db6692b818eaadccd0c1212c129"
   },
   {
-   "ask": "Kevin's 3 edit cards are stalled since Oct/Nov: reassign to Fred, or park them?",
+   "ask": "Kevin's 3 stalled edit cards: one word per video (Fred, park or drop)",
    "urgency": "Low",
    "type": "Decision",
    "due": null,
@@ -109,7 +85,7 @@
    "item": "https://app.notion.com/p/42b98db6692b81b5ab00eabe2cc747d0"
   },
   {
-   "ask": "Alaska Food blog: keep, reword or remove the two 'my boyfriend' lines?",
+   "ask": "Alaska Food blog: keep, reword or remove the two 'my boyfriend' lines",
    "urgency": "Low",
    "type": "Decision",
    "due": null,
@@ -117,55 +93,29 @@
    "item": "https://app.notion.com/p/41a98db6692b818f9387c3293276e429"
   },
   {
-   "ask": "SeaCiety brief skill: OK to apply 3 small edits so Claude checks the dark red itself?",
-   "urgency": "Low",
-   "type": "Review",
-   "due": null,
-   "card": "https://app.notion.com/p/41c98db6692b81e682f3e682b1fb7855",
-   "item": "https://app.notion.com/p/3fe98db6692b81f6a4ddeb2f3c853680"
-  },
-  {
-   "ask": "Positive comments: pick which ones to read on the podcast or on camera",
+   "ask": "Positive comments: pick which ones to read on the podcast or on camera (top 5 already picked)",
    "urgency": "Low",
    "type": "Review",
    "due": null,
    "card": "https://app.notion.com/p/41c98db6692b8147a3aec8b9c8dcd634",
    "item": "https://app.notion.com/p/41c98db6692b8147a3aec8b9c8dcd634"
+  },
+  {
+   "ask": "SeaCiety brief skill: OK the 3 small edits so Claude checks the dark red itself (they go in your workspace)",
+   "urgency": "Low",
+   "type": "Review",
+   "due": null,
+   "card": "https://app.notion.com/p/41c98db6692b81e682f3e682b1fb7855",
+   "item": "https://app.notion.com/p/3fe98db6692b81f6a4ddeb2f3c853680"
   }
  ],
  "schedule": [
   {
-   "when": "2026-12-05",
-   "time": "9:00 AM",
-   "what": "YouTube live: The Virgin Voyages Cabin Most People Regret",
-   "who": "Fred, Kathleen",
-   "kind": "live"
-  },
-  {
-   "when": "2026-12-05",
-   "time": "",
-   "what": "Trial reel on @virginvoyagestips",
-   "who": "Kathleen",
-   "kind": "live"
-  },
-  {
-   "when": "2026-12-06",
-   "time": "All day",
-   "what": "Re-send the email to non-opens",
-   "who": "Christine"
-  },
-  {
-   "when": "2026-12-07",
-   "time": "1:30 PM",
-   "what": "Mediterranean 2028 reel re-post on @virginvoyagestips",
-   "who": "Kathleen",
-   "kind": "live"
-  },
-  {
    "when": "2026-12-07",
    "time": "",
-   "what": "The Wake final edit due",
-   "who": "Fred"
+   "what": "Trial reel week 3 (last of 3) on @virginvoyagestips",
+   "who": "Kathleen",
+   "kind": "live"
   },
   {
    "when": "2026-12-07",
@@ -174,51 +124,56 @@
    "who": "Christine"
   },
   {
-   "when": "2026-12-07",
-   "time": "",
-   "what": "Check Kit: Black Friday line out of the welcome series, then the Deal Emails reply",
-   "who": "Sophia"
+   "when": "2026-12-08",
+   "time": "10:13 AM",
+   "what": "Blog #42 live: Booking RockStar With Non-RockStar Friends",
+   "who": "Website",
+   "kind": "live"
   },
   {
    "when": "2026-12-08",
-   "time": "10:13 AM",
-   "what": "Blog #42 goes live: Booking RockStar With Non-RockStar Friends",
-   "who": "",
+   "time": "",
+   "what": "Costa Rica blog publishes (unless you say hold)",
+   "who": "Sophia",
    "kind": "live"
+  },
+  {
+   "when": "2026-12-08",
+   "time": "",
+   "what": "Fred: Test Kitchen B-roll second look and the sale video final due",
+   "who": "Fred"
+  },
+  {
+   "when": "2026-12-08",
+   "time": "9:00 PM",
+   "what": "Schedule Pinterest pins Jan 4 to 8 (now in the 30-day window)",
+   "who": "Sophia"
+  },
+  {
+   "when": "2026-12-09",
+   "time": "All day",
+   "what": "QA: 'Why our quote looks higher' stories (Meta)",
+   "who": "Sophia"
   },
   {
    "when": "2026-12-09",
    "time": "12:00 PM",
-   "what": "Film: Who an Adults-Only Cruise Is NOT For",
+   "what": "FILM: Who an Adults-Only Cruise Is NOT For",
    "who": "Christine",
    "link": "https://app.notion.com/p/3cd98db6692b8125b635e972ef3f807a"
   },
   {
    "when": "2026-12-09",
    "time": "1:00 PM",
-   "what": "'Why our quote looks higher' carousel + stories",
+   "what": "'Why our quote looks higher' carousel on 3 accounts",
    "who": "Kathleen",
    "kind": "live"
   },
   {
    "when": "2026-12-09",
    "time": "1:00 PM",
-   "what": "Hootsuite YouTube 2027 webinar",
-   "who": "Leoven"
-  },
-  {
-   "when": "2026-12-09",
-   "time": "",
-   "what": "Welcome series recommendations to you",
-   "who": "Sophia",
-   "link": "https://app.notion.com/p/3f098db6692b8198a219d3d1396c15a3"
-  },
-  {
-   "when": "2026-12-09",
-   "time": "",
-   "what": "Your call due: photo size standards + VV Tips cover looks",
-   "who": "Christine",
-   "link": "https://app.notion.com/p/42c98db6692b8166ae8fed3e879c0065"
+   "what": "Hootsuite webinar: YouTube strategy for 2027",
+   "who": "Leoven, Sophia"
   },
   {
    "when": "2026-12-10",
@@ -228,47 +183,106 @@
   },
   {
    "when": "2026-12-10",
+   "time": "",
+   "what": "Fred: Every Dish at The Wake final due",
+   "who": "Fred"
+  },
+  {
+   "when": "2026-12-10",
+   "time": "1:00 PM",
+   "what": "Giveaway #7 sail day post",
+   "who": "Kathleen",
+   "kind": "live"
+  },
+  {
+   "when": "2026-12-10",
    "time": "10:00 PM",
-   "what": "Cowork Session",
+   "what": "Co-work session",
    "who": "Christine, Sophia",
    "link": "https://meet.google.com/dzk-bsjm-gsf"
   },
   {
    "when": "2026-12-11",
+   "time": "All day",
+   "what": "Last day of FB group batch two posts is 12/16; batch three scheduled by today",
+   "who": "Kathleen"
+  },
+  {
+   "when": "2026-12-12",
    "time": "",
-   "what": "Email workflow proposal to you",
-   "who": "Sophia",
-   "link": "https://app.notion.com/p/42c98db6692b8158b97acd68508595fa"
+   "what": "YouTube: Every Dish at The Wake goes live",
+   "who": "Kathleen",
+   "kind": "live"
+  },
+  {
+   "when": "2026-12-12",
+   "time": "All day",
+   "what": "Opus Clip: use it and cancel it",
+   "who": "Christine"
+  },
+  {
+   "when": "2026-12-14",
+   "time": "All day",
+   "what": "Biweekly email goes out (first Sophia build)",
+   "who": "Christine, Sophia",
+   "kind": "live"
+  },
+  {
+   "when": "2026-12-14",
+   "time": "8:00 PM",
+   "what": "Weekly git push (team workspace sync)",
+   "who": "Christine"
+  },
+  {
+   "when": "2026-12-15",
+   "time": "10:07 AM",
+   "what": "Blog #22 live: Virgin Voyages Eat and Drink Festival",
+   "who": "Website",
+   "kind": "live"
   }
  ],
  "requests": [
   {
-   "r": "JC's 2 TikTok scripts",
-   "s": "Waiting on Christine",
-   "o": "Christine, JC",
-   "u": "Film with JC Fri 12/4; scripts are on the YouTube card",
-   "url": "https://app.notion.com/p/41c98db6692b812481eee59abb5fa796"
-  },
-  {
    "r": "Email workflow: Sophia builds, Kathleen QAs",
    "s": "In progress",
    "o": "Sophia, Kathleen",
-   "u": "11/30 email is off your list; Sophia builds from 12/14",
+   "u": "Sophia builds the first biweekly for Mon 12/14",
    "url": "https://app.notion.com/p/42198db6692b8166911cec3295654abc"
   },
   {
-   "r": "YouTube: lock the calendar, keep Fred on deadlines",
+   "r": "Kathleen and Leoven's work plan",
    "s": "In progress",
-   "o": "Sophia, Fred",
-   "u": "Cabin final done, live Sat 12/5. Dual Screen due Fri 12/4; The Wake final 12/7 (your notes plus 47 B-roll clips are in). Test Kitchen clip sent 12/3. Sound XML overdue, ETA asked",
-   "url": "https://app.notion.com/p/41c98db6692b814ebeeedc6b210750c5"
+   "o": "Sophia",
+   "u": "Stop, pause and archive list applied 12/4; handover, calendars and Meta filters by Dec 18",
+   "url": "https://app.notion.com/p/42698db6692b816bb72fc21b7ad87829"
+  },
+  {
+   "r": "Right Hand co-work session",
+   "s": "In progress",
+   "o": "Sophia, Christine",
+   "u": "Next co-work Thu 12/10",
+   "url": "https://app.notion.com/p/41c98db6692b81d5bfdec931a2e47fe8"
   },
   {
    "r": "Giveaway #8 (Mar 22 Brilliant Lady)",
    "s": "In progress",
    "o": "Sophia, Kathleen, Leoven",
-   "u": "Live since 11/23, back on your Facebook page; pinned Fri 12/4 after the sale",
+   "u": "Live since 11/23; launch carousel pinned on your FB Page after the sale",
    "url": "https://app.notion.com/p/41c98db6692b8167979adf962e379812"
+  },
+  {
+   "r": "JC's Instagram: collabs reach JC",
+   "s": "In progress",
+   "o": "Sophia",
+   "u": "First live run was the $3,920 reel Thu 12/3; next is the $2,940 reel Thu 12/10",
+   "url": "https://app.notion.com/p/41c98db6692b81768736c203a7072946"
+  },
+  {
+   "r": "Short videos in your example's format, for you and JC",
+   "s": "In progress",
+   "o": "Sophia",
+   "u": "54 videos and 10 script ideas ready; you pick which to shoot",
+   "url": "https://app.notion.com/p/42998db6692b819b95f6fa569bf2e2b0"
   },
   {
    "r": "Hootsuite or Metricool before renewal",
@@ -278,59 +292,45 @@
    "url": "https://app.notion.com/p/41c98db6692b81328b08c4e67cd92071"
   },
   {
-   "r": "Right Hand co-work session",
-   "s": "In progress",
-   "o": "Sophia, Christine",
-   "u": "12/3 session done; next Cowork Session Thu 12/10",
-   "url": "https://app.notion.com/p/41c98db6692b81d5bfdec931a2e47fe8"
+   "r": "YouTube: lock the calendar, keep Fred on deadlines",
+   "s": "With the team",
+   "o": "Sophia, Fred",
+   "u": "Cabin is done. Wake final due Thu 12/10 for Sat 12/12; Test Kitchen clips in, second look Tue 12/8. Fred stays until Lala finds a Final Cut editor",
+   "url": "https://app.notion.com/p/41c98db6692b814ebeeedc6b210750c5"
   },
   {
-   "r": "Kathleen and Leoven's work plan",
-   "s": "In progress",
+   "r": "YouTube playlists: every video in the right one",
+   "s": "With the team",
    "o": "Sophia",
-   "u": "Walkthrough done 12/3; cards stopped, paused, archived or set to Template. Plan due 12/18",
-   "url": "https://app.notion.com/p/42698db6692b816bb72fc21b7ad87829"
+   "u": "You OK'd the changes 12/7; Kathleen and Leoven make them by Fri 12/18, then you get a QA list",
+   "url": "https://app.notion.com/p/41c98db6692b813e9849c8d2f3ab3b81"
   },
   {
-   "r": "Short videos in your example's format, for you and JC",
-   "s": "In progress",
-   "o": "Sophia",
-   "u": "54 videos pulled and 10 script ideas drafted; next you pick which to shoot",
-   "url": "https://app.notion.com/p/42998db6692b819b95f6fa569bf2e2b0"
-  },
-  {
-   "r": "JC's Instagram: collabs reach JC",
-   "s": "In progress",
-   "o": "Sophia",
-   "u": "First live run done Thu 12/3: the $3,920 reel went out on all 7 placements incl. JC's IG, FB and TikTok",
-   "url": "https://app.notion.com/p/41c98db6692b81768736c203a7072946"
+   "r": "The White Rooms post (about 12/13)",
+   "s": "With the team",
+   "o": "Sophia, Leoven, Kathleen",
+   "u": "Photos and video in Drive (13 Canon is the full set); team links the band's Dec 27 sailing post",
+   "url": "https://app.notion.com/p/41c98db6692b810b93c9de7deb8cf8b2"
   },
   {
    "r": "Celebrity Cruises launch",
    "s": "With the team",
    "o": "Sophia, Christine",
-   "u": "/celebrity live and QA'd 12/2; closing photo swap and the public Celebrity playlist (with a Canva cover) by Fri 12/4",
+   "u": "/celebrity live; playlist stays Unlisted and the button is hidden until the first Celebrity video",
    "url": "https://app.notion.com/p/41c98db6692b8134979eecaab659c4b4"
   },
   {
    "r": "Book a Cruise page updates",
    "s": "With the team",
    "o": "Leoven, Kathleen",
-   "u": "Items 1 to 3 QA'd 12/2; Kathleen makes the Celebrity playlist public with a cover by Fri 12/4",
+   "u": "Items 1 to 3 QA'd; Celebrity button hidden for now",
    "url": "https://app.notion.com/p/42398db6692b813ba4d2f91365f0a641"
-  },
-  {
-   "r": "Cala's #7 value: price the Sea Terrace for 2",
-   "s": "With the team",
-   "o": "Kathleen, Leoven",
-   "u": "Re-price Fri 12/4, after the sale",
-   "url": "https://app.notion.com/p/41c98db6692b81f59ea2dfb2653d6736"
   },
   {
    "r": "Hootsuite YouTube 2027 webinar one-pager",
    "s": "With the team",
    "o": "Leoven, Sophia",
-   "u": "Leoven registers team@ by 12/1; webinar Dec 9, transcript by Dec 11",
+   "u": "Webinar Wed 12/9, 1 PM ET; transcript by Fri 12/11",
    "url": "https://app.notion.com/p/42398db6692b8129a1e5fbe89c997f93"
   },
   {
@@ -356,17 +356,171 @@
   }
  ],
  "request_counts": {
-  "Waiting on Christine": 9,
-  "In progress": 9,
-  "With the team": 5,
+  "Waiting on Christine": 12,
+  "In progress": 7,
+  "With the team": 7,
   "Waiting on someone else": 2,
   "Not started": 8
  },
  "cards": [
   {
-   "n": "PILOT: WordPress with Codex for Leoven",
+   "n": "Schedule FB Group Batch Three (Dec 18 to Feb 11)",
    "b": "Kathleen's Tasks",
    "s": "To do",
+   "p": [
+    "Kathleen"
+   ],
+   "due": "2026-12-11",
+   "url": "https://app.notion.com/p/42598db6692b81e3a165f8800ff61de5"
+  },
+  {
+   "n": "Create and schedule polls/posts in the FB group",
+   "b": "Kathleen's Tasks",
+   "s": "To do",
+   "p": [
+    "Kathleen",
+    "Leoven"
+   ],
+   "due": "2026-12-14",
+   "url": "https://app.notion.com/p/8a398db6692b8232b0a8017b0193b2d2"
+  },
+  {
+   "n": "Codex practice: switch 2026 to 2027 on the website",
+   "b": "Kathleen's Tasks",
+   "s": "To do",
+   "p": [
+    "Leoven"
+   ],
+   "due": "2026-12-10",
+   "url": "https://app.notion.com/p/42f98db6692b8108a8bbe73ae1ee2aed"
+  },
+  {
+   "n": "Switch 2026 to 2027 everywhere except the website",
+   "b": "Kathleen's Tasks",
+   "s": "To do",
+   "p": [
+    "Kathleen"
+   ],
+   "due": "2026-12-15",
+   "url": "https://app.notion.com/p/42f98db6692b8191bb34cd37631bec42"
+  },
+  {
+   "n": "Update the VV YouTube playlists (approved plan)",
+   "b": "Kathleen's Tasks",
+   "s": "To do",
+   "p": [
+    "Kathleen"
+   ],
+   "due": "2026-12-18",
+   "url": "https://app.notion.com/p/42f98db6692b815983fad5307c77c512"
+  },
+  {
+   "n": "Build 2 Canva cover templates: Cream band + Corner tag",
+   "b": "Kathleen's Tasks",
+   "s": "To do",
+   "p": [
+    "Kathleen"
+   ],
+   "due": "2026-12-10",
+   "url": "https://app.notion.com/p/42f98db6692b81a1a180f10b0d089440"
+  },
+  {
+   "n": "Trial reels week 4 (Thu 12/10, Sat 12/12)",
+   "b": "Kathleen's Tasks",
+   "s": "To do",
+   "p": [
+    "Kathleen"
+   ],
+   "due": "2026-12-12",
+   "url": "https://app.notion.com/p/42b98db6692b817e8b29e255b3f8d662"
+  },
+  {
+   "n": "Book a Cruise page: Christine's 11/25 updates",
+   "b": "Kathleen's Tasks",
+   "s": "Doing",
+   "p": [
+    "Kathleen"
+   ],
+   "due": null,
+   "url": "https://app.notion.com/p/42398db6692b812ba759e31b22e7d3fe"
+  },
+  {
+   "n": "Wave Sale: post questions in Slack, add answers to the FAQ",
+   "b": "Kathleen's Tasks",
+   "s": "Doing",
+   "p": [
+    "Kathleen",
+    "Leoven"
+   ],
+   "due": "2026-12-11",
+   "url": "https://app.notion.com/p/40e98db6692b814593bbdca13b4e9eb5"
+  },
+  {
+   "n": "Add emails to the list from the giveaway",
+   "b": "Kathleen's Tasks",
+   "s": "Doing",
+   "p": [
+    "Kathleen",
+    "Leoven"
+   ],
+   "due": "2026-12-14",
+   "url": "https://app.notion.com/p/3a698db6692b80faaa6de2622d478b31"
+  },
+  {
+   "n": "Weekly check: is Instagram Feature available yet?",
+   "b": "Kathleen's Tasks",
+   "s": "Doing",
+   "p": [
+    "Kathleen",
+    "Leoven"
+   ],
+   "due": "2026-12-14",
+   "url": "https://app.notion.com/p/41398db6692b816895e7c739a485ee84"
+  },
+  {
+   "n": "Move Your Sailing page: remove 762 and publish",
+   "b": "Kathleen's Tasks",
+   "s": "Doing",
+   "p": [
+    "Kathleen"
+   ],
+   "due": "2026-12-09",
+   "url": "https://app.notion.com/p/40698db6692b818b972ee023641dacab"
+  },
+  {
+   "n": "GIPHY step 4: new words from Kevin, re-upload",
+   "b": "Kathleen's Tasks",
+   "s": "Doing",
+   "p": [
+    "Leoven"
+   ],
+   "due": "2026-12-10",
+   "url": "https://app.notion.com/p/42998db6692b811db60ac169ca80eb07"
+  },
+  {
+   "n": "Hootsuite YouTube 2027 webinar + transcript",
+   "b": "Kathleen's Tasks",
+   "s": "Doing",
+   "p": [
+    "Leoven"
+   ],
+   "due": "2026-12-11",
+   "url": "https://app.notion.com/p/42398db6692b8125b4e7d26df8569d69"
+  },
+  {
+   "n": "'Why our quote looks higher' carousel + stories, Wed 12/9",
+   "b": "Kathleen's Tasks",
+   "s": "Doing",
+   "p": [
+    "Kathleen"
+   ],
+   "due": "2026-12-10",
+   "url": "https://app.notion.com/p/42198db6692b81e79b7af73ac814a904"
+  },
+  {
+   "n": "PILOT: WordPress with Codex for Leoven",
+   "b": "Kathleen's Tasks",
+   "s": "Doing",
    "p": [
     "Leoven"
    ],
@@ -374,12 +528,34 @@
    "url": "https://app.notion.com/p/42398db6692b8169ab79ea68104bed45"
   },
   {
-   "n": "Costa Rica blog posts",
+   "n": "Trial reels week 3 (Thu 12/3, Sat 12/5, Mon 12/7)",
    "b": "Kathleen's Tasks",
-   "s": "Christine",
-   "p": [],
-   "due": "2026-09-04",
-   "url": "https://app.notion.com/p/3c598db6692b80598828ce72db3c8a85"
+   "s": "Doing",
+   "p": [
+    "Kathleen"
+   ],
+   "due": "2026-12-08",
+   "url": "https://app.notion.com/p/42298db6692b81a68e27e45a7b8052d2"
+  },
+  {
+   "n": "Monthly thank-you to top FB group members",
+   "b": "Kathleen's Tasks",
+   "s": "Doing",
+   "p": [
+    "Kathleen"
+   ],
+   "due": "2026-12-16",
+   "url": "https://app.notion.com/p/3c498db6692b803db1d3f0b225e78993"
+  },
+  {
+   "n": "Giveaway #8: teaser and launch posts (unpin 2/13)",
+   "b": "Kathleen's Tasks",
+   "s": "Doing",
+   "p": [
+    "Kathleen"
+   ],
+   "due": "2027-02-13",
+   "url": "https://app.notion.com/p/41d98db6692b81d698aaddf2d1f5ac1c"
   },
   {
    "n": "ChatGPT AI Authority Hacker course",
@@ -393,45 +569,44 @@
    "url": "https://app.notion.com/p/3e998db6692b800e96ebfb0776e7e2c4"
   },
   {
-   "n": "Opus clips: pull and log 5 new videos",
+   "n": "Wave Season deal emails",
    "b": "Kathleen's Tasks",
-   "s": "Christine",
+   "s": "Sophia QA",
    "p": [
     "Kathleen"
    ],
-   "due": "2026-10-20",
-   "url": "https://app.notion.com/p/3f998db6692b81f1b4f5ec3f04a5b2e7"
+   "due": "2026-12-04",
+   "url": "https://app.notion.com/p/40598db6692b81178942e1e00db05d66"
   },
   {
-   "n": "VV Answer Bank: comment + DM exports",
+   "n": "Lightroom: first-pass edit the 360 photos",
    "b": "Kathleen's Tasks",
-   "s": "Christine",
-   "p": [
-    "Kathleen",
-    "Leoven"
-   ],
-   "due": "2026-10-30",
-   "url": "https://app.notion.com/p/40698db6692b81cea24bf67712e1e398"
-  },
-  {
-   "n": "GIPHY step 3: upload batch 2 and review",
-   "b": "Kathleen's Tasks",
-   "s": "Christine",
+   "s": "Sophia QA",
    "p": [
     "Leoven"
    ],
-   "due": "2026-11-05",
-   "url": "https://app.notion.com/p/40a98db6692b81279836d2a849af9969"
+   "due": "2026-12-04",
+   "url": "https://app.notion.com/p/40798db6692b81eba02cc51949d0b8cd"
   },
   {
-   "n": "Free music library test",
+   "n": "$2,940 Price Watch reel, Thu 12/10 11:30 AM ET",
    "b": "Kathleen's Tasks",
-   "s": "Christine",
+   "s": "Sophia QA",
    "p": [
     "Kathleen"
    ],
-   "due": "2026-11-10",
-   "url": "https://app.notion.com/p/40798db6692b81f4b354fbb2e12e2426"
+   "due": "2026-12-07",
+   "url": "https://app.notion.com/p/42b98db6692b8187b774ca348bd65060"
+  },
+  {
+   "n": "Hootsuite fixes: JC collab tags + Thu 12/10 too full",
+   "b": "Kathleen's Tasks",
+   "s": "Sophia QA",
+   "p": [
+    "Kathleen"
+   ],
+   "due": "2026-12-07",
+   "url": "https://app.notion.com/p/42c98db6692b8102b7cfd4bf42bd6a2f"
   },
   {
    "n": "Facebook back-catalog: Batch 3",
@@ -442,7 +617,7 @@
    "url": "https://app.notion.com/p/3e598db6692b811cb0b2e0ab34aea4d9"
   },
   {
-   "n": "Lightroom: finish every open set",
+   "n": "Lightroom: finish every open set, export to EDITED PHOTOS",
    "b": "Kathleen's Tasks",
    "s": "Christine",
    "p": [
@@ -463,99 +638,6 @@
    "url": "https://app.notion.com/p/42298db6692b81e69c42e98b6379a52d"
   },
   {
-   "n": "Register for Hootsuite YouTube 2027 webinar",
-   "b": "Kathleen's Tasks",
-   "s": "Doing",
-   "p": [
-    "Leoven"
-   ],
-   "due": "2026-12-01",
-   "url": "https://app.notion.com/p/42398db6692b8125b4e7d26df8569d69"
-  },
-  {
-   "n": "Lightroom: blog photos, Cabin Types",
-   "b": "Kathleen's Tasks",
-   "s": "Doing",
-   "p": [
-    "Leoven"
-   ],
-   "due": "2026-12-03",
-   "url": "https://app.notion.com/p/42598db6692b81c9ba7bea0590abe71d"
-  },
-  {
-   "n": "Book a Cruise page: Celebrity playlist public with a cover",
-   "b": "Kathleen's Tasks",
-   "s": "Doing",
-   "p": [
-    "Kathleen"
-   ],
-   "due": "2026-12-04",
-   "url": "https://app.notion.com/p/42398db6692b812ba759e31b22e7d3fe"
-  },
-  {
-   "n": "Build the Celebrity landing page: closing photo swap",
-   "b": "Kathleen's Tasks",
-   "s": "Doing",
-   "p": [
-    "Kathleen",
-    "Leoven"
-   ],
-   "due": "2026-12-04",
-   "url": "https://app.notion.com/p/3e998db6692b81e686e0dd913d0167f0"
-  },
-  {
-   "n": "Wave Sale: questions in Slack, answers to the FAQ",
-   "b": "Kathleen's Tasks",
-   "s": "Doing",
-   "p": [
-    "Kathleen",
-    "Leoven"
-   ],
-   "due": "2026-12-04",
-   "url": "https://app.notion.com/p/40e98db6692b814593bbdca13b4e9eb5"
-  },
-  {
-   "n": "Wave Season: deal emails",
-   "b": "Kathleen's Tasks",
-   "s": "Doing",
-   "p": [
-    "Kathleen"
-   ],
-   "due": "2026-12-04",
-   "url": "https://app.notion.com/p/40598db6692b81178942e1e00db05d66"
-  },
-  {
-   "n": "Lightroom: first-pass edit the 360 photos",
-   "b": "Kathleen's Tasks",
-   "s": "Doing",
-   "p": [
-    "Leoven"
-   ],
-   "due": "2026-12-04",
-   "url": "https://app.notion.com/p/40798db6692b81eba02cc51949d0b8cd"
-  },
-  {
-   "n": "GIPHY: watch the Loom, use our GIFs in the group",
-   "b": "Kathleen's Tasks",
-   "s": "To do",
-   "p": [
-    "Kathleen",
-    "Leoven"
-   ],
-   "due": "2026-12-04",
-   "url": "https://app.notion.com/p/42698db6692b8178ac6ade13c5ebaa52"
-  },
-  {
-   "n": "Post trial reels week 3 on @virginvoyagestips",
-   "b": "Kathleen's Tasks",
-   "s": "To do",
-   "p": [
-    "Kathleen"
-   ],
-   "due": "2026-12-05",
-   "url": "https://app.notion.com/p/42298db6692b81a68e27e45a7b8052d2"
-  },
-  {
    "n": "Lightroom: edit and sort the CL + JC photos",
    "b": "Kathleen's Tasks",
    "s": "Christine",
@@ -566,157 +648,73 @@
    "url": "https://app.notion.com/p/42398db6692b81508c91f1201fb1f16a"
   },
   {
-   "n": "Add giveaway emails to the list",
+   "n": "YouTube backend: The Cabin Most People Regret",
    "b": "Kathleen's Tasks",
-   "s": "Doing",
-   "p": [
-    "Kathleen",
-    "Leoven"
-   ],
-   "due": "2026-12-07",
-   "url": "https://app.notion.com/p/3a698db6692b80faaa6de2622d478b31"
-  },
-  {
-   "n": "Weekly check: Instagram 'Feature' available?",
-   "b": "Kathleen's Tasks",
-   "s": "Doing",
-   "p": [
-    "Kathleen",
-    "Leoven"
-   ],
-   "due": "2026-12-07",
-   "url": "https://app.notion.com/p/41398db6692b816895e7c739a485ee84"
-  },
-  {
-   "n": "Schedule the Happenings Cast reel (Dec 10 or later)",
-   "b": "Kathleen's Tasks",
-   "s": "To do",
-   "p": [
-    "Kathleen"
-   ],
-   "due": "2026-12-07",
-   "url": "https://app.notion.com/p/42798db6692b814e9524f432415f5e49"
-  },
-  {
-   "n": "Re-post the Mediterranean 2028 reel, Mon 12/7",
-   "b": "Kathleen's Tasks",
-   "s": "To do",
-   "p": [
-    "Kathleen"
-   ],
-   "due": "2026-12-07",
-   "url": "https://app.notion.com/p/42a98db6692b8122a278ef1fa5e6c679"
-  },
-  {
-   "n": "Move Your Sailing page: remove the old number and publish",
-   "b": "Kathleen's Tasks",
-   "s": "Doing",
-   "p": [
-    "Kathleen"
-   ],
-   "due": "2026-12-08",
-   "url": "https://app.notion.com/p/40698db6692b818b972ee023641dacab"
-  },
-  {
-   "n": "Schedule 'Why our quote looks higher' carousel + stories",
-   "b": "Kathleen's Tasks",
-   "s": "Doing",
-   "p": [
-    "Kathleen"
-   ],
-   "due": "2026-12-10",
-   "url": "https://app.notion.com/p/42198db6692b81e79b7af73ac814a904"
-  },
-  {
-   "n": "GIPHY step 4: new words from Kevin, re-upload",
-   "b": "Kathleen's Tasks",
-   "s": "Doing",
-   "p": [
-    "Leoven"
-   ],
-   "due": "2026-12-10",
-   "url": "https://app.notion.com/p/42998db6692b811db60ac169ca80eb07"
-  },
-  {
-   "n": "Schedule FB group batch three",
-   "b": "Kathleen's Tasks",
-   "s": "To do",
-   "p": [
-    "Kathleen"
-   ],
-   "due": "2026-12-11",
-   "url": "https://app.notion.com/p/42598db6692b81e3a165f8800ff61de5"
-  },
-  {
-   "n": "Lightroom: blog photos, CEO Challenge",
-   "b": "Kathleen's Tasks",
-   "s": "To do",
-   "p": [
-    "Leoven"
-   ],
-   "due": "2026-12-11",
-   "url": "https://app.notion.com/p/42698db6692b814f9bede3ac5c4da446"
-  },
-  {
-   "n": "Schedule the Cruise News 1 reel for early Feb",
-   "b": "Kathleen's Tasks",
-   "s": "To do",
-   "p": [
-    "Kathleen"
-   ],
-   "due": "2026-12-12",
-   "url": "https://app.notion.com/p/42698db6692b81de8a72ebaa0f8a2a60"
-  },
-  {
-   "n": "Create and schedule polls in the Facebook group",
-   "b": "Kathleen's Tasks",
-   "s": "To do",
-   "p": [
-    "Kathleen",
-    "Leoven"
-   ],
-   "due": "2026-12-14",
-   "url": "https://app.notion.com/p/8a398db6692b8232b0a8017b0193b2d2"
-  },
-  {
-   "n": "Monthly thank-you to top group members",
-   "b": "Kathleen's Tasks",
-   "s": "Doing",
-   "p": [
-    "Kathleen"
-   ],
-   "due": "2026-12-16",
-   "url": "https://app.notion.com/p/3c498db6692b803db1d3f0b225e78993"
-  },
-  {
-   "n": "Giveaway #8 teaser and launch from Hootsuite drafts",
-   "b": "Kathleen's Tasks",
-   "s": "Doing",
-   "p": [
-    "Kathleen"
-   ],
-   "due": "2027-02-13",
-   "url": "https://app.notion.com/p/41d98db6692b81d698aaddf2d1f5ac1c"
-  },
-  {
-   "n": "Seacademy: fact-check each course into the VV brain",
-   "b": "Sophia's Work Dashboard",
    "s": "Christine",
+   "p": [
+    "Kathleen"
+   ],
+   "due": "2026-12-03",
+   "url": "https://app.notion.com/p/42a98db6692b81cc83aaff72cbc4c27f"
+  },
+  {
+   "n": "GIPHY step 3: upload batch 2 and review",
+   "b": "Kathleen's Tasks",
+   "s": "Christine",
+   "p": [
+    "Leoven"
+   ],
+   "due": "2026-11-05",
+   "url": "https://app.notion.com/p/40a98db6692b81279836d2a849af9969"
+  },
+  {
+   "n": "VV Answer Bank: comment + DM exports",
+   "b": "Kathleen's Tasks",
+   "s": "Christine",
+   "p": [
+    "Kathleen",
+    "Leoven"
+   ],
+   "due": "2026-10-30",
+   "url": "https://app.notion.com/p/40698db6692b81cea24bf67712e1e398"
+  },
+  {
+   "n": "Costa Rica blog posts",
+   "b": "Kathleen's Tasks",
+   "s": "Christine",
+   "p": [],
+   "due": "2026-09-04",
+   "url": "https://app.notion.com/p/3c598db6692b80598828ce72db3c8a85"
+  },
+  {
+   "n": "Opus clips: pull and log 5 new videos",
+   "b": "Kathleen's Tasks",
+   "s": "Christine",
+   "p": [
+    "Kathleen"
+   ],
+   "due": "2026-10-20",
+   "url": "https://app.notion.com/p/3f998db6692b81f1b4f5ec3f04a5b2e7"
+  },
+  {
+   "n": "Welcome email series: build, QA, launch (7 emails)",
+   "b": "Sophia's Work Dashboard",
+   "s": "Doing",
    "p": [
     "Sophia"
    ],
-   "due": null,
-   "url": "https://app.notion.com/p/40798db6692b810095f8c7c4bd94ebef"
+   "due": "2026-12-09",
+   "url": "https://app.notion.com/p/3f098db6692b8198a219d3d1396c15a3"
   },
   {
-   "n": "Blog Cleanup part 2: links, hub index, master sheet",
+   "n": "Facebook Group: own the batch packet",
    "b": "Sophia's Work Dashboard",
-   "s": "Christine",
+   "s": "Doing",
    "p": [
     "Sophia"
    ],
-   "due": null,
-   "url": "https://app.notion.com/p/41a98db6692b818f9387c3293276e429"
+   "due": "2026-12-07",
+   "url": "https://app.notion.com/p/3f798db6692b8158b79dd681007e0b26"
   },
   {
    "n": "BLOG BUILD: Cabin Types, all 10 rooms",
@@ -729,74 +727,24 @@
    "url": "https://app.notion.com/p/42598db6692b8104a934ff151dfe12bf"
   },
   {
-   "n": "Crew Shoutouts: past posts and performance",
+   "n": "Email workflow: Claude builds, Kathleen QAs, Christine schedules",
    "b": "Sophia's Work Dashboard",
-   "s": "Christine",
+   "s": "To do",
    "p": [
     "Sophia"
    ],
-   "due": "2026-11-09",
-   "url": "https://app.notion.com/p/40c98db6692b8129bb61e419140d4cf4"
+   "due": "2026-12-11",
+   "url": "https://app.notion.com/p/42c98db6692b8158b97acd68508595fa"
   },
   {
-   "n": "Blog Cleanup: repair the 250 live posts",
+   "n": "Reply brain in Codex for Kathleen and Leoven",
    "b": "Sophia's Work Dashboard",
-   "s": "Christine",
+   "s": "To do",
    "p": [
     "Sophia"
    ],
-   "due": "2026-11-18",
-   "url": "https://app.notion.com/p/3fb98db6692b812587c1f77716bbf22a"
-  },
-  {
-   "n": "BLOG BUILD: Halloween on Virgin Voyages",
-   "b": "Sophia's Work Dashboard",
-   "s": "Christine",
-   "p": [
-    "Sophia"
-   ],
-   "due": "2026-11-18",
-   "url": "https://app.notion.com/p/41598db6692b81ef8446f9c8a3741730"
-  },
-  {
-   "n": "Claude + Hootsuite: what it means for us",
-   "b": "Sophia's Work Dashboard",
-   "s": "Christine",
-   "p": [
-    "Sophia"
-   ],
-   "due": "2026-11-20",
-   "url": "https://app.notion.com/p/40c98db6692b81bab15dc6f076febb16"
-  },
-  {
-   "n": "BLOG BUILD: 3 posts from Wrong RockStar Suite",
-   "b": "Sophia's Work Dashboard",
-   "s": "Christine",
-   "p": [
-    "Sophia"
-   ],
-   "due": "2026-11-25",
-   "url": "https://app.notion.com/p/41398db6692b814381c3c0dc72e2e115"
-  },
-  {
-   "n": "Cabin EXPLAINED: first-look checklist",
-   "b": "Sophia's Work Dashboard",
-   "s": "Christine",
-   "p": [
-    "Sophia"
-   ],
-   "due": "2026-11-25",
-   "url": "https://app.notion.com/p/42298db6692b81578704fbe4d776f32c"
-  },
-  {
-   "n": "Giveaway #8: own the run",
-   "b": "Sophia's Work Dashboard",
-   "s": "Christine",
-   "p": [
-    "Sophia"
-   ],
-   "due": "2026-11-27",
-   "url": "https://app.notion.com/p/41798db6692b816ebe7ffee6981359ce"
+   "due": "2026-12-18",
+   "url": "https://app.notion.com/p/42c98db6692b811a86bcf373a43e8acc"
   },
   {
    "n": "Welcome series: 6-week look-back",
@@ -811,7 +759,7 @@
   {
    "n": "Competitive Watch: The Wave sale",
    "b": "Sophia's Work Dashboard",
-   "s": "Doing",
+   "s": "Christine",
    "p": [
     "Sophia"
    ],
@@ -819,54 +767,84 @@
    "url": "https://app.notion.com/p/40e98db6692b8143af76d208b551b30b"
   },
   {
-   "n": "Facebook Group: own the batch packet",
+   "n": "BLOG BUILD: 3 posts from Wrong RockStar Suite",
    "b": "Sophia's Work Dashboard",
-   "s": "Doing",
+   "s": "Christine",
    "p": [
     "Sophia"
    ],
-   "due": "2026-12-07",
-   "url": "https://app.notion.com/p/3f798db6692b8158b79dd681007e0b26"
+   "due": "2026-11-25",
+   "url": "https://app.notion.com/p/41398db6692b814381c3c0dc72e2e115"
   },
   {
-   "n": "The Cabin Most People Regret (live 12/5): Fred's two fixes",
+   "n": "BLOG BUILD: Halloween on Virgin Voyages",
+   "b": "Sophia's Work Dashboard",
+   "s": "Christine",
+   "p": [
+    "Sophia"
+   ],
+   "due": "2026-11-18",
+   "url": "https://app.notion.com/p/41598db6692b81ef8446f9c8a3741730"
+  },
+  {
+   "n": "Giveaway #8: own the run",
+   "b": "Sophia's Work Dashboard",
+   "s": "Christine",
+   "p": [
+    "Sophia"
+   ],
+   "due": "2026-11-27",
+   "url": "https://app.notion.com/p/41798db6692b816ebe7ffee6981359ce"
+  },
+  {
+   "n": "Blog Cleanup part 2: links, hub index, master sheet",
+   "b": "Sophia's Work Dashboard",
+   "s": "Christine",
+   "p": [
+    "Sophia"
+   ],
+   "due": null,
+   "url": "https://app.notion.com/p/41a98db6692b818f9387c3293276e429"
+  },
+  {
+   "n": "Seacademy: fact-check each course into the VV brain",
+   "b": "Sophia's Work Dashboard",
+   "s": "Christine",
+   "p": [
+    "Sophia"
+   ],
+   "due": null,
+   "url": "https://app.notion.com/p/40798db6692b810095f8c7c4bd94ebef"
+  },
+  {
+   "n": "Every Dish at The Wake (live 12/12): final edit",
    "b": "YouTube Videos",
    "s": "Doing",
    "p": [
     "Fred"
    ],
-   "due": "2026-12-03",
-   "url": "https://app.notion.com/p/36398db6692b81f097e9fac4f9c71368"
-  },
-  {
-   "n": "Every Dish at The Wake (live 12/12): your V2 final pass",
-   "b": "YouTube Videos",
-   "s": "Christine",
-   "p": [
-    "Fred"
-   ],
-   "due": "2026-12-04",
+   "due": "2026-12-10",
    "url": "https://app.notion.com/p/3e098db6692b80eca725db6dd5cc818c"
   },
   {
-   "n": "Test Kitchen: your B-roll handoff to Fred (live 12/19)",
+   "n": "Test Kitchen (live 12/19): B-roll second look",
    "b": "YouTube Videos",
-   "s": "Christine",
+   "s": "Doing",
    "p": [
     "Fred"
    ],
-   "due": "2026-11-24",
+   "due": "2026-12-08",
    "url": "https://app.notion.com/p/3ee98db6692b81149218d6bb50eb8cbc"
   },
   {
-   "n": "Every dish at Pink Agave (not filmed yet)",
+   "n": "Most People Book the Virgin Voyages Sale Wrong: final edit sprint",
    "b": "YouTube Videos",
-   "s": "Christine",
+   "s": "Doing",
    "p": [
     "Fred"
    ],
-   "due": null,
-   "url": "https://app.notion.com/p/3ee98db6692b8165903acc1eb4d42328"
+   "due": "2026-12-08",
+   "url": "https://app.notion.com/p/42b98db6692b817184aed975b76b1a27"
   },
   {
    "n": "Sound project: Fred's sound XML template (promised 11/27)",
@@ -879,6 +857,44 @@
    "url": "https://app.notion.com/p/3f598db6692b8122aba3dc861f6fbf75"
   },
   {
+   "n": "Dual Screen Shorts, Valiant Lady batch: your final feedback",
+   "b": "YouTube Videos",
+   "s": "Christine",
+   "p": [
+    "Fred"
+   ],
+   "due": "2026-12-05",
+   "url": "https://app.notion.com/p/42a98db6692b81ad9ef4e760e4146691"
+  },
+  {
+   "n": "Grand Turk: Our Honest Full Day (Kevin to confirm 12/18)",
+   "b": "YouTube Videos",
+   "s": "Doing",
+   "p": [
+    "Kevin"
+   ],
+   "due": "2026-12-18",
+   "url": "https://app.notion.com/p/3f098db6692b8124b40bc2a282d771bb"
+  },
+  {
+   "n": "St. Maarten port vlog (Kevin to confirm status by 12/9)",
+   "b": "YouTube Videos",
+   "s": "Doing",
+   "p": [
+    "Kevin"
+   ],
+   "due": "2026-12-09",
+   "url": "https://app.notion.com/p/3e898db6692b80b3a0c0cc421b105eec"
+  },
+  {
+   "n": "Film: Who an Adults-Only Cruise Is NOT For (Wed 12/9)",
+   "b": "YouTube Videos",
+   "s": "Christine",
+   "p": [],
+   "due": "2026-12-09",
+   "url": "https://app.notion.com/p/3cd98db6692b8125b635e972ef3f807a"
+  },
+  {
    "n": "Wave Season ads for Pamela: film the 45-second ad and the story ad",
    "b": "YouTube Videos",
    "s": "Christine",
@@ -887,66 +903,32 @@
    "url": "https://app.notion.com/p/42a98db6692b81228997c28a8255b2e6"
   },
   {
-   "n": "Grand Turk: Our Honest Full Day (Kevin first look)",
+   "n": "Worth It or Overrated? 11 videos with JC (set for Fri 12/4)",
    "b": "YouTube Videos",
-   "s": "Doing",
-   "p": [
-    "Kevin"
-   ],
-   "due": "2026-11-05",
-   "url": "https://app.notion.com/p/3f098db6692b8124b40bc2a282d771bb"
+   "s": "Christine",
+   "p": [],
+   "due": "2026-12-04",
+   "url": "https://app.notion.com/p/42c98db6692b81759186cd55498430d7"
+  },
+  {
+   "n": "GIPHY filming: 165-GIF shot list (looks 01 to 05 at home)",
+   "b": "YouTube Videos",
+   "s": "To do",
+   "p": [],
+   "due": null,
+   "url": "https://app.notion.com/p/42798db6692b811d9133c6b8474bd3c3"
   }
  ],
  "routines": {
-  "Kathleen": 29,
+  "Kathleen": 20,
   "Leoven": 5,
-  "Sophia": 8
+  "Sophia": 9
  },
  "tidy": [
   {
-   "n": "Adults-only video request row",
-   "why": "Issues Log closed 12/2 (filming pushed; calendar says Wed 12/9, 12 PM). The request row still waits on Christine and says Dec 3",
-   "url": "https://app.notion.com/p/42398db6692b812bb138f2871ca323df"
-  },
-  {
-   "n": "Work plan walkthrough date",
-   "why": "Calendar has it Thu 12/3, 2 PM Manila; the request row still says Wed 12/2",
-   "url": "https://app.notion.com/p/42698db6692b816bb72fc21b7ad87829"
-  },
-  {
-   "n": "Two FYIs on the Issues Log",
-   "why": "'4 blog drafts all set' and '12/2 wrap' need nothing from Christine; close them once she has seen them so Needs Christine stays short",
-   "url": "https://app.notion.com/p/42a98db6692b8136bb64c289d36cedb2"
-  },
-  {
-   "n": "What's New on Virgin Voyages? Ranked",
-   "why": "Live 11/20; captions check was due 11/23, card still at YouTube Backend",
-   "url": "https://app.notion.com/p/41c98db6692b8191a6e4e8909dccf708"
-  },
-  {
-   "n": "Editing Standards template",
-   "why": "Christine closed this 11/27; the card still says Not started",
-   "url": "https://app.notion.com/p/40e98db6692b81c88d76ee3350cee026"
-  },
-  {
-   "n": "Black Friday Preview: 2 talking heads",
-   "why": "Due 11/4 and the sale ends 12/3; finish or archive",
-   "url": "https://app.notion.com/p/40e98db6692b81459c9fc03748492900"
-  },
-  {
-   "n": "Pink Agave go-live",
-   "why": "Card says 12/13, the content calendar says 12/26",
-   "url": "https://app.notion.com/p/3ee98db6692b8165903acc1eb4d42328"
-  },
-  {
-   "n": "The Virgin Voyages Price You See Is Not the Price You Think",
-   "why": "Live 10/25; card still at YouTube Backend",
-   "url": "https://app.notion.com/p/38698db6692b8018a373cfc60c7658bc"
-  },
-  {
-   "n": "Royal Caribbean to Virgin Voyages: Watch This First!",
-   "why": "Live 10/18; card still at YouTube Backend",
-   "url": "https://app.notion.com/p/3cd98db6692b81a2883bfeb90d22625c"
+   "n": "The Cabin Most People Regret",
+   "why": "Go-live was Sat 12/5; the video card still says YouTube Backend and Kathleen's backend card sits in Christine's review",
+   "url": "https://app.notion.com/p/36398db6692b81f097e9fac4f9c71368"
   },
   {
    "n": "Most People Miss the Biggest Virgin Voyages Deal",
@@ -954,41 +936,47 @@
    "url": "https://app.notion.com/p/3e698db6692b80f4afe6cab4d379cb09"
   },
   {
-   "n": "20 Cruise Ship Mistakes I've Seen",
-   "why": "Live 10/4; card still at YouTube Backend",
-   "url": "https://app.notion.com/p/3c498db6692b81d981bbc426b76f29da"
+   "n": "Canva cover templates card",
+   "why": "Out to Kathleen (due 12/10) before Christine approved the cover looks; the Issues Log ask is still open",
+   "url": "https://app.notion.com/p/42f98db6692b81a1a180f10b0d089440"
+  },
+  {
+   "n": "$2,940 Price Watch reel",
+   "why": "Card says Thu 12/10, 11:30 AM ET; Hootsuite shows nothing at 11:30 on our accounts that day. Check in QA",
+   "url": "https://app.notion.com/p/42b98db6692b8187b774ca348bd65060"
+  },
+  {
+   "n": "Muse Issues Log row",
+   "why": "Closed 12/7 with no answer; the request row still waits on Christine",
+   "url": "https://app.notion.com/p/42998db6692b815e82d6c9719c0d4631"
+  },
+  {
+   "n": "GIPHY request row",
+   "why": "Christine OK'd the redo list Dec 6 (Issues Log); the row still waits on her",
+   "url": "https://app.notion.com/p/42398db6692b81fe80cfc1595365fcc1"
+  },
+  {
+   "n": "Giveaway playbook pin steps row",
+   "why": "Issues Log folded it into the Jan 11 playbook update; the row still waits on Christine",
+   "url": "https://app.notion.com/p/41c98db6692b8165af5fe69a4f81005a"
+  },
+  {
+   "n": "Adults-only video request row",
+   "why": "Issues Log closed 12/2 (filming moved to Wed 12/9); the row still waits on Christine and says Dec 3",
+   "url": "https://app.notion.com/p/42398db6692b812bb138f2871ca323df"
+  },
+  {
+   "n": "Celebrity launch and Book a Cruise rows",
+   "why": "Both still say 'make the playlist public by 12/4'; the 12/3 plan keeps it Unlisted and hides the button",
+   "url": "https://app.notion.com/p/41c98db6692b8134979eecaab659c4b4"
+  },
+  {
+   "n": "ChatGPT AI Authority Hacker course",
+   "why": "In Progress since its 10/9 due date; finish, pause or archive",
+   "url": "https://app.notion.com/p/3e998db6692b800e96ebfb0776e7e2c4"
   }
  ],
  "weekly": [
-  {
-   "start": "2026-09-06",
-   "inq": 38,
-   "book": 17,
-   "views": 1408972,
-   "long": 1,
-   "shorts": 6,
-   "acct": {
-    "YouTube": 70336,
-    "Facebook Page CL": 1105376,
-    "Instagram CL": 15621,
-    "Facebook Page VV": 156,
-    "Instagram VV": 195783,
-    "TikTok @heychristinelozada": 16000,
-    "TikTok @virginvoyagestips": 1500,
-    "TikTok @vvcruisetips": 4200
-   },
-   "heard": {
-    "YouTube": 21,
-    "Facebook": 3,
-    "Instagram": 1,
-    "TikTok": 1,
-    "Search / AI": 4,
-    "Friend or family": 0,
-    "Past client": 1,
-    "Christine (no channel)": 2,
-    "Other or blank": 5
-   }
-  },
   {
    "start": "2026-09-13",
    "inq": 42,
@@ -1310,7 +1298,36 @@
   },
   {
    "start": "2026-11-29",
-   "inq": 76,
+   "inq": 123,
+   "book": 0,
+   "views": 470413,
+   "long": 1,
+   "shorts": 7,
+   "acct": {
+    "YouTube": null,
+    "Facebook Page CL": 299500,
+    "Instagram CL": 20061,
+    "Facebook Page VV": 294,
+    "Instagram VV": 128658,
+    "TikTok @heychristinelozada": 17200,
+    "TikTok @virginvoyagestips": null,
+    "TikTok @vvcruisetips": 4700
+   },
+   "heard": {
+    "YouTube": 56,
+    "Facebook": 16,
+    "Instagram": 9,
+    "TikTok": 3,
+    "Search / AI": 7,
+    "Friend or family": 2,
+    "Past client": 2,
+    "Christine (no channel)": 4,
+    "Other or blank": 24
+   }
+  },
+  {
+   "start": "2026-12-06",
+   "inq": 9,
    "book": 0,
    "views": null,
    "long": null,
@@ -1326,223 +1343,52 @@
     "TikTok @vvcruisetips": null
    },
    "heard": {
-    "YouTube": 35,
-    "Facebook": 10,
-    "Instagram": 9,
-    "TikTok": 2,
-    "Search / AI": 4,
-    "Friend or family": 1,
-    "Past client": 0,
-    "Christine (no channel)": 2,
-    "Other or blank": 13
+    "YouTube": 6,
+    "Facebook": 1,
+    "Instagram": 0,
+    "TikTok": 0,
+    "Search / AI": 0,
+    "Friend or family": 0,
+    "Past client": 1,
+    "Christine (no channel)": 0,
+    "Other or blank": 1
    }
   }
  ],
  "queue": [
   {
    "acct": "Facebook Christine Lozada",
-   "posts": 20,
-   "days": 7
+   "posts": 14,
+   "days": 8
   },
   {
    "acct": "Facebook VV Travel Tips",
-   "posts": 21,
+   "posts": 13,
    "days": 8
   },
   {
    "acct": "Instagram virginvoyagestips",
-   "posts": 21,
+   "posts": 15,
    "days": 8
   },
   {
    "acct": "TikTok heychristinelozada",
-   "posts": 16,
-   "days": 7
+   "posts": 8,
+   "days": 6
   },
   {
    "acct": "TikTok vvcruisetips",
-   "posts": 16,
-   "days": 7
+   "posts": 8,
+   "days": 6
   }
  ],
  "posts": [
   {
-   "when": "2026-12-02T09:00",
-   "text": "The Rome cruise port is nowhere near Rome. It's Civitavecchia.",
-   "where": [
-    "Facebook VV Travel Tips",
-    "Instagram virginvoyagestips",
-    "TikTok heychristinelozada",
-    "Facebook Christine Lozada",
-    "TikTok vvcruisetips"
-   ]
-  },
-  {
-   "when": "2026-12-02T11:30",
-   "text": "The Virgin Voyages Black Friday Sale ends tomorrow, and booking with us takes 3 easy steps. Here's what to kno",
-   "where": [
-    "Instagram virginvoyagestips",
-    "Facebook VV Travel Tips",
-    "Facebook Christine Lozada"
-   ]
-  },
-  {
-   "when": "2026-12-02T13:30",
-   "text": "A river so full of salmon you couldn't see the water 🐟 ⬇️",
-   "where": [
-    "TikTok vvcruisetips",
-    "Instagram virginvoyagestips",
-    "Facebook VV Travel Tips",
-    "Facebook Christine Lozada",
-    "TikTok heychristinelozada"
-   ]
-  },
-  {
-   "when": "2026-12-02T15:30",
-   "text": "Two things about Ariya that will change how you order ⬇️",
-   "where": [
-    "TikTok vvcruisetips",
-    "Instagram virginvoyagestips",
-    "Facebook VV Travel Tips",
-    "TikTok heychristinelozada",
-    "Facebook Christine Lozada"
-   ]
-  },
-  {
-   "when": "2026-12-02T19:00",
-   "text": "The first reason Virgin Voyages feels so different in Europe: the port days.",
-   "where": [
-    "Facebook Christine Lozada",
-    "TikTok vvcruisetips",
-    "Facebook VV Travel Tips",
-    "TikTok heychristinelozada",
-    "Instagram virginvoyagestips"
-   ]
-  },
-  {
-   "when": "2026-12-02T21:00",
-   "text": "Is the $60 Lobster and Steak Tiffin at Ariya worth it? ⬇️",
-   "where": [
-    "TikTok heychristinelozada",
-    "Facebook VV Travel Tips",
-    "Facebook Christine Lozada",
-    "Instagram virginvoyagestips",
-    "TikTok vvcruisetips"
-   ]
-  },
-  {
-   "when": "2026-12-03T09:00",
-   "text": "Livorno is one of the most fun cruise ports in Europe, because it opens up so many day options:",
-   "where": [
-    "Facebook VV Travel Tips",
-    "TikTok vvcruisetips",
-    "TikTok heychristinelozada",
-    "Instagram virginvoyagestips",
-    "Facebook Christine Lozada"
-   ]
-  },
-  {
-   "when": "2026-12-03T11:00",
-   "text": "Virgin Voyages is opening a Thai restaurant, and Jake did not see it coming 🤯 What would you order first?!",
-   "where": [
-    "TikTok heychristinelozada",
-    "TikTok vvcruisetips",
-    "Instagram virginvoyagestips",
-    "Facebook Christine Lozada",
-    "Facebook VV Travel Tips"
-   ]
-  },
-  {
-   "when": "2026-12-03T13:00",
-   "text": "The Ariya dish that missed for me ⬇️",
-   "where": [
-    "TikTok heychristinelozada",
-    "TikTok vvcruisetips",
-    "Facebook Christine Lozada",
-    "Facebook VV Travel Tips",
-    "Instagram virginvoyagestips"
-   ]
-  },
-  {
-   "when": "2026-12-03T15:30",
-   "text": "May vs August on Virgin Voyages Alaska ⬇️",
-   "where": [
-    "TikTok heychristinelozada",
-    "TikTok vvcruisetips",
-    "Instagram virginvoyagestips",
-    "Facebook VV Travel Tips",
-    "Facebook Christine Lozada"
-   ]
-  },
-  {
-   "when": "2026-12-03T19:00",
-   "text": "2 Ibiza tips for your port day ⬇️",
-   "where": [
-    "Instagram virginvoyagestips",
-    "Facebook VV Travel Tips",
-    "Facebook Christine Lozada",
-    "TikTok heychristinelozada",
-    "TikTok vvcruisetips"
-   ]
-  },
-  {
-   "when": "2026-12-03T21:00",
-   "text": "One of the top misperceptions about brunch: \"I don't want Indian food for breakfast.\" You won't have to.",
-   "where": [
-    "Facebook VV Travel Tips",
-    "Instagram virginvoyagestips",
-    "Facebook Christine Lozada",
-    "TikTok heychristinelozada",
-    "TikTok vvcruisetips"
-   ]
-  },
-  {
-   "when": "2026-12-04T11:30",
-   "text": "If you have eaten at Extra Virgin before, there is a good chance you have not eaten this menu. 🛳️ ⬇️",
-   "where": [
-    "Instagram virginvoyagestips",
-    "Facebook Christine Lozada",
-    "Facebook VV Travel Tips"
-   ]
-  },
-  {
-   "when": "2026-12-04T13:00",
-   "text": "The biggest bar tab mistake is thinking you have to buy one ⬇️",
-   "where": [
-    "Instagram virginvoyagestips",
-    "Facebook Christine Lozada",
-    "TikTok heychristinelozada",
-    "Facebook VV Travel Tips",
-    "TikTok vvcruisetips"
-   ]
-  },
-  {
-   "when": "2026-12-05T11:00",
-   "text": "\"Is there a secret menu at Rojo?\" is the question I get most, so here's the answer ⬇️",
-   "where": [
-    "Instagram virginvoyagestips",
-    "Facebook Christine Lozada",
-    "TikTok heychristinelozada",
-    "Facebook VV Travel Tips",
-    "TikTok vvcruisetips"
-   ]
-  },
-  {
-   "when": "2026-12-06T10:00",
-   "text": "Bringing this one back because it's one of those cruise moments that never gets old ✨🌊",
-   "where": [
-    "Instagram virginvoyagestips",
-    "TikTok heychristinelozada",
-    "Facebook VV Travel Tips",
-    "TikTok vvcruisetips"
-   ]
-  },
-  {
    "when": "2026-12-07T11:30",
    "text": "The schedule tells you what is happening. The crew tell you what is actually worth it this week 🛳️ Which would",
    "where": [
-    "Instagram virginvoyagestips",
     "Facebook Christine Lozada",
+    "Instagram virginvoyagestips",
     "Facebook VV Travel Tips"
    ]
   },
@@ -1551,20 +1397,31 @@
    "text": "Thank you for booking your Virgin Voyages sailings with us. We appreciate you!",
    "where": [
     "Instagram virginvoyagestips",
+    "TikTok vvcruisetips",
     "Facebook Christine Lozada",
-    "TikTok heychristinelozada",
     "Facebook VV Travel Tips",
-    "TikTok vvcruisetips"
+    "TikTok heychristinelozada"
    ]
   },
   {
    "when": "2026-12-08T11:30",
    "text": "The Manor got opened up, and it changes the party ⬇️",
    "where": [
-    "Instagram virginvoyagestips",
-    "Facebook Christine Lozada",
     "TikTok heychristinelozada",
+    "TikTok vvcruisetips",
     "Facebook VV Travel Tips",
+    "Facebook Christine Lozada",
+    "Instagram virginvoyagestips"
+   ]
+  },
+  {
+   "when": "2026-12-08T13:00",
+   "text": "2 Ibiza tips for your port day ⬇️",
+   "where": [
+    "TikTok heychristinelozada",
+    "Facebook Christine Lozada",
+    "Facebook VV Travel Tips",
+    "Instagram virginvoyagestips",
     "TikTok vvcruisetips"
    ]
   },
@@ -1585,6 +1442,94 @@
     "Facebook Christine Lozada",
     "Facebook VV Travel Tips"
    ]
+  },
+  {
+   "when": "2026-12-10T13:00",
+   "text": "Cala B @caladragonflylady is sailing on Brilliant Lady TODAY because she entered our Virgin Voyages giveaway 🛳",
+   "where": [
+    "Instagram virginvoyagestips",
+    "Facebook Christine Lozada",
+    "Facebook VV Travel Tips"
+   ]
+  },
+  {
+   "when": "2026-12-11T11:30",
+   "text": "The skill at Extra Virgin is not what you order. It is how much. 🛳️ ⬇️",
+   "where": [
+    "Facebook Christine Lozada",
+    "Instagram virginvoyagestips",
+    "Facebook VV Travel Tips"
+   ]
+  },
+  {
+   "when": "2026-12-11T13:00",
+   "text": "Brunch here is NOT all Indian food, promise ⬇️",
+   "where": [
+    "Instagram virginvoyagestips",
+    "TikTok vvcruisetips",
+    "Facebook Christine Lozada",
+    "Facebook VV Travel Tips",
+    "TikTok heychristinelozada"
+   ]
+  },
+  {
+   "when": "2026-12-12T11:00",
+   "text": "I stopped scrolling when I saw this one on Valiant Lady ⬇️",
+   "where": [
+    "TikTok heychristinelozada",
+    "TikTok vvcruisetips",
+    "Facebook VV Travel Tips",
+    "Facebook Christine Lozada",
+    "Instagram virginvoyagestips"
+   ]
+  },
+  {
+   "when": "2026-12-12T13:00",
+   "text": "Virgin Voyages is opening a Thai restaurant, and Jake did not see it coming 🤯 What would you order first?!",
+   "where": [
+    "TikTok heychristinelozada",
+    "Facebook Christine Lozada",
+    "Facebook VV Travel Tips",
+    "Instagram virginvoyagestips",
+    "TikTok vvcruisetips"
+   ]
+  },
+  {
+   "when": "2026-12-13T11:30",
+   "text": "NGL, those Virgin Voyages Shore Things in Alaska aren't exactly cheap...",
+   "where": [
+    "Instagram virginvoyagestips",
+    "Facebook Christine Lozada",
+    "TikTok heychristinelozada",
+    "Facebook VV Travel Tips",
+    "TikTok vvcruisetips"
+   ]
+  },
+  {
+   "when": "2026-12-13T13:00",
+   "text": "The Ariya dish that missed for me ⬇️",
+   "where": [
+    "Instagram virginvoyagestips"
+   ]
+  },
+  {
+   "when": "2026-12-14T11:15",
+   "text": "Thank you for booking your sailing with us! The real question is what an agent does that you cannot do yoursel",
+   "where": [
+    "Instagram virginvoyagestips",
+    "Facebook Christine Lozada"
+   ]
+  },
+  {
+   "when": "2026-12-14T13:00",
+   "text": "Virgin Voyages just announced Hawaii AND two new Happenings Cast members 🤩 What are you most excited for?!",
+   "where": [
+    "Instagram virginvoyagestips",
+    "Facebook Christine Lozada",
+    "TikTok heychristinelozada",
+    "Facebook VV Travel Tips",
+    "TikTok vvcruisetips"
+   ]
   }
  ],
  "title": "Team Christine Lozada Operations Dashboard",
@@ -1595,83 +1540,73 @@
   },
   {
    "acct": "Pinterest christinelozada",
-   "why": "Scheduled in Pinterest itself, not Hootsuite: 20 pins through 2026-12-31. Details on the This week tab"
+   "why": "Scheduled in Pinterest itself, not Hootsuite: 17 pins through 2026-12-31. Details on the This week tab"
   },
   {
    "acct": "YouTube",
    "why": "Scheduled in YouTube Studio, not Hootsuite (see the YouTube tab)"
+  },
+  {
+   "acct": "TikTok heychristinelozada and vvcruisetips",
+   "why": "Nothing scheduled Wed 12/9 or Thu 12/10; 8 posts each over the next 8 days"
   }
  ],
  "priorities": [
   {
-   "t": "The Cabin Most People Regret, live Sat 12/5",
-   "s": "On track",
-   "c": "ok",
-   "d": "QA'd 12/4: room footage matches your notes, no RockStar footage. Only note: JC's voice sits a little lower than yours.",
-   "url": "https://app.notion.com/p/36398db6692b81f097e9fac4f9c71368"
+   "t": "Every Dish at The Wake, live Sat 12/12",
+   "s": "Tight",
+   "c": "warn",
+   "d": "Fred's final moved to Thu 12/10 for the sale video sprint. That leaves one day for Sophia's check against the 37 comments and Kathleen's backend.",
+   "url": "https://app.notion.com/p/3e098db6692b80eca725db6dd5cc818c"
   },
   {
-   "t": "Approve photo size standards + card checklist",
+   "t": "Your open asks in the Issues Log",
    "s": "Needs you",
    "c": "red",
-   "d": "From your 12/4 Loom. Found the cause of the 4x5 mistake (a 10/8 Lightroom rule). 3 quick questions, by Wed 12/9.",
-   "url": "https://app.notion.com/p/42c98db6692b8166ae8fed3e879c0065"
+   "d": "13 waiting, none urgent. Four passed Fri 12/4: the review pile, FB group batch three (Kathleen schedules it by 12/11), Blog to Facebook dates (posts start Tue 12/8) and the Costa Rica blog (publishes 12/8 unless you say hold).",
+   "url": "https://app.notion.com/p/41b98db6692b81b59ea1f9f0579922ab?v=41b98db6692b81b6b8d8000c6d15fed2"
   },
   {
-   "t": "Approve the VV Tips Instagram cover looks",
+   "t": "New VV Tips cover looks, by Wed 12/9",
    "s": "Needs you",
    "c": "red",
-   "d": "One look per post type. Approve or say which to change, by Wed 12/9.",
-   "url": "https://claude.ai/artifact/6AxCReZxryeEg9VLHsxC6Q"
-  },
-  {
-   "t": "Email: welcome series recs Wed 12/9, workflow proposal Fri 12/11",
-   "s": "On track",
-   "c": "ok",
-   "d": "Sophia is on it. Kath's Black Friday removal in the welcome series gets checked Mon 12/7. Kit connector needed for the workflow.",
-   "url": "https://app.notion.com/p/42198db6692b8166911cec3295654abc"
+   "d": "Kathleen's Canva template card is due Thu 12/10 and waits on your yes or changes.",
+   "url": "https://app.notion.com/p/42c98db6692b81a28292d12d409cdd2c"
   },
   {
    "t": "Film the adults-only video, Wed 12/9 at 12 PM",
    "s": "Tight",
    "c": "warn",
-   "d": "Script is ready; your story and pick slots and the check list are left.",
+   "d": "Script is ready; your story and pick slots and the check-before-filming list are left.",
    "url": "https://app.notion.com/p/3cd98db6692b8125b635e972ef3f807a"
   },
   {
    "t": "Test Kitchen, live Sat 12/19",
    "s": "On track",
    "c": "ok",
-   "d": "Your clip went to Fred 12/3. He's on the B-roll second look.",
+   "d": "You sent the comedian clip 12/3 and the updated clips are in Drive. Fred's B-roll second look is due Tue 12/8.",
    "url": "https://app.notion.com/p/3ee98db6692b81149218d6bb50eb8cbc"
   },
   {
-   "t": "Team plan for Kathleen and Leoven",
+   "t": "Kathleen and Leoven before the Dec 22 break",
    "s": "On track",
    "c": "ok",
-   "d": "Stop, pause and archive list live from 12/4. Handover, calendars and Meta filters by Dec 18.",
-   "url": "https://app.notion.com/p/42698db6692b816bb72fc21b7ad87829"
+   "d": "Stop, pause and archive list applied 12/4. Playlist changes, handover, calendars and Meta filters are due by Fri 12/18.",
+   "url": "https://claude.ai/artifact/FK1JVvYgHcBvd7qUaUeura"
   }
  ],
  "videos": [
   {
-   "n": "The Virgin Voyages Cabin Most People Regret",
-   "live": "2026-12-05",
-   "stage": "QA'd 12/4 (visuals match your notes; JC slightly quieter). Live Sat 12/5, 9 AM ET",
-   "who": "Kathleen",
-   "url": "https://app.notion.com/p/36398db6692b81f097e9fac4f9c71368"
-  },
-  {
    "n": "Every Dish at The Wake",
    "live": "2026-12-12",
-   "stage": "Your notes are in (37 Frame.io comments, 47 B-roll clips). Fred's final due Mon 12/7, Sophia QAs",
+   "stage": "Fred's final due Thu 12/10 (moved from 12/7), then Sophia checks it against the 37 comments and Kathleen does the backend",
    "who": "Fred",
    "url": "https://app.notion.com/p/3e098db6692b80eca725db6dd5cc818c"
   },
   {
    "n": "Test Kitchen: Love It or Hate It?",
    "live": "2026-12-19",
-   "stage": "Your clip sent 12/3; with Fred for the B-roll second look",
+   "stage": "Updated clips in Drive; Fred's B-roll second look due Tue 12/8",
    "who": "Fred",
    "url": "https://app.notion.com/p/3ee98db6692b81149218d6bb50eb8cbc"
   },
@@ -1683,52 +1618,61 @@
    "url": "https://app.notion.com/p/3ee98db6692b8165903acc1eb4d42328"
   },
   {
+   "n": "Most People Book the Virgin Voyages Sale Wrong!",
+   "live": null,
+   "stage": "Fred's final edit sprint (glitches, color, audio, music), due Tue 12/8 ET",
+   "who": "Fred",
+   "url": "https://app.notion.com/p/42b98db6692b817184aed975b76b1a27"
+  },
+  {
    "n": "Who an Adults-Only Cruise Is NOT For",
    "live": null,
-   "stage": "Filming Wed 12/9, 12 PM ET (moved from 12/3)",
+   "stage": "Filming Wed 12/9, 12 PM ET",
    "who": "Christine",
    "url": "https://app.notion.com/p/3cd98db6692b8125b635e972ef3f807a"
   },
   {
+   "n": "Dual Screen Shorts: Valiant Lady batch (8)",
+   "live": null,
+   "stage": "With you for final feedback; Fred fixes ARIA to ARIYA by Wed 12/9",
+   "who": "Christine",
+   "url": "https://app.notion.com/p/42a98db6692b81ad9ef4e760e4146691"
+  },
+  {
    "n": "Grand Turk: Our Honest Full Day",
    "live": null,
-   "stage": "Kevin first look, was due 11/5",
+   "stage": "Kevin to confirm a Fri 12/18 first look by Wed 12/9 (was due 11/5)",
    "who": "Kevin",
    "url": "https://app.notion.com/p/3f098db6692b8124b40bc2a282d771bb"
   },
   {
    "n": "Sound project: Fred's sound XML template",
    "live": null,
-   "stage": "Promised 11/27, still not in. Sophia asked Fred for an ETA 12/3",
+   "stage": "Promised by Fri 11/27, still not in",
    "who": "Fred",
    "url": "https://app.notion.com/p/3f598db6692b8122aba3dc861f6fbf75"
   }
  ],
  "emails": [
   {
-   "when": "2026-11-30",
-   "what": "Biweekly: All 10 Virgin Voyages cabins, explained",
-   "status": "Off your list in the Issues Log; confirm it sent"
-  },
-  {
-   "when": "2026-12-01",
-   "what": "Travel Tuesday email",
-   "status": "You took this one: bundled with the sale end (your Issues Log note)"
-  },
-  {
    "when": "2026-12-04",
    "what": "Wave Season deal emails",
-   "status": "Kathleen building, due Fri 12/4"
+   "status": "Kathleen's card is in Sophia's QA"
   },
   {
    "when": "2026-12-06",
    "what": "Re-send to non-opens",
-   "status": "On the content calendar"
+   "status": "Was on the content calendar; confirm it went out"
+  },
+  {
+   "when": "2026-12-09",
+   "what": "Welcome email series (7 emails)",
+   "status": "Launch card due Wed 12/9 (Sophia, with you)"
   },
   {
    "when": "2026-12-14",
    "what": "Biweekly email",
-   "status": "First one Sophia builds, Kathleen on QA and images"
+   "status": "First one Sophia builds, Kathleen on QA and images; you finalize Thu 12/10 and it goes out Mon 12/14"
   }
  ],
  "links": {
@@ -2040,11 +1984,6 @@
     "t": "Civitavecchia Cruise Port: What to Know Before You Get Off the Ship",
     "date": "2026-10-09",
     "url": "https://christinelozada.com/civitavecchia-cruise-port/"
-   },
-   {
-    "t": "Brilliant Lady Entertainment: What to Book First",
-    "date": "2026-10-06",
-    "url": "https://christinelozada.com/brilliant-lady-entertainment/"
    }
   ],
   "pipeline": [
@@ -2053,6 +1992,12 @@
     "stage": "Scheduled Tue 12/8, 10:13 AM",
     "who": "Scheduled",
     "url": "https://app.notion.com/p/41698db6692b812580decff814e6f8c4"
+   },
+   {
+    "n": "Costa Rica blog",
+    "stage": "QA'd 12/3; publishes Tue 12/8 unless Christine says hold",
+    "who": "Sophia",
+    "url": "https://app.notion.com/p/3c598db6692b80598828ce72db3c8a85"
    },
    {
     "n": "#22 Virgin Voyages Eat and Drink Festival",
@@ -2067,28 +2012,28 @@
     "url": "https://app.notion.com/p/41698db6692b8171aff3ebd5552cb63f"
    },
    {
-    "n": "Costa Rica blog draft",
-    "stage": "Waiting on feedback since Aug 27",
-    "who": "Christine",
-    "url": "https://app.notion.com/p/3c598db6692b80598828ce72db3c8a85"
-   },
-   {
     "n": "#46 Virgin Voyages Cabin Types: All 10 Rooms Explained",
-    "stage": "Leoven editing the photos (card due 12/3); goes live after the video",
-    "who": "Leoven",
-    "url": "https://app.notion.com/p/42598db6692b81c9ba7bea0590abe71d"
+    "stage": "Photos done (Lightroom card closed 12/3); Sophia building the package; goes live after the video",
+    "who": "Sophia",
+    "url": "https://app.notion.com/p/42598db6692b8104a934ff151dfe12bf"
    },
    {
     "n": "#47 I Challenged the Virgin Voyages CEO to 4 Games",
-    "stage": "Doc and sheet built; waiting on Leoven's edited photos, due 12/11. Live by end of December",
-    "who": "Leoven",
+    "stage": "Doc and sheet built; Lightroom card closed, so photos get sized next. Live by end of December",
+    "who": "Sophia",
     "url": "https://app.notion.com/p/42698db6692b814f9bede3ac5c4da446"
    },
    {
     "n": "#37 RockStar Suites: Every Suite Compared",
-    "stage": "Photos done, ready to build the package",
+    "stage": "Doc and sheet built 12/3; Lightroom card closed, ready to size and build",
     "who": "Sophia",
-    "url": "https://docs.google.com/spreadsheets/d/1Jq7nyGAtsy9AaKYiK0nh9DBUf956L851NjoS5pN_g0M/edit"
+    "url": "https://app.notion.com/p/42b98db6692b815986c2e2c6e87b67f4"
+   },
+   {
+    "n": "#48 Virgin Voyages Cabins to Avoid",
+    "stage": "Angle picked; Lightroom card closed, next the doc and sheet",
+    "who": "Sophia",
+    "url": "https://app.notion.com/p/42b98db6692b812a999bc37693166795"
    },
    {
     "n": "#5 Virgin Voyages Deck Plans, all four ships",
@@ -2109,22 +2054,27 @@
     "url": "https://docs.google.com/spreadsheets/d/1Jq7nyGAtsy9AaKYiK0nh9DBUf956L851NjoS5pN_g0M/edit"
    },
    {
+    "n": "#37, #46, #47, #48 photos",
+    "why": "All four Lightroom cards are Completed and Reviewed; the queue still says waiting on Leoven's photos",
+    "url": "https://docs.google.com/spreadsheets/d/1Jq7nyGAtsy9AaKYiK0nh9DBUf956L851NjoS5pN_g0M/edit"
+   },
+   {
     "n": "#47 CEO Challenge",
     "why": "Queue has a Live URL but the post isn't live",
     "url": "https://docs.google.com/spreadsheets/d/1Jq7nyGAtsy9AaKYiK0nh9DBUf956L851NjoS5pN_g0M/edit"
    },
    {
-    "n": "#46 Cabin Types photos",
-    "why": "Lightroom card went back to In Progress after Sophia's QA; the queue still says photos with Leoven",
-    "url": "https://app.notion.com/p/42598db6692b81c9ba7bea0590abe71d"
+    "n": "Costa Rica blog card",
+    "why": "Still 'CL needs to action' on Kathleen's board while the Issues Log default says it publishes 12/8",
+    "url": "https://app.notion.com/p/3c598db6692b80598828ce72db3c8a85"
    }
   ],
   "queue_counts": {
    "Live": 40,
    "Scheduled": 3,
    "Waiting on Christine": 0,
-   "With the team": 2,
-   "With Sophia": 2
+   "With the team": 0,
+   "With Sophia": 5
   }
  },
  "people": [
@@ -2154,8 +2104,8 @@
   }
  ],
  "week": {
-  "label": "Week of Dec 6: post-sale clean-up and guardrails",
-  "focus": "Cabin video live Sat 12/5, The Wake final Mon 12/7, adults-only filming Wed 12/9. Approve the photo size standards and cover looks by Wed 12/9; welcome series recommendations Wed 12/9, email workflow proposal Fri 12/11.",
+  "label": "Week of Dec 6: The Wake goes live, clear the asks that hold the team",
+  "focus": "Get Every Dish at The Wake live Sat 12/12, film the adults-only video Wed 12/9, and answer the asks the team is waiting on: the cover looks, FB group batch three and the review pile.",
   "stats": []
  },
  "playbooks": {
@@ -2423,7 +2373,7 @@
     "where": "Sophia's computer",
     "st": "Working",
     "since": "Nov 28",
-    "note": "Ran Nov 28, twice Dec 1, and Dec 2 (a late catch-up at 9:17 PM Manila; the 5 PM slot was missed). No run Nov 29 or 30 (computer off)"
+    "note": "Ran Nov 28, Dec 1 (twice), Dec 2 and Dec 7 (a catch-up at 3:32 PM Manila). No runs Dec 3 to 6 (computer off)"
    },
    {
     "n": "Inbox inquiry drafts",
@@ -2504,7 +2454,7 @@
     "where": "Sophia's computer",
     "st": "Working",
     "since": "Nov 27",
-    "note": "20 runs, last 5 all succeeded (latest Dec 2). Every post is covered, so it can retire after the Dec 10 sail day post"
+    "note": "21 runs, the last 6 all succeeded (latest Dec 7). Every post is covered, incl. sail day Thu 12/10, so it can retire after that"
    }
   ],
   "candidates": [
@@ -2567,8 +2517,8 @@
  },
  "pinterest": {
   "made": 53,
-  "live": 33,
-  "scheduled": 20,
+  "live": 36,
+  "scheduled": 17,
   "through": "2026-12-31",
   "days": {
    "2026-10-19": 1,
@@ -2630,7 +2580,7 @@
     "t": "What Is MNVV on Virgin Voyages? (And Whether to Book Onboard)",
     "date": "2026-11-02",
     "url": "https://christinelozada.com/my-next-virgin-voyage/",
-    "next": "January batch"
+    "next": "Jan 4 to 8 batch or the next January batch"
    }
   ],
   "log": "https://docs.google.com/spreadsheets/d/1nnBgHPDRNIWVuK_Q7EPMatCqODaQcp-qacvSV2uFuyA/edit",
@@ -2639,7 +2589,8 @@
    "5 pins a week, one each weekday at 9 AM ET, scheduled in Pinterest itself (not Hootsuite). Built every Thursday for the week after next.",
    "Rule from now on: every new blog post gets a pin in the first Thursday batch after it goes live, so no post waits more than about 2 weeks.",
    "Dec 14 to 31: all 13 pins (41 to 53) built and scheduled 12/2, in your League Spartan / Open Sans / Yellowtail look. None on 12/25 or 1/1; two holiday pins (gift a cruise, NYE red outfits).",
-   "Next build: January (Valiant Lady review, Insider cabins, Halloween and Cabin Types once live). December is covered through the team's break."
+   "Jan 4 to 8: pins 54 to 58 built 12/3; they get scheduled from Tue 12/8, when Jan 8 enters Pinterest's 30-day window.",
+   "Next build: the rest of January (Valiant Lady review, Insider cabins, Halloween and Cabin Types once live). December is covered through the team's break."
   ]
  }
 }
