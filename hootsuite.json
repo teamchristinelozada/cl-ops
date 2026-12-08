@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-07T04:05:00Z",
+  "checked_at": "2026-12-08T02:15:00Z",
   "by": "Claude, daily Hootsuite check",
-  "window": "Rest of Sun 12/6 to Tue 12/8 (Eastern)",
-  "next_check": "Tue 12/8, 10 AM Manila (Mon 12/7, 9 PM ET)",
-  "summary": "Mon and Tue are covered and spaced. All 4 VV Tips IG posts have the JC collab tag. 1 heads up: Tuesday IG is two Opus clips, no Meme.",
+  "window": "Rest of Mon 12/7 to Wed 12/9 (Eastern)",
+  "next_check": "Wed 12/9, 10 AM Manila (Tue 12/8, 9 PM ET)",
+  "summary": "Tue and Wed are covered and spaced. All 4 VV Tips IG posts have the JC collab tag. 1 heads up still open: Tuesday IG is two Opus clips, no Meme.",
   "card": "https://app.notion.com/p/42c98db6692b813fb8e0f7b64180d28c",
   "loom": "https://www.loom.com/share/0df3a013403e45f49789b9c8ffcf7eed",
   "flags": [
@@ -20,37 +20,21 @@
   ],
   "days": [
     {
-      "date": "2026-12-07",
-      "label": "Mon 12/7",
-      "total": 10,
-      "posts": [
-        {
-          "time": "11:30 AM",
-          "text": "Seven questions to ask the crew",
-          "where": ["IG VV Tips", "FB Christine Lozada", "FB VV Travel Tips"]
-        },
-        {
-          "time": "3:30 PM",
-          "text": "Thank you for booking with us",
-          "where": ["IG VV Tips", "FB Christine Lozada", "FB VV Travel Tips", "FB Jason Carter", "TT heychristinelozada", "TT vvcruisetips", "TT jasoncartertravel"]
-        }
-      ]
-    },
-    {
       "date": "2026-12-08",
       "label": "Tue 12/8",
       "total": 12,
       "posts": [
-        {
-          "time": "11:30 AM",
-          "text": "Valiant Lady: The Manor got opened up",
-          "where": ["IG VV Tips", "FB Christine Lozada", "FB VV Travel Tips", "TT heychristinelozada", "TT vvcruisetips"]
-        },
-        {
-          "time": "1:00 PM",
-          "text": "2 Ibiza tips for your port day",
-          "where": ["IG VV Tips", "FB Christine Lozada", "FB VV Travel Tips", "FB Jason Carter", "TT heychristinelozada", "TT vvcruisetips", "TT jasoncartertravel"]
-        }
+        {"time": "11:30 AM", "text": "Valiant Lady: The Manor got opened up", "where": ["IG VV Tips", "FB Christine Lozada", "FB VV Travel Tips", "TT heychristinelozada", "TT vvcruisetips"]},
+        {"time": "1:00 PM", "text": "2 Ibiza tips for your port day", "where": ["IG VV Tips", "FB Christine Lozada", "FB VV Travel Tips", "FB Jason Carter", "TT heychristinelozada", "TT vvcruisetips", "TT jasoncartertravel"]}
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "label": "Wed 12/9",
+      "total": 6,
+      "posts": [
+        {"time": "11:30 AM", "text": "8 off menu orders on the ship", "where": ["IG VV Tips", "FB Christine Lozada", "FB VV Travel Tips"]},
+        {"time": "1:00 PM", "text": "Why the cheaper price is a different fare", "where": ["IG VV Tips", "FB Christine Lozada", "FB VV Travel Tips"]}
       ]
     }
   ]
