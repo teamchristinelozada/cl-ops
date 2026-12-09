@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-07",
- "updated": "2026-12-09T10:41:50Z",
+ "updated": "2026-12-09T10:52:52Z",
  "updated_by": "Claude, Sophia 12/9 update",
  "note": "Every Dish at The Wake goes live Sat 12/12 and Fred's final is due Thu 12/10. 13 asks wait on Christine, none urgent; 4 passed their Fri 12/4 date.",
  "decisions": [
@@ -11,6 +11,14 @@
    "due": "2026-12-11",
    "card": "https://app.notion.com/p/41c98db6692b81f59ea2dfb2653d6736",
    "item": "https://app.notion.com/p/43198db6692b8140926bf9f556143f85"
+  },
+  {
+   "ask": "Already Booked blog: confirm the photo picks by number, or swap (grid on WhatsApp 12/9). By Mon 12/14 so Leoven can edit before he's out 12/22",
+   "urgency": "Medium",
+   "type": "Review",
+   "due": "2026-12-14",
+   "card": "https://app.notion.com/p/43198db6692b813a9d43dbaa32491bf0",
+   "item": "https://app.notion.com/p/43198db6692b81c4ba85d3c6d5da9d4b"
   },
   {
    "ask": "Review pile: flag any of the 18 finished cards that need more work; Sophia closes the rest (was due Fri 12/4)",
