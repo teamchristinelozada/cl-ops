@@ -1,9 +1,33 @@
 {
- "asof": "2026-12-07",
- "updated": "2026-12-09T10:52:52Z",
- "updated_by": "Claude, Sophia 12/9 update",
- "note": "Every Dish at The Wake goes live Sat 12/12 and Fred's final is due Thu 12/10. 13 asks wait on Christine, none urgent; 4 passed their Fri 12/4 date.",
+ "asof": "2026-12-09",
+ "updated": "2026-12-09T11:14:01Z",
+ "updated_by": "Claude, Sophia EOD 12/9",
+ "note": "Two asks went overdue Wed 12/9 and hold Kathleen's Thu 12/10 work: the VV Tips cover looks and the photo size standards. Every Dish at The Wake goes live Sat 12/12 (Fred's final due Thu 12/10). 11 asks wait on you.",
  "decisions": [
+  {
+   "ask": "Overdue since Wed 12/9: approve the new VV Tips Instagram cover looks (one per post type), or say which to change. Kathleen's template card is due Thu 12/10",
+   "urgency": "High",
+   "type": "Decision",
+   "due": "2026-12-09",
+   "card": "https://app.notion.com/p/42c98db6692b81a28292d12d409cdd2c",
+   "item": "https://claude.ai/artifact/6AxCReZxryeEg9VLHsxC6Q"
+  },
+  {
+   "ask": "Overdue since Wed 12/9: photo size standards, answer the 3 quick questions in a comment on the card",
+   "urgency": "High",
+   "type": "Decision",
+   "due": "2026-12-09",
+   "card": "https://app.notion.com/p/42c98db6692b81dc9c1ac5091a49ddfa",
+   "item": "https://app.notion.com/p/42c98db6692b8166ae8fed3e879c0065"
+  },
+  {
+   "ask": "Kevin's 3 edit cards: St. Maarten first look is in (not Celebrity-ready). Back to Kevin, or his XML to Fred? Ship Tour 12/11 and Grand Turk 12/18 are on track",
+   "urgency": "Low",
+   "type": "Decision",
+   "due": "2026-12-10",
+   "card": "https://app.notion.com/p/42b98db6692b81b5ab00eabe2cc747d0",
+   "item": "https://app.notion.com/p/42b98db6692b81b5ab00eabe2cc747d0"
+  },
   {
    "ask": "Cala's #7 value: OK to show $2,800 (JC's estimate, Sea Terrace sold out) on her past-winners line on the giveaway page, or keep it off?",
    "urgency": "Medium",
@@ -13,60 +37,12 @@
    "item": "https://app.notion.com/p/43198db6692b8140926bf9f556143f85"
   },
   {
-   "ask": "Review pile: flag any of the 18 finished cards that need more work; Sophia closes the rest (was due Fri 12/4)",
-   "urgency": "Medium",
-   "type": "Review",
-   "due": "2026-12-04",
-   "card": "https://app.notion.com/p/42698db6692b818dae81ef01c9431018",
-   "item": "https://app.notion.com/p/42698db6692b818dae81ef01c9431018"
-  },
-  {
-   "ask": "Approve the new VV Tips Instagram cover looks (one per post type), or say which to change. Kathleen's template card is due Thu 12/10",
+   "ask": "The White Rooms post (Sun 12/13 on VV Tips IG): Instagram only, or a Facebook version too?",
    "urgency": "Medium",
    "type": "Decision",
-   "due": "2026-12-09",
-   "card": "https://app.notion.com/p/42c98db6692b81a28292d12d409cdd2c",
-   "item": "https://claude.ai/artifact/6AxCReZxryeEg9VLHsxC6Q"
-  },
-  {
-   "ask": "Photo size standards: answer the 3 quick questions in a comment on the card",
-   "urgency": "Medium",
-   "type": "Decision",
-   "due": "2026-12-09",
-   "card": "https://app.notion.com/p/42c98db6692b81dc9c1ac5091a49ddfa",
-   "item": "https://app.notion.com/p/42c98db6692b8166ae8fed3e879c0065"
-  },
-  {
-   "ask": "Hootsuite: reconnect the 4 Instagram accounts (needs your login, about one sitting), virginvoyagestips first",
-   "urgency": "Medium",
-   "type": "Review",
-   "due": null,
-   "card": "https://app.notion.com/p/42b98db6692b81498b35c629078a2198",
-   "item": "https://app.notion.com/p/42b98db6692b81498b35c629078a2198"
-  },
-  {
-   "ask": "FB group batch three (Dec 18 to Feb 11): read once, pick the Monday photos, strike or reword. Kathleen schedules it by Fri 12/11",
-   "urgency": "Low",
-   "type": "Review",
-   "due": "2026-12-04",
-   "card": "https://app.notion.com/p/42298db6692b81e3aaa8c9eacf637776",
-   "item": "https://app.notion.com/p/3f798db6692b8158b79dd681007e0b26"
-  },
-  {
-   "ask": "Blog to Facebook: 99 posts dated Tue/Thu/Sat from Tue 12/8. Flag any row you want changed (photo and fact flags are in the NOTES column)",
-   "urgency": "Low",
-   "type": "FYI",
-   "due": "2026-12-04",
-   "card": "https://app.notion.com/p/42498db6692b81e49e86fc41623aa0b4",
-   "item": "https://app.notion.com/p/3dc98db6692b81389b3ac9d6ef656006"
-  },
-  {
-   "ask": "Costa Rica blog: QA'd and set to publish Tue 12/8. Say so on the card only if you want changes or a hold",
-   "urgency": "Low",
-   "type": "FYI",
-   "due": "2026-12-04",
-   "card": "https://app.notion.com/p/41e98db6692b81a2ab07fd75299f13f4",
-   "item": "https://app.notion.com/p/3c598db6692b80598828ce72db3c8a85"
+   "due": "2026-12-11",
+   "card": "https://app.notion.com/p/41c98db6692b810b93c9de7deb8cf8b2",
+   "item": "https://app.notion.com/p/42f98db6692b81398526c4a7ce087c6d"
   },
   {
    "ask": "JC's number: check your hello@ signature and saved templates for the old 762 number, then reply 'done' (1 minute)",
@@ -85,12 +61,12 @@
    "item": "https://app.notion.com/p/3fb98db6692b818eaadccd0c1212c129"
   },
   {
-   "ask": "Kevin's 3 stalled edit cards: one word per video (Fred, park or drop)",
-   "urgency": "Low",
-   "type": "Decision",
+   "ask": "Hootsuite: reconnect the 4 Instagram accounts (needs your login, about one sitting), virginvoyagestips first",
+   "urgency": "Medium",
+   "type": "Review",
    "due": null,
-   "card": "https://app.notion.com/p/42b98db6692b81b5ab00eabe2cc747d0",
-   "item": "https://app.notion.com/p/42b98db6692b81b5ab00eabe2cc747d0"
+   "card": "https://app.notion.com/p/42b98db6692b81498b35c629078a2198",
+   "item": "https://app.notion.com/p/42b98db6692b81498b35c629078a2198"
   },
   {
    "ask": "Alaska Food blog: keep, reword or remove the two 'my boyfriend' lines",
@@ -1571,22 +1547,15 @@
    "t": "Your open asks in the Issues Log",
    "s": "Needs you",
    "c": "red",
-   "d": "13 waiting, none urgent. Four passed Fri 12/4: the review pile, FB group batch three (Kathleen schedules it by 12/11), Blog to Facebook dates (posts start Tue 12/8) and the Costa Rica blog (publishes 12/8 unless you say hold).",
+   "d": "11 waiting. Overdue: the cover looks and photo size standards (both 12/9), and JC's old number check (12/4). Due Fri 12/11: Cala's $2,800 value and White Rooms IG only or FB too.",
    "url": "https://app.notion.com/p/41b98db6692b81b59ea1f9f0579922ab?v=41b98db6692b81b6b8d8000c6d15fed2"
   },
   {
-   "t": "New VV Tips cover looks, by Wed 12/9",
+   "t": "New VV Tips cover looks, overdue since Wed 12/9",
    "s": "Needs you",
    "c": "red",
    "d": "Kathleen's Canva template card is due Thu 12/10 and waits on your yes or changes.",
    "url": "https://app.notion.com/p/42c98db6692b81a28292d12d409cdd2c"
-  },
-  {
-   "t": "Film the adults-only video, Wed 12/9 at 12 PM",
-   "s": "Tight",
-   "c": "warn",
-   "d": "Script is ready; your story and pick slots and the check-before-filming list are left.",
-   "url": "https://app.notion.com/p/3cd98db6692b8125b635e972ef3f807a"
   },
   {
    "t": "Test Kitchen, live Sat 12/19",
