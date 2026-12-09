@@ -1,9 +1,17 @@
 {
  "asof": "2026-12-07",
- "updated": "2026-12-07T09:17:27Z",
- "updated_by": "Claude, morning refresh",
+ "updated": "2026-12-09T10:41:50Z",
+ "updated_by": "Claude, Sophia 12/9 update",
  "note": "Every Dish at The Wake goes live Sat 12/12 and Fred's final is due Thu 12/10. 13 asks wait on Christine, none urgent; 4 passed their Fri 12/4 date.",
  "decisions": [
+  {
+   "ask": "Cala's #7 value: OK to show $2,800 (JC's estimate, Sea Terrace sold out) on her past-winners line on the giveaway page, or keep it off?",
+   "urgency": "Medium",
+   "type": "Decision",
+   "due": "2026-12-11",
+   "card": "https://app.notion.com/p/41c98db6692b81f59ea2dfb2653d6736",
+   "item": "https://app.notion.com/p/43198db6692b8140926bf9f556143f85"
+  },
   {
    "ask": "Review pile: flag any of the 18 finished cards that need more work; Sophia closes the rest (was due Fri 12/4)",
    "urgency": "Medium",
