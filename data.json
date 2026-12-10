@@ -1,11 +1,11 @@
 {
- "asof": "2026-12-09",
- "updated": "2026-12-09T11:14:01Z",
- "updated_by": "Claude, Sophia EOD 12/9",
- "note": "Two asks went overdue Wed 12/9 and hold Kathleen's Thu 12/10 work: the VV Tips cover looks and the photo size standards. Every Dish at The Wake goes live Sat 12/12 (Fred's final due Thu 12/10). 11 asks wait on you.",
+ "asof": "2026-12-10",
+ "updated": "2026-12-10T16:05:00Z",
+ "updated_by": "Claude, Sophia EOD 12/10",
+ "note": "The cover looks are still overdue (since 12/9) and Kevin's St. Maarten call was due today. Every Dish at The Wake goes live Sat 12/12 (Fred's final was due today). 12 asks wait on you, 2 of them new tonight: the Halloween blog and a filming check.",
  "decisions": [
   {
-   "ask": "Overdue since Wed 12/9: approve the new VV Tips Instagram cover looks (one per post type), or say which to change. Kathleen's template card is due Thu 12/10",
+   "ask": "Overdue since Wed 12/9: approve the new VV Tips Instagram cover looks (one per post type), or say which to change. Kathleen's Canva templates wait on it",
    "urgency": "High",
    "type": "Decision",
    "due": "2026-12-09",
@@ -13,36 +13,36 @@
    "item": "https://claude.ai/artifact/6AxCReZxryeEg9VLHsxC6Q"
   },
   {
-   "ask": "Overdue since Wed 12/9: photo size standards, answer the 3 quick questions in a comment on the card",
-   "urgency": "High",
-   "type": "Decision",
-   "due": "2026-12-09",
-   "card": "https://app.notion.com/p/42c98db6692b81dc9c1ac5091a49ddfa",
-   "item": "https://app.notion.com/p/42c98db6692b8166ae8fed3e879c0065"
-  },
-  {
-   "ask": "Kevin's 3 edit cards: St. Maarten first look is in (not Celebrity-ready). Back to Kevin, or his XML to Fred? Ship Tour 12/11 and Grand Turk 12/18 are on track",
-   "urgency": "Low",
+   "ask": "Due today: Kevin's St. Maarten first look is in (not Celebrity-ready). Back to Kevin with the fix list, or his XML to Fred? Ship Tour 12/11 and Grand Turk 12/18 are on track",
+   "urgency": "Medium",
    "type": "Decision",
    "due": "2026-12-10",
    "card": "https://app.notion.com/p/42b98db6692b81b5ab00eabe2cc747d0",
-   "item": "https://app.notion.com/p/42b98db6692b81b5ab00eabe2cc747d0"
+   "item": "https://app.notion.com/p/3e898db6692b80b3a0c0cc421b105eec"
   },
   {
    "ask": "Cala's #7 value: OK to show $2,800 (JC's estimate, Sea Terrace sold out) on her past-winners line on the giveaway page, or keep it off?",
    "urgency": "Medium",
    "type": "Decision",
    "due": "2026-12-11",
-   "card": "https://app.notion.com/p/41c98db6692b81f59ea2dfb2653d6736",
-   "item": "https://app.notion.com/p/43198db6692b8140926bf9f556143f85"
+   "card": "https://app.notion.com/p/43198db6692b8140926bf9f556143f85",
+   "item": "https://app.notion.com/p/41c98db6692b81f59ea2dfb2653d6736"
   },
   {
-   "ask": "The White Rooms post (Sun 12/13 on VV Tips IG): Instagram only, or a Facebook version too?",
+   "ask": "New: Halloween blog, built and QA'd since 11/16. Read it, answer the pajama party question, and pick a publish date",
    "urgency": "Medium",
-   "type": "Decision",
-   "due": "2026-12-11",
-   "card": "https://app.notion.com/p/41c98db6692b810b93c9de7deb8cf8b2",
-   "item": "https://app.notion.com/p/42f98db6692b81398526c4a7ce087c6d"
+   "type": "Review",
+   "due": "2026-12-14",
+   "card": "https://app.notion.com/p/43298db6692b81e5a461cec2f274c5c1",
+   "item": "https://docs.google.com/document/d/13yinC3L_1boNoqZ42FtSmq3FwPNjpL9m6hVgDix8vZY/edit"
+  },
+  {
+   "ask": "New: filming check. Did you film JC's 2 TikTok scripts (12/4) and the adults-only video (12/9)? If not, pick new days",
+   "urgency": "Medium",
+   "type": "Question",
+   "due": "2026-12-14",
+   "card": "https://app.notion.com/p/43298db6692b814eb1faecdcdba654a0",
+   "item": "https://app.notion.com/p/42b98db6692b813b8fd2fa9f44eb853b"
   },
   {
    "ask": "JC's number: check your hello@ signature and saved templates for the old 762 number, then reply 'done' (1 minute)",
@@ -69,12 +69,20 @@
    "item": "https://app.notion.com/p/42b98db6692b81498b35c629078a2198"
   },
   {
+   "ask": "Photo sizes: the team adopted all 3 answers. Paste one prompt into your Claude (1 minute) so the weekly rebuild keeps the fix. Prompt is in the row",
+   "urgency": "Low",
+   "type": "FYI",
+   "due": null,
+   "card": "https://app.notion.com/p/42c98db6692b81dc9c1ac5091a49ddfa",
+   "item": "https://app.notion.com/p/42c98db6692b8166ae8fed3e879c0065"
+  },
+  {
    "ask": "Alaska Food blog: keep, reword or remove the two 'my boyfriend' lines",
    "urgency": "Low",
    "type": "Decision",
    "due": null,
    "card": "https://app.notion.com/p/42498db6692b81f585e9d4ffb1fddde3",
-   "item": "https://app.notion.com/p/41a98db6692b818f9387c3293276e429"
+   "item": "https://christinelozada.com/virgin-voyages-alaska-food/"
   },
   {
    "ask": "Positive comments: pick which ones to read on the podcast or on camera (top 5 already picked)",
@@ -279,7 +287,7 @@
    "r": "YouTube: lock the calendar, keep Fred on deadlines",
    "s": "With the team",
    "o": "Sophia, Fred",
-   "u": "Cabin is done. Wake final due Thu 12/10 for Sat 12/12; Test Kitchen clips in, second look Tue 12/8. Fred stays until Lala finds a Final Cut editor",
+   "u": "Wake final was due from Fred today for Sat 12/12. Sound Project XML: Fred asked for a date (no word since 11/27). Kevin's Ship Tour due 12/11",
    "url": "https://app.notion.com/p/41c98db6692b814ebeeedc6b210750c5"
   },
   {
@@ -291,9 +299,9 @@
   },
   {
    "r": "The White Rooms post (about 12/13)",
-   "s": "With the team",
+   "s": "In progress",
    "o": "Sophia, Leoven, Kathleen",
-   "u": "Photos and video in Drive (13 Canon is the full set); team links the band's Dec 27 sailing post",
+   "u": "Facebook version added from your Loom: CL page and VV Tips FB, Sun 12/13, on Kathleen's card",
    "url": "https://app.notion.com/p/41c98db6692b810b93c9de7deb8cf8b2"
   },
   {
@@ -350,7 +358,7 @@
   {
    "n": "Schedule FB Group Batch Three (Dec 18 to Feb 11)",
    "b": "Kathleen's Tasks",
-   "s": "To do",
+   "s": "Doing",
    "p": [
     "Kathleen"
    ],
@@ -593,73 +601,13 @@
    "url": "https://app.notion.com/p/42c98db6692b8102b7cfd4bf42bd6a2f"
   },
   {
-   "n": "Facebook back-catalog: Batch 3",
+   "n": "VV Answer Bank: 2 Facebook exports left",
    "b": "Kathleen's Tasks",
-   "s": "Christine",
-   "p": [],
-   "due": "2026-11-15",
-   "url": "https://app.notion.com/p/3e598db6692b811cb0b2e0ab34aea4d9"
-  },
-  {
-   "n": "Lightroom: finish every open set, export to EDITED PHOTOS",
-   "b": "Kathleen's Tasks",
-   "s": "Christine",
+   "s": "To do",
    "p": [
     "Leoven"
    ],
-   "due": "2026-11-16",
-   "url": "https://app.notion.com/p/41498db6692b81d4a19cebced2ccfcef"
-  },
-  {
-   "n": "Find who to contact for VV's Canva access",
-   "b": "Kathleen's Tasks",
-   "s": "Christine",
-   "p": [
-    "Kathleen",
-    "Leoven"
-   ],
-   "due": "2026-11-27",
-   "url": "https://app.notion.com/p/42298db6692b81e69c42e98b6379a52d"
-  },
-  {
-   "n": "Lightroom: edit and sort the CL + JC photos",
-   "b": "Kathleen's Tasks",
-   "s": "Christine",
-   "p": [
-    "Leoven"
-   ],
-   "due": "2026-12-05",
-   "url": "https://app.notion.com/p/42398db6692b81508c91f1201fb1f16a"
-  },
-  {
-   "n": "YouTube backend: The Cabin Most People Regret",
-   "b": "Kathleen's Tasks",
-   "s": "Christine",
-   "p": [
-    "Kathleen"
-   ],
-   "due": "2026-12-03",
-   "url": "https://app.notion.com/p/42a98db6692b81cc83aaff72cbc4c27f"
-  },
-  {
-   "n": "GIPHY step 3: upload batch 2 and review",
-   "b": "Kathleen's Tasks",
-   "s": "Christine",
-   "p": [
-    "Leoven"
-   ],
-   "due": "2026-11-05",
-   "url": "https://app.notion.com/p/40a98db6692b81279836d2a849af9969"
-  },
-  {
-   "n": "VV Answer Bank: comment + DM exports",
-   "b": "Kathleen's Tasks",
-   "s": "Christine",
-   "p": [
-    "Kathleen",
-    "Leoven"
-   ],
-   "due": "2026-10-30",
+   "due": "2026-12-14",
    "url": "https://app.notion.com/p/40698db6692b81cea24bf67712e1e398"
   },
   {
@@ -697,7 +645,7 @@
    "p": [
     "Sophia"
    ],
-   "due": "2026-12-07",
+   "due": "2026-12-11",
    "url": "https://app.notion.com/p/3f798db6692b8158b79dd681007e0b26"
   },
   {
@@ -731,36 +679,6 @@
    "url": "https://app.notion.com/p/42c98db6692b811a86bcf373a43e8acc"
   },
   {
-   "n": "Welcome series: 6-week look-back",
-   "b": "Sophia's Work Dashboard",
-   "s": "Christine",
-   "p": [
-    "Sophia"
-   ],
-   "due": "2026-12-01",
-   "url": "https://app.notion.com/p/40098db6692b817a949bce9f28b6cac4"
-  },
-  {
-   "n": "Competitive Watch: The Wave sale",
-   "b": "Sophia's Work Dashboard",
-   "s": "Christine",
-   "p": [
-    "Sophia"
-   ],
-   "due": "2026-12-04",
-   "url": "https://app.notion.com/p/40e98db6692b8143af76d208b551b30b"
-  },
-  {
-   "n": "BLOG BUILD: 3 posts from Wrong RockStar Suite",
-   "b": "Sophia's Work Dashboard",
-   "s": "Christine",
-   "p": [
-    "Sophia"
-   ],
-   "due": "2026-11-25",
-   "url": "https://app.notion.com/p/41398db6692b814381c3c0dc72e2e115"
-  },
-  {
    "n": "BLOG BUILD: Halloween on Virgin Voyages",
    "b": "Sophia's Work Dashboard",
    "s": "Christine",
@@ -773,22 +691,12 @@
   {
    "n": "Giveaway #8: own the run",
    "b": "Sophia's Work Dashboard",
-   "s": "Christine",
-   "p": [
-    "Sophia"
-   ],
-   "due": "2026-11-27",
-   "url": "https://app.notion.com/p/41798db6692b816ebe7ffee6981359ce"
-  },
-  {
-   "n": "Blog Cleanup part 2: links, hub index, master sheet",
-   "b": "Sophia's Work Dashboard",
-   "s": "Christine",
+   "s": "Doing",
    "p": [
     "Sophia"
    ],
    "due": null,
-   "url": "https://app.notion.com/p/41a98db6692b818f9387c3293276e429"
+   "url": "https://app.notion.com/p/41798db6692b816ebe7ffee6981359ce"
   },
   {
    "n": "Seacademy: fact-check each course into the VV brain",
@@ -943,11 +851,6 @@
    "n": "Giveaway playbook pin steps row",
    "why": "Issues Log folded it into the Jan 11 playbook update; the row still waits on Christine",
    "url": "https://app.notion.com/p/41c98db6692b8165af5fe69a4f81005a"
-  },
-  {
-   "n": "Adults-only video request row",
-   "why": "Issues Log closed 12/2 (filming moved to Wed 12/9); the row still waits on Christine and says Dec 3",
-   "url": "https://app.notion.com/p/42398db6692b812bb138f2871ca323df"
   },
   {
    "n": "Celebrity launch and Book a Cruise rows",
@@ -1540,14 +1443,14 @@
    "t": "Every Dish at The Wake, live Sat 12/12",
    "s": "Tight",
    "c": "warn",
-   "d": "Fred's final moved to Thu 12/10 for the sale video sprint. That leaves one day for Sophia's check against the 37 comments and Kathleen's backend.",
+   "d": "Fred's final was due today (Thu 12/10). Sophia checks it against the 37 comments as soon as it lands, then Kathleen does the backend Fri 12/11.",
    "url": "https://app.notion.com/p/3e098db6692b80eca725db6dd5cc818c"
   },
   {
    "t": "Your open asks in the Issues Log",
    "s": "Needs you",
    "c": "red",
-   "d": "11 waiting. Overdue: the cover looks and photo size standards (both 12/9), and JC's old number check (12/4). Due Fri 12/11: Cala's $2,800 value and White Rooms IG only or FB too.",
+   "d": "12 waiting. Overdue: the cover looks (12/9) and JC's old number check (12/4). Due today: Kevin's St. Maarten. Due Fri 12/11: Cala's $2,800. New tonight: the Halloween blog and a filming check.",
    "url": "https://app.notion.com/p/41b98db6692b81b59ea1f9f0579922ab?v=41b98db6692b81b6b8d8000c6d15fed2"
   },
   {
@@ -1561,7 +1464,7 @@
    "t": "Test Kitchen, live Sat 12/19",
    "s": "On track",
    "c": "ok",
-   "d": "You sent the comedian clip 12/3 and the updated clips are in Drive. Fred's B-roll second look is due Tue 12/8.",
+   "d": "Sophia's second-look notes went to Fred in Frame.io on 12/10. Go-live Sat 12/19.",
    "url": "https://app.notion.com/p/3ee98db6692b81149218d6bb50eb8cbc"
   },
   {
@@ -2082,7 +1985,7 @@
  ],
  "week": {
   "label": "Week of Dec 6: The Wake goes live, clear the asks that hold the team",
-  "focus": "Get Every Dish at The Wake live Sat 12/12, film the adults-only video Wed 12/9, and answer the asks the team is waiting on: the cover looks, FB group batch three and the review pile.",
+  "focus": "Get Every Dish at The Wake live Sat 12/12, get Kathleen's FB group batch three pass 1 in on Fri 12/11, and answer the asks the team is waiting on: the cover looks and Kevin's St. Maarten.",
   "stats": []
  },
  "playbooks": {
