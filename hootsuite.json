@@ -1,29 +1,36 @@
 {
-  "checked_at": "2026-12-10T06:45:00Z",
+  "checked_at": "2026-12-11T02:50:00Z",
   "by": "Claude, daily Hootsuite check",
-  "window": "Rest of Thu 12/10 to Sat 12/12 (Eastern)",
-  "next_check": "Fri 12/11 Manila (Thu night or early Fri ET), the Friday weekend check",
-  "summary": "4 flags: 3 VV Tips IG posts missing JC collab (1 urgent, on Kathleen's card), 1 feed look",
+  "window": "Rest of Thu 12/10 to Mon 12/14 (Eastern), Friday weekend check",
+  "next_check": "Mon 12/14 10:00 AM Manila (Sun 12/13 9:00 PM ET)",
+  "summary": "5 flags: 4 VV Tips IG posts missing JC collab (urgent, on Kathleen's card), 1 feed look",
   "card": "https://app.notion.com/p/42c98db6692b813fb8e0f7b64180d28c",
   "loom": "https://www.loom.com/share/0df3a013403e45f49789b9c8ffcf7eed",
   "flags": [
     {"sev": "Urgent", "when": "Fri 12/11 11:30 AM ET", "acct": "IG VV Tips", "post": "Extra Virgin ordering tips carousel", "issue": "JC collab tag missing (September repost)", "fix": "Add jasoncartertravel as IG collaborator, keep time", "owner": "Kathleen", "status": "Open", "card": "https://app.notion.com/p/43298db6692b81ceaaf6d66cbe1639d6"},
-    {"sev": "Fix today", "when": "Sat 12/12 11:00 AM ET", "acct": "IG VV Tips", "post": "Valiant Lady $89 a night reel", "issue": "JC collab tag missing (September repost)", "fix": "Add jasoncartertravel as IG collaborator, keep time", "owner": "Kathleen", "status": "Open", "card": "https://app.notion.com/p/43298db6692b81ceaaf6d66cbe1639d6"},
-    {"sev": "Fix today", "when": "Sat 12/12 1:00 PM ET", "acct": "IG VV Tips", "post": "Jake, new Thai restaurant Yim reel", "issue": "JC tagged on video but not a collaborator", "fix": "Add jasoncartertravel as IG collaborator, keep time", "owner": "Kathleen", "status": "Open", "card": "https://app.notion.com/p/43298db6692b81ceaaf6d66cbe1639d6"},
+    {"sev": "Urgent", "when": "Sat 12/12 11:00 AM ET", "acct": "IG VV Tips", "post": "Valiant Lady $89 a night reel", "issue": "JC collab tag missing (September repost)", "fix": "Add jasoncartertravel as IG collaborator, keep time", "owner": "Kathleen", "status": "Open", "card": "https://app.notion.com/p/43298db6692b81ceaaf6d66cbe1639d6"},
+    {"sev": "Urgent", "when": "Sat 12/12 1:00 PM ET", "acct": "IG VV Tips", "post": "Jake, new Thai restaurant Yim reel", "issue": "JC tagged on video but not a collaborator", "fix": "Add jasoncartertravel as IG collaborator, keep time", "owner": "Kathleen", "status": "Open", "card": "https://app.notion.com/p/43298db6692b81ceaaf6d66cbe1639d6"},
+    {"sev": "Urgent", "when": "Sun 12/13 11:30 AM ET", "acct": "IG VV Tips", "post": "White Rooms NYE carousel", "issue": "Only the band is a collaborator, JC missing", "fix": "Add jasoncartertravel as second collaborator, keep the band and the time", "owner": "Kathleen", "status": "Open", "card": "https://app.notion.com/p/43298db6692b81ceaaf6d66cbe1639d6"},
     {"sev": "Heads up", "when": "Fri 12/11 11:30 AM and 1:00 PM ET", "acct": "IG VV Tips", "post": "Extra Virgin carousel, then Ariya brunch reel", "issue": "Two food posts back to back on the IG grid; Fri pillar is Booking", "fix": "Pull the Ariya brunch reel from Instagram only and move it to Sun 12/13 or later; Facebook and TikTok stay", "owner": "Christine", "status": "Open"}
   ],
   "days": [
-    {"date": "2026-12-10", "label": "Thu 12/10", "total": 5, "posts": [
-      {"time": "11:30 AM", "text": "Price drop caught, $2,940 back", "where": ["TikTok jasoncartertravel"]},
-      {"time": "1:00 PM", "text": "Giveaway winner Cala sails Brilliant Lady today", "where": ["IG VV Tips", "FB Jason Carter", "FB Christine Lozada", "FB VV Travel Tips"]}
-    ]},
+    {"date": "2026-12-10", "label": "Thu 12/10", "total": 0, "posts": []},
     {"date": "2026-12-11", "label": "Fri 12/11", "total": 10, "posts": [
-      {"time": "11:30 AM", "text": "How to order at Extra Virgin", "where": ["IG VV Tips", "FB Christine Lozada", "FB VV Travel Tips"]},
-      {"time": "1:00 PM", "text": "Brunch is not all Indian food", "where": ["IG VV Tips", "TikTok jasoncartertravel", "FB Jason Carter", "FB Christine Lozada", "TikTok heychristinelozada", "FB VV Travel Tips", "TikTok vvcruisetips"]}
+      {"time": "11:30 AM", "text": "Extra Virgin ordering tips carousel", "where": ["IG VV Tips", "FB Christine Lozada", "FB VV Travel Tips"]},
+      {"time": "1:00 PM", "text": "Ariya brunch is not all Indian food", "where": ["IG VV Tips", "FB Christine Lozada", "FB Jason Carter", "FB VV Travel Tips", "TT jasoncartertravel", "TT heychristinelozada", "TT vvcruisetips"]}
     ]},
     {"date": "2026-12-12", "label": "Sat 12/12", "total": 10, "posts": [
-      {"time": "11:00 AM", "text": "Valiant Lady 12 nights, $89 a night", "where": ["IG VV Tips", "FB Christine Lozada", "TikTok heychristinelozada", "FB VV Travel Tips", "TikTok vvcruisetips"]},
-      {"time": "1:00 PM", "text": "Jake reveals new Thai restaurant Yim", "where": ["IG VV Tips", "FB Christine Lozada", "TikTok heychristinelozada", "FB VV Travel Tips", "TikTok vvcruisetips"]}
+      {"time": "11:00 AM", "text": "Valiant Lady 12 nights $89 a night", "where": ["IG VV Tips", "FB Christine Lozada", "FB VV Travel Tips", "TT heychristinelozada", "TT vvcruisetips"]},
+      {"time": "1:00 PM", "text": "Jake on new Thai restaurant Yim", "where": ["IG VV Tips", "FB Christine Lozada", "FB VV Travel Tips", "TT heychristinelozada", "TT vvcruisetips"]}
+    ]},
+    {"date": "2026-12-13", "label": "Sun 12/13", "total": 6, "posts": [
+      {"time": "11:30 AM", "text": "White Rooms back for NYE carousel", "where": ["IG VV Tips"]},
+      {"time": "11:30 AM", "text": "Alaska Shore Things not cheap meme", "where": ["FB Christine Lozada", "FB VV Travel Tips", "TT heychristinelozada", "TT vvcruisetips"]},
+      {"time": "1:00 PM", "text": "Ariya ribeye that missed for me", "where": ["IG VV Tips"]}
+    ]},
+    {"date": "2026-12-14", "label": "Mon 12/14", "total": 8, "posts": [
+      {"time": "11:15 AM", "text": "Thanks for booking, what agents do", "where": ["IG VV Tips", "FB Christine Lozada", "FB Jason Carter"]},
+      {"time": "1:00 PM", "text": "Sabrina on Hawaii and new Happenings Cast", "where": ["IG VV Tips", "FB Christine Lozada", "FB VV Travel Tips", "TT heychristinelozada", "TT vvcruisetips"]}
     ]}
   ]
 }
