@@ -1,22 +1,18 @@
 {
-  "checked_at": "2026-12-14T07:10:00Z",
+  "checked_at": "2026-12-15T04:52:00Z",
   "by": "Claude, daily Hootsuite check",
   "window": "Rest of Mon 12/14 to Wed 12/16 (Eastern)",
-  "next_check": "Tue 12/15 10:00 AM Manila (Mon 12/14 9:00 PM ET)",
-  "summary": "4 flags: 4 VV Tips IG posts missing JC collab (2 urgent Tue, 2 fix today Wed), all on Kathleen's card",
+  "next_check": "Wed 12/16 10:00 AM Manila (Tue 12/15 9:00 PM ET)",
+  "summary": "All clear: 4 missing JC collab tags from yesterday are now fixed, nothing new flagged",
   "card": "https://app.notion.com/p/42c98db6692b813fb8e0f7b64180d28c",
   "loom": "https://www.loom.com/share/0df3a013403e45f49789b9c8ffcf7eed",
   "flags": [
-    {"sev": "Urgent", "when": "Tue 12/15 11:30 AM ET", "acct": "IG VV Tips", "post": "Alaska bear icon food reel", "issue": "JC collab tag missing (September repost)", "fix": "Add jasoncartertravel as IG collaborator, keep time", "owner": "Kathleen", "status": "Open", "card": "https://app.notion.com/p/43698db6692b81ad801ee63781851706"},
-    {"sev": "Urgent", "when": "Tue 12/15 1:00 PM ET", "acct": "IG VV Tips", "post": "Hawaii 18 nights worth it reel", "issue": "JC collab tag missing", "fix": "Add jasoncartertravel as IG collaborator, keep time", "owner": "Kathleen", "status": "Open", "card": "https://app.notion.com/p/43698db6692b81ad801ee63781851706"},
-    {"sev": "Fix today", "when": "Wed 12/16 11:30 AM ET", "acct": "IG VV Tips", "post": "Things that are not daily carousel", "issue": "JC collab tag missing (September repost)", "fix": "Add jasoncartertravel as IG collaborator, keep time", "owner": "Kathleen", "status": "Open", "card": "https://app.notion.com/p/43698db6692b81ad801ee63781851706"},
-    {"sev": "Fix today", "when": "Wed 12/16 1:00 PM ET", "acct": "IG VV Tips", "post": "Sale on, book now or wait reel", "issue": "JC collab tag missing", "fix": "Add jasoncartertravel as IG collaborator, keep time", "owner": "Kathleen", "status": "Open", "card": "https://app.notion.com/p/43698db6692b81ad801ee63781851706"}
+    {"sev": "Urgent", "when": "Tue 12/15 11:30 AM ET", "acct": "IG VV Tips", "post": "Alaska bear icon food reel", "issue": "JC collab tag missing (September repost)", "fix": "Add jasoncartertravel as IG collaborator, keep time", "owner": "Kathleen", "status": "Fixed", "card": "https://app.notion.com/p/43698db6692b81ad801ee63781851706"},
+    {"sev": "Urgent", "when": "Tue 12/15 1:00 PM ET", "acct": "IG VV Tips", "post": "Hawaii 18 nights worth it reel", "issue": "JC collab tag missing", "fix": "Add jasoncartertravel as IG collaborator, keep time", "owner": "Kathleen", "status": "Fixed", "card": "https://app.notion.com/p/43698db6692b81ad801ee63781851706"},
+    {"sev": "Fix today", "when": "Wed 12/16 11:30 AM ET", "acct": "IG VV Tips", "post": "Things that are not daily carousel", "issue": "JC collab tag missing (September repost)", "fix": "Add jasoncartertravel as IG collaborator, keep time", "owner": "Kathleen", "status": "Fixed", "card": "https://app.notion.com/p/43698db6692b81ad801ee63781851706"},
+    {"sev": "Fix today", "when": "Wed 12/16 1:00 PM ET", "acct": "IG VV Tips", "post": "Sale on, book now or wait reel", "issue": "JC collab tag missing", "fix": "Add jasoncartertravel as IG collaborator, keep time", "owner": "Kathleen", "status": "Fixed", "card": "https://app.notion.com/p/43698db6692b81ad801ee63781851706"}
   ],
   "days": [
-    {"date": "2026-12-14", "label": "Mon 12/14", "total": 8, "posts": [
-      {"time": "11:15 AM", "text": "Thanks for booking, what agents do", "where": ["IG VV Tips", "FB Christine Lozada", "FB Jason Carter"]},
-      {"time": "1:00 PM", "text": "Sabrina on Hawaii and new Happenings Cast", "where": ["IG VV Tips", "FB Christine Lozada", "FB VV Travel Tips", "TT heychristinelozada", "TT vvcruisetips"]}
-    ]},
     {"date": "2026-12-15", "label": "Tue 12/15", "total": 10, "posts": [
       {"time": "11:30 AM", "text": "Alaska food is the whole ship", "where": ["IG VV Tips", "FB Christine Lozada", "FB VV Travel Tips", "TT heychristinelozada", "TT vvcruisetips"]},
       {"time": "1:00 PM", "text": "Hawaii 18 nights, worth it?", "where": ["IG VV Tips", "FB Christine Lozada", "FB VV Travel Tips", "TT heychristinelozada", "TT vvcruisetips"]}
