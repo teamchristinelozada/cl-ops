@@ -5,6 +5,14 @@
  "note": "The cover looks are still overdue (since 12/9) and Kevin's St. Maarten call was due today. Every Dish at The Wake goes live Sat 12/12 (Fred's final was due today). 12 asks wait on you, 2 of them new tonight: the Halloween blog and a filming check.",
  "decisions": [
   {
+   "ask": "Urgent, by Thu 12/17: Groups page, pick Option A (Kath and Leoven build it themselves in Magnolia, about an hour) or Option B (Sophia's mockup turned into WordPress blocks they paste in, about 30 minutes). Sophia's pick: B. The build is due Fri 12/18, before their break",
+   "urgency": "High",
+   "type": "Decision",
+   "due": "2026-12-17",
+   "card": "https://app.notion.com/p/43898db6692b816aa3c8f63756ff6990",
+   "item": "https://claude.ai/artifact/XYSH6W5wUDtnF1yCnpPJh3"
+  },
+  {
    "ask": "Overdue since Wed 12/9: approve the new VV Tips Instagram cover looks (one per post type), or say which to change. Kathleen's Canva templates wait on it",
    "urgency": "High",
    "type": "Decision",
