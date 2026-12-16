@@ -1,8 +1,8 @@
 {
- "asof": "2026-12-10",
- "updated": "2026-12-10T16:05:00Z",
- "updated_by": "Claude, Sophia EOD 12/10",
- "note": "The cover looks are still overdue (since 12/9) and Kevin's St. Maarten call was due today. Every Dish at The Wake goes live Sat 12/12 (Fred's final was due today). 12 asks wait on you, 2 of them new tonight: the Halloween blog and a filming check.",
+ "asof": "2026-12-16",
+ "updated": "2026-12-16T15:45:00Z",
+ "updated_by": "Claude, Sophia EOD 12/16",
+ "note": "6 asks are due by Fri 12/18, before Kath and Leoven's break: the Groups page pick and the Canva email (Thu 12/17), the Worth It raw files (Thu 12/17), then the giveaway samples, the email workflow and the welcome series (Fri 12/18). The Wake goes live Thu 12/17. Test Kitchen V4 is with Fred for 4 small fixes, live Wed 12/23.",
  "decisions": [
   {
    "ask": "Urgent, by Thu 12/17: Groups page, pick Option A (Kath and Leoven build it themselves in Magnolia, about an hour) or Option B (Sophia's mockup turned into WordPress blocks they paste in, about 30 minutes). Sophia's pick: B. The build is due Fri 12/18, before their break",
@@ -13,15 +13,63 @@
    "item": "https://claude.ai/artifact/XYSH6W5wUDtnF1yCnpPJh3"
   },
   {
-   "ask": "Overdue since Wed 12/9: approve the new VV Tips Instagram cover looks (one per post type), or say which to change. Kathleen's Canva templates wait on it",
+   "ask": "By Thu 12/17: which email is the Virgin Voyages Canva account under? Ven needs it to finish the Canva x VV training card",
    "urgency": "High",
-   "type": "Decision",
-   "due": "2026-12-09",
-   "card": "https://app.notion.com/p/42c98db6692b81a28292d12d409cdd2c",
-   "item": "https://claude.ai/artifact/6AxCReZxryeEg9VLHsxC6Q"
+   "type": "Question",
+   "due": "2026-12-17",
+   "card": "https://app.notion.com/p/43898db6692b81669068d55c00d1a140",
+   "item": "https://app.notion.com/p/42a98db6692b81e1911ecc09d670c2b6"
   },
   {
-   "ask": "Due today: Kevin's St. Maarten first look is in (not Celebrity-ready). Back to Kevin with the fix list, or his XML to Fred? Ship Tour 12/11 and Grand Turk 12/18 are on track",
+   "ask": "New, by Thu 12/17: Worth It reels, upload the raw 12/4 green-screen files (zz Talking / 1. SHOT 12.4.26) and the worth-it-or-overrated edit files to the Worth It Drive folder, so Sophia can re-cut all 10 by Fri 12/18",
+   "urgency": "High",
+   "type": "Question",
+   "due": "2026-12-17",
+   "card": "https://app.notion.com/p/43898db6692b810f9a99f7d16f762d9c",
+   "item": "https://app.notion.com/p/43398db6692b811a8c4bfba2a4b14244"
+  },
+  {
+   "ask": "By Fri 12/18: Giveaway #8 carousel and singles samples, OK or what to change? Kath schedules the carousel for Mon 12/21 after your yes",
+   "urgency": "High",
+   "type": "Review",
+   "due": "2026-12-18",
+   "card": "https://app.notion.com/p/43898db6692b81178b39f82d6f7e0323",
+   "item": "https://app.notion.com/p/43898db6692b81178b39f82d6f7e0323"
+  },
+  {
+   "ask": "By Fri 12/18: email workflow proposal, OK the Kit connector (drafts only), decide the 12/28 biweekly, and OK the weekly starting Mon 1/18",
+   "urgency": "High",
+   "type": "Decision",
+   "due": "2026-12-18",
+   "card": "https://app.notion.com/p/43898db6692b814184c9d22cc0207c0f",
+   "item": "https://app.notion.com/p/43898db6692b814184c9d22cc0207c0f"
+  },
+  {
+   "ask": "By Fri 12/18: welcome series v3, OK the 7 changes (or cut or reword by number) and pick the sailor quotes for change 4. Kath applies them in Kit Mon 12/21",
+   "urgency": "High",
+   "type": "Review",
+   "due": "2026-12-18",
+   "card": "https://app.notion.com/p/43898db6692b81fb9578fae2484116c4",
+   "item": "https://app.notion.com/p/43898db6692b81fb9578fae2484116c4"
+  },
+  {
+   "ask": "Give Kath and Ven back access to @virginvoyagestips Instagram in Meta Business Suite (your login or the verification code)",
+   "urgency": "High",
+   "type": "Question",
+   "due": "2026-12-11",
+   "card": "https://app.notion.com/p/43398db6692b812582b4ee974a007786",
+   "item": "https://app.notion.com/p/43398db6692b812582b4ee974a007786"
+  },
+  {
+   "ask": "By Fri 12/18: Pink Agave, keep the Wed 12/30 go-live or move it to January? Nobody is on for the YouTube backend during Kath and Leoven's break",
+   "urgency": "Medium",
+   "type": "Decision",
+   "due": "2026-12-18",
+   "card": "https://app.notion.com/p/43698db6692b81359962ebee1b2740f1",
+   "item": "https://app.notion.com/p/3ee98db6692b8165903acc1eb4d42328"
+  },
+  {
+   "ask": "Kevin's St. Maarten first look is in (not Celebrity-ready). Back to Kevin with the fix list, or his XML to Fred?",
    "urgency": "Medium",
    "type": "Decision",
    "due": "2026-12-10",
@@ -29,28 +77,12 @@
    "item": "https://app.notion.com/p/3e898db6692b80b3a0c0cc421b105eec"
   },
   {
-   "ask": "Cala's #7 value: OK to show $2,800 (JC's estimate, Sea Terrace sold out) on her past-winners line on the giveaway page, or keep it off?",
-   "urgency": "Medium",
+   "ask": "Sound Project XML: Fred hasn't given a date since 11/27. Keep waiting, set a deadline, or drop it?",
+   "urgency": "Low",
    "type": "Decision",
-   "due": "2026-12-11",
-   "card": "https://app.notion.com/p/43198db6692b8140926bf9f556143f85",
-   "item": "https://app.notion.com/p/41c98db6692b81f59ea2dfb2653d6736"
-  },
-  {
-   "ask": "New: Halloween blog, built and QA'd since 11/16. Read it, answer the pajama party question, and pick a publish date",
-   "urgency": "Medium",
-   "type": "Review",
-   "due": "2026-12-14",
-   "card": "https://app.notion.com/p/43298db6692b81e5a461cec2f274c5c1",
-   "item": "https://docs.google.com/document/d/13yinC3L_1boNoqZ42FtSmq3FwPNjpL9m6hVgDix8vZY/edit"
-  },
-  {
-   "ask": "New: filming check. Did you film JC's 2 TikTok scripts (12/4) and the adults-only video (12/9)? If not, pick new days",
-   "urgency": "Medium",
-   "type": "Question",
-   "due": "2026-12-14",
-   "card": "https://app.notion.com/p/43298db6692b814eb1faecdcdba654a0",
-   "item": "https://app.notion.com/p/42b98db6692b813b8fd2fa9f44eb853b"
+   "due": null,
+   "card": "https://app.notion.com/p/43698db6692b8148a3fbe9315234d696",
+   "item": "https://app.notion.com/p/3f598db6692b8122aba3dc861f6fbf75"
   },
   {
    "ask": "JC's number: check your hello@ signature and saved templates for the old 762 number, then reply 'done' (1 minute)",
@@ -59,22 +91,6 @@
    "due": "2026-12-04",
    "card": "https://app.notion.com/p/42a98db6692b817594b9e51adc50c793",
    "item": "https://app.notion.com/p/42698db6692b819d90b5cf34e500cc98"
-  },
-  {
-   "ask": "Competitive watchlist: yes or no to applying 4 adds and 7 moves in your Claude's watchlist.json before the Tue 12/15 digest",
-   "urgency": "Low",
-   "type": "Question",
-   "due": "2026-12-14",
-   "card": "https://app.notion.com/p/42a98db6692b81dea9c6fcc743aa6439",
-   "item": "https://app.notion.com/p/3fb98db6692b818eaadccd0c1212c129"
-  },
-  {
-   "ask": "Hootsuite: reconnect the 4 Instagram accounts (needs your login, about one sitting), virginvoyagestips first",
-   "urgency": "Medium",
-   "type": "Review",
-   "due": null,
-   "card": "https://app.notion.com/p/42b98db6692b81498b35c629078a2198",
-   "item": "https://app.notion.com/p/42b98db6692b81498b35c629078a2198"
   },
   {
    "ask": "Photo sizes: the team adopted all 3 answers. Paste one prompt into your Claude (1 minute) so the weekly rebuild keeps the fix. Prompt is in the row",
@@ -295,7 +311,7 @@
    "r": "YouTube: lock the calendar, keep Fred on deadlines",
    "s": "With the team",
    "o": "Sophia, Fred",
-   "u": "Wake final was due from Fred today for Sat 12/12. Sound Project XML: Fred asked for a date (no word since 11/27). Kevin's Ship Tour due 12/11",
+   "u": "Test Kitchen V3 checked 12/16, 4 small fixes with Fred for V4 (live 12/23). The Wake goes live Thu 12/17.",
    "url": "https://app.notion.com/p/41c98db6692b814ebeeedc6b210750c5"
   },
   {
@@ -356,11 +372,11 @@
   }
  ],
  "request_counts": {
-  "Waiting on Christine": 13,
-  "In progress": 7,
-  "With the team": 7,
-  "Waiting on someone else": 2,
-  "Not started": 8
+  "Waiting on Christine": 15,
+  "In progress": 10,
+  "With the team": 6,
+  "Waiting on someone else": 3,
+  "Not started": 7
  },
  "cards": [
   {
@@ -1448,61 +1464,61 @@
  ],
  "priorities": [
   {
-   "t": "Every Dish at The Wake, live Sat 12/12",
-   "s": "Tight",
-   "c": "warn",
-   "d": "Fred's final was due today (Thu 12/10). Sophia checks it against the 37 comments as soon as it lands, then Kathleen does the backend Fri 12/11.",
+   "t": "Before Kath and Leoven's break (out Tue 12/22)",
+   "s": "Needs you",
+   "c": "red",
+   "d": "6 answers keep their last week on track: Groups page pick and the Canva email (Thu 12/17), the Worth It raw files (Thu 12/17), then the giveaway samples, email workflow and welcome series (Fri 12/18). All in the Issues Log.",
+   "url": "https://app.notion.com/p/41b98db6692b81b59ea1f9f0579922ab"
+  },
+  {
+   "t": "Every Dish at The Wake, live Thu 12/17",
+   "s": "On track",
+   "c": "ok",
+   "d": "Final is in and the YouTube backend is with Kathleen and Leoven.",
    "url": "https://app.notion.com/p/3e098db6692b80eca725db6dd5cc818c"
   },
   {
-   "t": "Your open asks in the Issues Log",
-   "s": "Needs you",
-   "c": "red",
-   "d": "12 waiting. Overdue: the cover looks (12/9) and JC's old number check (12/4). Due today: Kevin's St. Maarten. Due Fri 12/11: Cala's $2,800. New tonight: the Halloween blog and a filming check.",
-   "url": "https://app.notion.com/p/41b98db6692b81b59ea1f9f0579922ab?v=41b98db6692b81b6b8d8000c6d15fed2"
-  },
-  {
-   "t": "New VV Tips cover looks, overdue since Wed 12/9",
-   "s": "Needs you",
-   "c": "red",
-   "d": "Kathleen's Canva template card is due Thu 12/10 and waits on your yes or changes.",
-   "url": "https://app.notion.com/p/42c98db6692b81a28292d12d409cdd2c"
-  },
-  {
-   "t": "Test Kitchen, live Sat 12/19",
-   "s": "On track",
-   "c": "ok",
-   "d": "Sophia's second-look notes went to Fred in Frame.io on 12/10. Go-live Sat 12/19.",
+   "t": "Test Kitchen, live Wed 12/23",
+   "s": "Tight",
+   "c": "warn",
+   "d": "V3 checked 12/16: audio, 4K and 26 of 27 title slides done. 4 small fixes back to Fred (slide 14, behind-the-scenes shot, JC's pizza payoff, outro trim), all files in his folder. V4, then your final feedback, then the backend by Mon 12/21.",
    "url": "https://app.notion.com/p/3ee98db6692b81149218d6bb50eb8cbc"
   },
   {
-   "t": "Kathleen and Leoven before the Dec 22 break",
+   "t": "Worth It or Overrated, first pass Fri 12/18",
+   "s": "Needs you",
+   "c": "red",
+   "d": "Sophia reviewed all 10. The re-cut needs the raw 12/4 files from your BIG BADASS drive, asked on the card.",
+   "url": "https://app.notion.com/p/43398db6692b811a8c4bfba2a4b14244"
+  },
+  {
+   "t": "Story Studio and the Groups page",
    "s": "On track",
    "c": "ok",
-   "d": "Stop, pause and archive list applied 12/4. Playlist changes, handover, calendars and Meta filters are due by Fri 12/18.",
-   "url": "https://claude.ai/artifact/FK1JVvYgHcBvd7qUaUeura"
+   "d": "Story Studio prototype (Dinner or brunch at The Wake) is built; Kath reviews it and Leoven fills the story-carousel audit Thu 12/17. Groups skeleton build is due Fri 12/18 once you pick A or B.",
+   "url": "https://app.notion.com/p/41c98db6692b815caa17ebcf7d69c8bc"
   }
  ],
  "videos": [
   {
    "n": "Every Dish at The Wake",
-   "live": "2026-12-12",
-   "stage": "Fred's final due Thu 12/10 (moved from 12/7), then Sophia checks it against the 37 comments and Kathleen does the backend",
-   "who": "Fred",
+   "live": "2026-12-17",
+   "stage": "YouTube backend with Kathleen and Leoven",
+   "who": "Kathleen",
    "url": "https://app.notion.com/p/3e098db6692b80eca725db6dd5cc818c"
   },
   {
    "n": "Test Kitchen: Love It or Hate It?",
-   "live": "2026-12-19",
-   "stage": "Updated clips in Drive; Fred's B-roll second look due Tue 12/8",
+   "live": "2026-12-23",
+   "stage": "V3 checked 12/16; 4 small fixes with Fred for V4, then your final feedback",
    "who": "Fred",
    "url": "https://app.notion.com/p/3ee98db6692b81149218d6bb50eb8cbc"
   },
   {
    "n": "Every dish at Pink Agave",
-   "live": "2026-12-26",
-   "stage": "Not filmed yet",
-   "who": "Christine",
+   "live": "2026-12-30",
+   "stage": "Fred's B-roll first pass due Fri 12/18; keep 12/30 or move to January is your call",
+   "who": "Fred",
    "url": "https://app.notion.com/p/3ee98db6692b8165903acc1eb4d42328"
   },
   {
