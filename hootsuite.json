@@ -1,60 +1,134 @@
 {
-  "checked_at": "2026-12-17T06:10:00Z",
-  "by": "Claude, daily Hootsuite check",
-  "window": "Rest of Thu 12/17 to Sat 12/19 (Eastern)",
-  "next_check": "Fri 12/18 10:00 AM Manila (Thu 12/17 9:00 PM ET), weekend check",
-  "summary": "2 Urgent: Thu 1 PM Alaska meme and Fri 11:30 AM Gunbae carousel on IG VV Tips are missing the JC collab tag. Card is on Kathleen's board.",
-  "card": "https://app.notion.com/p/42c98db6692b813fb8e0f7b64180d28c",
-  "loom": "https://www.loom.com/share/0df3a013403e45f49789b9c8ffcf7eed",
-  "flags": [
+ "checked_at": "2026-12-18T02:09:48Z",
+ "by": "Claude, daily Hootsuite check",
+ "window": "Rest of Thu 12/17 to Mon 12/21 (Eastern), Friday weekend check",
+ "next_check": "Mon 12/21 10:00 AM Manila (Sun 12/20 9:00 PM ET)",
+ "summary": "2 Urgent: Sun 12:20 PM tableside clip and Mon 11:30 AM pizza clip on IG VV Tips are missing the JC collab tag. Card is on Kathleen's board.",
+ "card": "https://app.notion.com/p/42c98db6692b813fb8e0f7b64180d28c",
+ "loom": "https://www.loom.com/share/0df3a013403e45f49789b9c8ffcf7eed",
+ "flags": [
+  {
+   "sev": "Urgent",
+   "when": "Sun 12/20 12:20 PM ET",
+   "acct": "IG VV Tips",
+   "post": "Tableside service cruise dining clip",
+   "issue": "JC collab tag missing (August repost)",
+   "fix": "Add jasoncartertravel as IG collaborator, keep time",
+   "owner": "Kathleen",
+   "status": "Open",
+   "card": "https://app.notion.com/p/43a98db6692b8185af60c0118cc07ec0"
+  },
+  {
+   "sev": "Urgent",
+   "when": "Mon 12/21 11:30 AM ET",
+   "acct": "IG VV Tips",
+   "post": "Ice cream and pizza hours clip",
+   "issue": "JC collab tag missing (September repost)",
+   "fix": "Add jasoncartertravel as IG collaborator, keep time",
+   "owner": "Kathleen",
+   "status": "Open",
+   "card": "https://app.notion.com/p/43a98db6692b8185af60c0118cc07ec0"
+  },
+  {
+   "sev": "Heads up",
+   "when": "Mon 12/21 11:30 AM ET",
+   "acct": "IG VV Tips",
+   "post": "Ice cream and pizza hours clip",
+   "issue": "Feed look: two food clips back to back on IG (Sun tableside dining, then Mon ice cream and pizza)",
+   "fix": "Pull the Mon pizza clip from Instagram only and move it later in the week; keep FB and TikTok",
+   "owner": "Christine",
+   "status": "Open"
+  }
+ ],
+ "days": [
+  {
+   "date": "2026-12-17",
+   "label": "Thu 12/17",
+   "total": 0,
+   "posts": []
+  },
+  {
+   "date": "2026-12-18",
+   "label": "Fri 12/18",
+   "total": 3,
+   "posts": [
     {
-      "sev": "Urgent",
-      "when": "Thu 12/17 1:00 PM ET",
-      "acct": "IG VV Tips",
-      "post": "Alaska Shore Things not cheap meme",
-      "issue": "JC collab tag missing (August repost)",
-      "fix": "Add jasoncartertravel as IG collaborator, keep time",
-      "owner": "Kathleen",
-      "status": "Open",
-      "card": "https://app.notion.com/p/43998db6692b815e83bdef61c3a49122"
-    },
-    {
-      "sev": "Urgent",
-      "when": "Fri 12/18 11:30 AM ET",
-      "acct": "IG VV Tips",
-      "post": "Gunbae menu overhauled carousel",
-      "issue": "JC collab tag missing (September repost)",
-      "fix": "Add jasoncartertravel as IG collaborator, keep time",
-      "owner": "Kathleen",
-      "status": "Open",
-      "card": "https://app.notion.com/p/43998db6692b815e83bdef61c3a49122"
+     "time": "11:30 AM",
+     "text": "Gunbae menu overhauled carousel",
+     "where": [
+      "IG VV Tips",
+      "FB Christine Lozada",
+      "FB VV Travel Tips"
+     ]
     }
-  ],
-  "days": [
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "label": "Sat 12/19",
+   "total": 7,
+   "posts": [
     {
-      "date": "2026-12-17",
-      "label": "Thu 12/17",
-      "total": 7,
-      "posts": [
-        {"time": "10:00 AM", "text": "Virgin Voyages loyalty perks explained", "where": ["IG VV Tips", "TT jasoncartertravel", "FB Christine Lozada", "TT heychristinelozada", "FB VV Travel Tips", "TT vvcruisetips"]},
-        {"time": "1:00 PM", "text": "Alaska Shore Things are not cheap meme", "where": ["IG VV Tips"]}
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "label": "Fri 12/18",
-      "total": 3,
-      "posts": [
-        {"time": "11:30 AM", "text": "Gunbae did not tweak, they overhauled", "where": ["IG VV Tips", "FB Christine Lozada", "FB VV Travel Tips"]}
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "label": "Sat 12/19",
-      "total": 7,
-      "posts": [
-        {"time": "11:30 AM", "text": "How much VV deals have shrunk", "where": ["IG VV Tips", "TT jasoncartertravel", "FB Jason Carter", "FB Christine Lozada", "TT heychristinelozada", "FB VV Travel Tips", "TT vvcruisetips"]}
-      ]
+     "time": "11:30 AM",
+     "text": "How much VV deals have shrunk",
+     "where": [
+      "IG VV Tips",
+      "TT jasoncartertravel",
+      "FB Jason Carter",
+      "FB Christine Lozada",
+      "TT heychristinelozada",
+      "FB VV Travel Tips",
+      "TT vvcruisetips"
+     ]
     }
-  ]
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "label": "Sun 12/20",
+   "total": 5,
+   "posts": [
+    {
+     "time": "12:20 PM",
+     "text": "Tableside service cruise dining clip",
+     "where": [
+      "IG VV Tips",
+      "FB Christine Lozada",
+      "TT heychristinelozada",
+      "FB VV Travel Tips",
+      "TT vvcruisetips"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "label": "Mon 12/21",
+   "total": 10,
+   "posts": [
+    {
+     "time": "11:30 AM",
+     "text": "Ice cream and pizza hours clip",
+     "where": [
+      "IG VV Tips",
+      "FB Christine Lozada",
+      "TT heychristinelozada",
+      "FB VV Travel Tips",
+      "TT vvcruisetips"
+     ]
+    },
+    {
+     "time": "1:00 PM",
+     "text": "No drinks package, Bar Tab explained",
+     "where": [
+      "IG VV Tips",
+      "TT jasoncartertravel",
+      "FB Jason Carter",
+      "FB VV Travel Tips",
+      "TT vvcruisetips"
+     ]
+    }
+   ]
+  }
+ ]
 }
