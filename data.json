@@ -1,40 +1,40 @@
 {
- "asof": "2026-12-16",
- "updated": "2026-12-16T15:45:00Z",
- "updated_by": "Claude, Sophia EOD 12/16",
- "note": "6 asks are due by Fri 12/18, before Kath and Leoven's break: the Groups page pick and the Canva email (Thu 12/17), the Worth It raw files (Thu 12/17), then the giveaway samples, the email workflow and the welcome series (Fri 12/18). The Wake goes live Thu 12/17. Test Kitchen V4 is with Fred for 4 small fixes, live Wed 12/23.",
+ "asof": "2026-12-18",
+ "updated": "2026-12-18T13:15:00Z",
+ "updated_by": "Sophia via Claude, EOD 12/18",
+ "note": "Kath and Leoven's last week is set: their non-urgent cards moved to Jan 5 and 6, so only December work is left before Tue 12/22. Still with you: the FB group membership questions (only your profile can set them), which Explora sailing you're on (by Sat 12/19), the Canva account email, the email workflow, the welcome series and Pink Agave's go-live. Done today: Giveaway #8 samples and the reused giveaway video OK'd, Cheapest Sailings scheduled for 1 PM ET, Test Kitchen V4 with you, Fred's outro file on Drive.",
  "decisions": [
   {
-   "ask": "Urgent, by Thu 12/17: Groups page, pick Option A (Kath and Leoven build it themselves in Magnolia, about an hour) or Option B (Sophia's mockup turned into WordPress blocks they paste in, about 30 minutes). Sophia's pick: B. The build is due Fri 12/18, before their break",
+   "ask": "URGENT: set the Facebook group's membership questions from your own profile. Ven and Kath can't, Facebook only lets a group admin's personal profile do it",
    "urgency": "High",
-   "type": "Decision",
-   "due": "2026-12-17",
-   "card": "https://app.notion.com/p/43898db6692b816aa3c8f63756ff6990",
-   "item": "https://claude.ai/artifact/XYSH6W5wUDtnF1yCnpPJh3"
+   "type": "Question",
+   "due": "2026-12-18",
+   "card": "https://app.notion.com/p/43998db6692b81c79188ee8f9679bb2c",
+   "item": "https://app.notion.com/p/43998db6692b81be96d6e1d46ed200ee"
   },
   {
-   "ask": "By Thu 12/17: which email is the Virgin Voyages Canva account under? Ven needs it to finish the Canva x VV training card",
+   "ask": "Explora: which sailing are you on (ship and date), and is JC booking it? The Explora playbook starts as soon as we know",
+   "urgency": "High",
+   "type": "Question",
+   "due": "2026-12-19",
+   "card": "https://app.notion.com/p/43998db6692b81c4b14cc892af590206",
+   "item": "https://app.notion.com/p/43998db6692b8150b9d0d5d5cc103256"
+  },
+  {
+   "ask": "Answer Bank: download the Facebook comments and messages exports for the Christine Lozada and VV Tips pages from your login (the team account can't see them)",
+   "urgency": "Medium",
+   "type": "Question",
+   "due": "2026-12-23",
+   "card": "https://app.notion.com/p/43998db6692b8154b867e997d4159d8c",
+   "item": "https://app.notion.com/p/43998db6692b8154b867e997d4159d8c"
+  },
+  {
+   "ask": "Overdue (was Thu 12/17): which email is the Virgin Voyages Canva account under? Ven needs it to finish the Canva x VV training card",
    "urgency": "High",
    "type": "Question",
    "due": "2026-12-17",
    "card": "https://app.notion.com/p/43898db6692b81669068d55c00d1a140",
    "item": "https://app.notion.com/p/42a98db6692b81e1911ecc09d670c2b6"
-  },
-  {
-   "ask": "New, by Thu 12/17: Worth It reels, upload the raw 12/4 green-screen files (zz Talking / 1. SHOT 12.4.26) and the worth-it-or-overrated edit files to the Worth It Drive folder, so Sophia can re-cut all 10 by Fri 12/18",
-   "urgency": "High",
-   "type": "Question",
-   "due": "2026-12-17",
-   "card": "https://app.notion.com/p/43898db6692b810f9a99f7d16f762d9c",
-   "item": "https://app.notion.com/p/43398db6692b811a8c4bfba2a4b14244"
-  },
-  {
-   "ask": "By Fri 12/18: Giveaway #8 carousel and singles samples, OK or what to change? Kath schedules the carousel for Mon 12/21 after your yes",
-   "urgency": "High",
-   "type": "Review",
-   "due": "2026-12-18",
-   "card": "https://app.notion.com/p/43898db6692b81178b39f82d6f7e0323",
-   "item": "https://app.notion.com/p/43898db6692b81178b39f82d6f7e0323"
   },
   {
    "ask": "By Fri 12/18: email workflow proposal, OK the Kit connector (drafts only), decide the 12/28 biweekly, and OK the weekly starting Mon 1/18",
@@ -51,14 +51,6 @@
    "due": "2026-12-18",
    "card": "https://app.notion.com/p/43898db6692b81fb9578fae2484116c4",
    "item": "https://app.notion.com/p/43898db6692b81fb9578fae2484116c4"
-  },
-  {
-   "ask": "Give Kath and Ven back access to @virginvoyagestips Instagram in Meta Business Suite (your login or the verification code)",
-   "urgency": "High",
-   "type": "Question",
-   "due": "2026-12-11",
-   "card": "https://app.notion.com/p/43398db6692b812582b4ee974a007786",
-   "item": "https://app.notion.com/p/43398db6692b812582b4ee974a007786"
   },
   {
    "ask": "By Fri 12/18: Pink Agave, keep the Wed 12/30 go-live or move it to January? Nobody is on for the YouTube backend during Kath and Leoven's break",
@@ -269,7 +261,7 @@
    "r": "Kathleen and Leoven's work plan",
    "s": "In progress",
    "o": "Sophia",
-   "u": "Stop, pause and archive list applied 12/4; handover, calendars and Meta filters by Dec 18",
+   "u": "Kath's last week trimmed 12/18: non-urgent cards moved to Jan 5 and 6; Sophia covers 12/22 to 1/3",
    "url": "https://app.notion.com/p/42698db6692b816bb72fc21b7ad87829"
   },
   {
@@ -281,9 +273,9 @@
   },
   {
    "r": "Giveaway #8 (Mar 22 Brilliant Lady)",
-   "s": "In progress",
+   "s": "With the team",
    "o": "Sophia, Kathleen, Leoven",
-   "u": "Live since 11/23; launch carousel pinned on your FB Page after the sale",
+   "u": "OK'd 12/17. Kath schedules the 12/21, 12/28 and 1/4 posts by Tue 12/22",
    "url": "https://app.notion.com/p/41c98db6692b8167979adf962e379812"
   },
   {
@@ -311,7 +303,7 @@
    "r": "YouTube: lock the calendar, keep Fred on deadlines",
    "s": "With the team",
    "o": "Sophia, Fred",
-   "u": "Test Kitchen V3 checked 12/16, 4 small fixes with Fred for V4 (live 12/23). The Wake goes live Thu 12/17.",
+   "u": "Test Kitchen V4 with you (live Wed 12/23); Fred's outro file on Drive; editor trial notes go out next week",
    "url": "https://app.notion.com/p/41c98db6692b814ebeeedc6b210750c5"
   },
   {
@@ -1467,36 +1459,43 @@
    "t": "Before Kath and Leoven's break (out Tue 12/22)",
    "s": "Needs you",
    "c": "red",
-   "d": "6 answers keep their last week on track: Groups page pick and the Canva email (Thu 12/17), the Worth It raw files (Thu 12/17), then the giveaway samples, email workflow and welcome series (Fri 12/18). All in the Issues Log.",
+   "d": "Groups pick, Worth It files and giveaway samples are done, thank you. Still open: the Canva account email (overdue), email workflow, welcome series and Pink Agave's go-live. All in the Issues Log.",
    "url": "https://app.notion.com/p/41b98db6692b81b59ea1f9f0579922ab"
   },
   {
-   "t": "Every Dish at The Wake, live Thu 12/17",
-   "s": "On track",
-   "c": "ok",
-   "d": "Final is in and the YouTube backend is with Kathleen and Leoven.",
-   "url": "https://app.notion.com/p/3e098db6692b80eca725db6dd5cc818c"
+   "t": "Facebook group membership questions",
+   "s": "Needs you",
+   "c": "red",
+   "d": "Only your personal profile can set them. Until then new members join without us collecting anything.",
+   "url": "https://app.notion.com/p/43998db6692b81c79188ee8f9679bb2c"
   },
   {
    "t": "Test Kitchen, live Wed 12/23",
-   "s": "Tight",
+   "s": "With you",
    "c": "warn",
-   "d": "V3 checked 12/16: audio, 4K and 26 of 27 title slides done. 4 small fixes back to Fred (slide 14, behind-the-scenes shot, JC's pizza payoff, outro trim), all files in his folder. V4, then your final feedback, then the backend by Mon 12/21.",
+   "d": "V4 has all your V3 notes, -14 LUFS, 38:28. You're taking it from here with the XML. Fred's outro file is on Drive.",
    "url": "https://app.notion.com/p/3ee98db6692b81149218d6bb50eb8cbc"
   },
   {
-   "t": "Worth It or Overrated, first pass Fri 12/18",
-   "s": "Needs you",
-   "c": "red",
-   "d": "Sophia reviewed all 10. The re-cut needs the raw 12/4 files from your BIG BADASS drive, asked on the card.",
-   "url": "https://app.notion.com/p/43398db6692b811a8c4bfba2a4b14244"
-  },
-  {
-   "t": "Story Studio and the Groups page",
+   "t": "Worth It or Overrated, first pass Mon 12/21",
    "s": "On track",
    "c": "ok",
-   "d": "Story Studio prototype (Dinner or brunch at The Wake) is built; Kath reviews it and Leoven fills the story-carousel audit Thu 12/17. Groups skeleton build is due Fri 12/18 once you pick A or B.",
-   "url": "https://app.notion.com/p/41c98db6692b815caa17ebcf7d69c8bc"
+   "d": "Your raw clips and edit files are in. Sophia's first pass of all 10 is due Mon 12/21.",
+   "url": "https://app.notion.com/p/43898db6692b81dfa744c644935fc431"
+  },
+  {
+   "t": "Giveaway #8 posts",
+   "s": "On track",
+   "c": "ok",
+   "d": "Samples OK'd. Kath schedules Mon 12/21, 12/28 and 1/4 before her break; the reused Jan 2025 video runs Mon 2/8.",
+   "url": "https://app.notion.com/p/41c98db6692b8167979adf962e379812"
+  },
+  {
+   "t": "Groups page",
+   "s": "Moved",
+   "c": "warn",
+   "d": "Option B picked. Kath's Magnolia library errored and no group dates are set, so the build is Tue Jan 5.",
+   "url": "https://app.notion.com/p/43898db6692b815b9db4d5535e8428ea"
   }
  ],
  "videos": [
