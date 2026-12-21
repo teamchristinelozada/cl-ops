@@ -1,7 +1,7 @@
 {
   "asof": "2026-12-22",
-  "updated": "2026-12-21T16:43:26Z",
-  "updated_by": "Sophia via Claude, 12/22 refresh",
+  "updated": "2026-12-21T19:11:29Z",
+  "updated_by": "Sophia via Claude, 12/22 Canva update",
   "note": "Kath and Leoven's last day is today; they're out 12/23 to 1/3 and back Jan 4, with Sophia covering replies, daily checks and the 12/30 deal carousel. Answered since Friday: the Canva account email, welcome series, FB group questions and Giveaway #8 samples, and Pink Agave moved to Wed 1/6. Still with you: the 12/28 biweekly and email workflow, your Explora sailing, the Facebook exports by 12/23, Test Kitchen's backend before it goes live Wed 12/23, and the Wake and Already Booked blog drafts.",
   "decisions": [
     {
@@ -147,6 +147,14 @@
       "due": null,
       "card": "https://app.notion.com/p/41c98db6692b81e682f3e682b1fb7855",
       "item": "https://app.notion.com/p/3fe98db6692b81f6a4ddeb2f3c853680"
+    },
+    {
+      "ask": "Canva x VV verdict is in (worth it: nothing locked, keep their logo as is). Look at the 2-page side-by-side and say go or no-go on using VV templates in your style",
+      "urgency": "Low",
+      "type": "Decision",
+      "due": "2027-01-06",
+      "card": "https://app.notion.com/p/43d98db6692b810faabfd760b559bc94",
+      "item": "https://www.canva.com/design/DAHeYkeZR34/edit"
     }
   ],
   "schedule": [
@@ -311,13 +319,6 @@
       "url": "https://app.notion.com/p/41c98db6692b815caa17ebcf7d69c8bc"
     },
     {
-      "r": "Canva x Virgin Voyages: what we can customize",
-      "s": "In progress",
-      "o": "Sophia",
-      "u": "Account email answered 12/21 (whereintheworldiscl@); Ven finishes the training card",
-      "url": "https://app.notion.com/p/42a98db6692b81e1911ecc09d670c2b6"
-    },
-    {
       "r": "Fred's folders and Frame.io cleanup after go-live",
       "s": "In progress",
       "o": "Sophia",
@@ -417,8 +418,8 @@
     }
   ],
   "request_counts": {
-    "Waiting on Christine": 13,
-    "In progress": 11,
+    "Waiting on Christine": 14,
+    "In progress": 10,
     "With the team": 8,
     "Waiting on someone else": 3,
     "Not started": 7
