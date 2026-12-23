@@ -213,8 +213,8 @@
     },
     {
       "when": "2026-12-23",
-      "time": "1:00 PM",
-      "what": "Valiant Lady gym tour reel on 5 accounts",
+      "time": "2:00 PM",
+      "what": "$3,040 price drop reel on 7 accounts",
       "who": "Hootsuite",
       "kind": "live"
     },
@@ -248,6 +248,13 @@
       "when": "2026-12-25",
       "time": "11:30 AM",
       "what": "Pink Agave: what to order instead of the ribeye, on 3 accounts",
+      "who": "Hootsuite",
+      "kind": "live"
+    },
+    {
+      "when": "2026-12-25",
+      "time": "1:00 PM",
+      "what": "Valiant Lady gym tour reel on 5 accounts",
       "who": "Hootsuite",
       "kind": "live"
     },
@@ -1665,14 +1672,16 @@
       ]
     },
     {
-      "when": "2026-12-23T13:00",
-      "text": "A quick tour of the gym on Valiant Lady! 🛳️ Where would you start your workout?! On this side: - Towels and",
+      "when": "2026-12-23T14:00",
+      "text": "$3,040 price drop reel",
       "where": [
         "Instagram virginvoyagestips",
         "Facebook Christine Lozada",
-        "TikTok heychristinelozada",
         "Facebook VV Travel Tips",
-        "TikTok vvcruisetips"
+        "Facebook Jason Carter",
+        "TikTok heychristinelozada",
+        "TikTok vvcruisetips",
+        "TikTok jasoncartertravel"
       ]
     },
     {
@@ -1703,6 +1712,17 @@
         "Instagram virginvoyagestips",
         "Facebook Christine Lozada",
         "Facebook VV Travel Tips"
+      ]
+    },
+    {
+      "when": "2026-12-25T13:00",
+      "text": "A quick tour of the gym on Valiant Lady! 🛳️ Where would you start your workout?! On this side: - Towels and",
+      "where": [
+        "Instagram virginvoyagestips",
+        "Facebook Christine Lozada",
+        "TikTok heychristinelozada",
+        "Facebook VV Travel Tips",
+        "TikTok vvcruisetips"
       ]
     },
     {
