@@ -1,38 +1,46 @@
 {
-  "asof": "2026-12-22",
-  "updated": "2026-12-22T14:12:42Z",
-  "updated_by": "Sophia via Claude, 12/22 refresh",
-  "note": "Kath and Leoven are out 12/23 to 1/3 and back Mon Jan 4; Sophia covers replies and daily checks, and is off 12/24, 12/25, 12/31 and 1/1. Test Kitchen goes live Wed 12/23 and St. Maarten Wed 12/30, both at 9 AM ET, with both backends done. Needed from you by Wed 12/23: send or skip the 12/28 biweekly, and a quick time with Sophia for Instagram access.",
+  "asof": "2026-12-23",
+  "updated": "2026-12-23T14:50:35Z",
+  "updated_by": "Sophia via Claude, 12/23 refresh",
+  "note": "Test Kitchen is live. The 12/28 email is built in Kit and needs 3 quick answers from you before Monday. Both giveaway posts (12/28 and 1/4) are scheduled in the Facebook group and on YouTube Community. Sophia is off 12/24 and 12/25, back Mon 12/28; Leoven covers engagement 12/24.",
   "decisions": [
     {
-      "ask": "Send a biweekly on Mon 12/28, or skip it? Needed by Wed 12/23. Then OK the Kit connector (drafts only) and the weekly email from Mon 1/18",
+      "ask": "12/28 email: send your opening story, OK the End of Year Bonus, and say yes or no to the Travel tag",
       "urgency": "High",
       "type": "Decision",
-      "due": "2026-12-18",
-      "card": "https://app.notion.com/p/43898db6692b814184c9d22cc0207c0f",
-      "item": "https://app.notion.com/p/42c98db6692b8158b97acd68508595fa"
+      "due": "2026-12-27",
+      "card": "https://app.notion.com/p/43f98db6692b81cd9eddccf0b4755d05",
+      "item": "https://app.kit.com/campaigns/27813619/draft"
     },
     {
-      "ask": "Overdue (was Sat 12/19): which Explora sailing are you on (ship and date), and is JC booking it? The Explora playbook starts as soon as we know",
+      "ask": "TikTok login: send Sophia the code by Slack DM when you're online, so TikTok comments are covered during the break",
       "urgency": "High",
       "type": "Question",
-      "due": "2026-12-19",
+      "due": "2026-12-24",
+      "card": "https://app.notion.com/p/43f98db6692b81eb827bfcd7d9849ff6",
+      "item": "https://christinelozada.slack.com/archives/C0C19M9UYUW/p1798023650556739?thread_ts=1797948408.600129&cid=C0C19M9UYUW"
+    },
+    {
+      "ask": "Which Explora sailing are you on (ship and date), and is JC booking it? The Explora playbook starts as soon as we know",
+      "urgency": "High",
+      "type": "Question",
+      "due": "2026-12-30",
       "card": "https://app.notion.com/p/43998db6692b81c4b14cc892af590206",
       "item": "https://app.notion.com/p/43998db6692b8150b9d0d5d5cc103256"
     },
     {
-      "ask": "Test Kitchen goes live Wed 12/23, 9 AM ET: check Kath's YouTube backend (description, tags, captions, pinned comment) on the card before then",
-      "urgency": "High",
-      "type": "Review",
-      "due": "2026-12-23",
-      "card": "https://app.notion.com/p/43b98db6692b81b48baae6b5aef96d86",
-      "item": "https://app.notion.com/p/3ee98db6692b81149218d6bb50eb8cbc"
+      "ask": "Metricool: add team@ to the account with Virgin Voyages Tips, so Sophia can run your test Mon 12/28",
+      "urgency": "Medium",
+      "type": "Question",
+      "due": "2026-12-28",
+      "card": "https://app.notion.com/p/43f98db6692b81969250cc54b67a64e5",
+      "item": "https://christinelozada.slack.com/archives/C0CKQNKA2AD/p1798023419343999?thread_ts=1797827802.298129&cid=C0CKQNKA2AD"
     },
     {
       "ask": "Answer Bank: download the Facebook comments and messages exports for the Christine Lozada and VV Tips pages from your login (the team account can't see them)",
       "urgency": "Medium",
       "type": "Question",
-      "due": "2026-12-23",
+      "due": "2027-01-05",
       "card": "https://app.notion.com/p/43998db6692b8154b867e997d4159d8c",
       "item": "https://app.notion.com/p/40698db6692b81cea24bf67712e1e398"
     },
@@ -53,14 +61,6 @@
       "item": "https://app.notion.com/p/3e898db6692b80b3a0c0cc421b105eec"
     },
     {
-      "ask": "Deep Blue Extras short (Sun 1/3, 1 PM ET) shows a cabin number on the welcome letter: OK to post, or pull it so Fred blurs it?",
-      "urgency": "Medium",
-      "type": "Decision",
-      "due": "2027-01-02",
-      "card": "https://app.notion.com/p/43e98db6692b8133b3c6c89807b71a60",
-      "item": "https://drive.google.com/file/d/1xfJumb-8l6RFsw3B09EFsW0GzmI6tQdY/view"
-    },
-    {
       "ask": "The Wake blog draft passed QA and has the video embed: give it your final read so it can publish",
       "urgency": "Medium",
       "type": "Review",
@@ -75,6 +75,30 @@
       "due": "2027-01-28",
       "card": "https://app.notion.com/p/43998db6692b81638578dfb9a194b976",
       "item": "https://docs.google.com/document/d/1kCaMMntJMaPREVf2qd3bxr27wo-ztYsp26qVPA79E8k/edit"
+    },
+    {
+      "ask": "Welcome email 1: OK the new wording for the sailings link. Kath changes it Mon 1/4",
+      "urgency": "Low",
+      "type": "Decision",
+      "due": "2027-01-04",
+      "card": "https://app.notion.com/p/43f98db6692b811d8ef4ca447d10e3f5",
+      "item": "https://christinelozada.slack.com/archives/C0BKS3D2D1C/p1798024471705219?thread_ts=1796335085.467759&cid=C0BKS3D2D1C"
+    },
+    {
+      "ask": "Celebrity Embarkation Tips: leave your notes on Kevin's first edit (8 min). After the holidays is fine",
+      "urgency": "Low",
+      "type": "Review",
+      "due": null,
+      "card": "https://app.notion.com/p/43f98db6692b81ceb160e1ef43b1112f",
+      "item": "https://app.frame.io/project/edbb4cad-c231-4e4f-8875-c38298341fcd/view/6eefd6ab-cd4f-4b15-bf34-8d630c5b628b"
+    },
+    {
+      "ask": "Sound Project: are Fred's 14 sorted sound folders enough, or do you want one small project with a sound on each title style?",
+      "urgency": "Low",
+      "type": "Decision",
+      "due": null,
+      "card": "https://app.notion.com/p/43698db6692b8148a3fbe9315234d696",
+      "item": "https://app.notion.com/p/3f598db6692b8122aba3dc861f6fbf75"
     },
     {
       "ask": "VV packlist redesign in Canva passed QA: OK it or note changes on the card",
@@ -128,7 +152,7 @@
       "ask": "JC's number: check your hello@ signature and saved templates for the old 762 number, then reply 'done' (1 minute)",
       "urgency": "Low",
       "type": "Question",
-      "due": "2026-12-04",
+      "due": "2026-12-30",
       "card": "https://app.notion.com/p/42a98db6692b817594b9e51adc50c793",
       "item": "https://app.notion.com/p/42698db6692b819d90b5cf34e500cc98"
     },
@@ -163,46 +187,9 @@
       "due": null,
       "card": "https://app.notion.com/p/41c98db6692b81e682f3e682b1fb7855",
       "item": "https://app.notion.com/p/3fe98db6692b81f6a4ddeb2f3c853680"
-    },
-    {
-      "ask": "Canva x VV verdict is in (worth it: nothing locked, keep their logo as is). Look at the 2-page side-by-side and say go or no-go on using VV templates in your style",
-      "urgency": "Low",
-      "type": "Decision",
-      "due": "2027-01-06",
-      "card": "https://app.notion.com/p/43d98db6692b810faabfd760b559bc94",
-      "item": "https://www.canva.com/design/DAHeYkeZR34/edit"
     }
   ],
   "schedule": [
-    {
-      "when": "2026-12-22",
-      "time": "All day",
-      "what": "Kath and Leoven's last day before the break. Fred's Sound XML template due",
-      "who": "Kathleen, Leoven, Fred",
-      "link": "https://app.notion.com/p/3f598db6692b8122aba3dc861f6fbf75"
-    },
-    {
-      "when": "2026-12-22",
-      "time": "10:00 AM",
-      "what": "Giveaway #8 carousel in the Facebook group",
-      "who": "Kathleen",
-      "kind": "live",
-      "link": "https://app.notion.com/p/41d98db6692b81d698aaddf2d1f5ac1c"
-    },
-    {
-      "when": "2026-12-22",
-      "time": "11:30 AM",
-      "what": "Christmas on Virgin Voyages reel on 5 accounts",
-      "who": "Hootsuite",
-      "kind": "live"
-    },
-    {
-      "when": "2026-12-22",
-      "time": "1:00 PM",
-      "what": "Ariya order on Valiant Lady reel on 5 accounts",
-      "who": "Hootsuite",
-      "kind": "live"
-    },
     {
       "when": "2026-12-23",
       "time": "All day",
@@ -212,7 +199,7 @@
     {
       "when": "2026-12-23",
       "time": "9:00 AM",
-      "what": "YouTube: Test Kitchen, MOST HATED Virgin Voyages Restaurant goes live",
+      "what": "YouTube: Test Kitchen, MOST HATED Virgin Voyages Restaurant is live",
       "who": "Kathleen",
       "kind": "live",
       "link": "https://app.notion.com/p/3ee98db6692b81149218d6bb50eb8cbc"
@@ -234,8 +221,8 @@
     {
       "when": "2026-12-24",
       "time": "All day",
-      "what": "Sophia off (also 12/25, 12/31 and 1/1)",
-      "who": "Sophia"
+      "what": "Sophia off 12/24 and 12/25 (also 12/31 and 1/1). Leoven covers engagement today",
+      "who": "Sophia, Leoven"
     },
     {
       "when": "2026-12-24",
@@ -263,13 +250,6 @@
       "what": "Pink Agave: what to order instead of the ribeye, on 3 accounts",
       "who": "Hootsuite",
       "kind": "live"
-    },
-    {
-      "when": "2026-12-26",
-      "time": "All day",
-      "what": "Fred: Pink Agave V2 due",
-      "who": "Fred",
-      "link": "https://app.notion.com/p/3ee98db6692b8165903acc1eb4d42328"
     },
     {
       "when": "2026-12-26",
@@ -302,13 +282,6 @@
     {
       "when": "2026-12-28",
       "time": "All day",
-      "what": "Giveaway #8 weekly post: you post through Metricool, Sophia adds the FB group and YouTube Community",
-      "who": "Christine, Sophia",
-      "link": "https://app.notion.com/p/41c98db6692b8167979adf962e379812"
-    },
-    {
-      "when": "2026-12-28",
-      "time": "All day",
       "what": "Build the Wed 12/30 deal carousel (Sophia schedules it while Kath is out)",
       "who": "Sophia",
       "link": "https://app.notion.com/p/3e498db6692b8135a7d3f139cf9775db"
@@ -316,16 +289,30 @@
     {
       "when": "2026-12-28",
       "time": "All day",
-      "what": "Biweekly email slot: send or skip is still your call, needed by Wed 12/23",
-      "who": "Christine",
-      "link": "https://app.notion.com/p/43898db6692b814184c9d22cc0207c0f"
+      "what": "Kevin: Grand Turk first edit due",
+      "who": "Kevin",
+      "link": "https://app.notion.com/p/3f098db6692b8124b40bc2a282d771bb"
     },
     {
       "when": "2026-12-28",
       "time": "All day",
-      "what": "Kevin: Grand Turk first edit due",
-      "who": "Kevin",
-      "link": "https://app.notion.com/p/3f098db6692b8124b40bc2a282d771bb"
+      "what": "12/28 email: built in Kit, goes out once you've answered and scheduled it",
+      "who": "Christine, Sophia",
+      "link": "https://app.notion.com/p/43f98db6692b81cd9eddccf0b4755d05"
+    },
+    {
+      "when": "2026-12-28",
+      "time": "10:00 AM",
+      "what": "Christine and Sophia meeting",
+      "who": "Christine, Sophia"
+    },
+    {
+      "when": "2026-12-28",
+      "time": "1:00 PM",
+      "what": "Giveaway #8 Beach Club video in the Facebook group and image on YouTube Community. You post the other accounts",
+      "who": "Sophia, Christine",
+      "kind": "live",
+      "link": "https://app.notion.com/p/41c98db6692b8167979adf962e379812"
     },
     {
       "when": "2026-12-28",
@@ -339,15 +326,22 @@
       "time": "8:00 PM",
       "what": "Weekly git push (team workspace sync)",
       "who": "Christine"
+    },
+    {
+      "when": "2026-12-29",
+      "time": "All day",
+      "what": "Kevin: Celebrity Ship Tour final fixes due",
+      "who": "Kevin",
+      "link": "https://app.notion.com/p/3ed98db6692b8091ab31c037cd65956d"
     }
   ],
   "requests": [
     {
-      "r": "Hootsuite or Metricool: decide before Hootsuite renews",
+      "r": "Canva x Virgin Voyages templates in your style",
       "s": "In progress",
       "o": "Sophia",
-      "u": "Renewal date still to confirm, then a Metricool test on the same jobs",
-      "url": "https://app.notion.com/p/41c98db6692b81328b08c4e67cd92071"
+      "u": "You said go 12/22; Sophia builds real posts from them next",
+      "url": "https://app.notion.com/p/42a98db6692b81e1911ecc09d670c2b6"
     },
     {
       "r": "JC's Instagram: collab posts and booking inquiries reach JC",
@@ -362,13 +356,6 @@
       "o": "Sophia, Christine",
       "u": "Last co-work 12/3; next one not set",
       "url": "https://app.notion.com/p/41c98db6692b81d5bfdec931a2e47fe8"
-    },
-    {
-      "r": "Email workflow: Sophia builds, Kathleen QAs",
-      "s": "In progress",
-      "o": "Sophia, Kathleen",
-      "u": "Waiting on your call for the 12/28 biweekly; welcome series is in Sophia's QA",
-      "url": "https://app.notion.com/p/42198db6692b8166911cec3295654abc"
     },
     {
       "r": "Kathleen and Leoven's work plan",
@@ -402,14 +389,14 @@
       "r": "Worth It or Overrated: first pass of the edit (10 reels)",
       "s": "In progress",
       "o": "Sophia",
-      "u": "First pass was due Mon 12/21, not finished yet",
+      "u": "1 of 10 done (Bottomless Brunch, in Drive); the other 9 are due Wed 12/30",
       "url": "https://app.notion.com/p/43898db6692b81dfa744c644935fc431"
     },
     {
       "r": "Costa Rica Opus Clips: plan the launch",
       "s": "In progress",
       "o": "Sophia",
-      "u": "Plan was due Mon 12/21, not finished yet; next on Sophia's list",
+      "u": "On hold per your note; plan moves to Mon 1/11",
       "url": "https://app.notion.com/p/43898db6692b81f680b1d4336f34473e"
     },
     {
@@ -458,7 +445,7 @@
       "r": "Giveaway #8 (Mar 22 Brilliant Lady)",
       "s": "With the team",
       "o": "Sophia, Kathleen, Leoven",
-      "u": "You post 12/28 and 1/4 via Metricool; Sophia covers the FB group and YouTube Community",
+      "u": "12/28 and 1/4 are scheduled in the FB group and YouTube Community; 1/11 comes to you by Tue 1/5",
       "url": "https://app.notion.com/p/41c98db6692b8167979adf962e379812"
     },
     {
@@ -479,7 +466,7 @@
       "r": "YouTube calendar and editor deadlines",
       "s": "With the team",
       "o": "Sophia, Fred",
-      "u": "Test Kitchen live 12/23, St. Maarten 12/30 (backends done), Pink Agave 1/6",
+      "u": "Test Kitchen live, St. Maarten 12/30, Pink Agave 1/6 (you have the edit)",
       "url": "https://app.notion.com/p/41c98db6692b814ebeeedc6b210750c5"
     },
     {
@@ -512,8 +499,8 @@
     }
   ],
   "request_counts": {
-    "Waiting on Christine": 12,
-    "In progress": 13,
+    "Waiting on Christine": 13,
+    "In progress": 12,
     "With the team": 8,
     "Waiting on someone else": 3,
     "Not started": 6
@@ -746,9 +733,9 @@
       "url": "https://app.notion.com/p/41d98db6692b81d698aaddf2d1f5ac1c"
     },
     {
-      "n": "Welcome series: apply the 7 approved changes in Kit",
+      "n": "Welcome series: 7 changes live and QA'd, 3 small fixes for 1/4",
       "b": "Kathleen's Tasks",
-      "s": "Sophia QA",
+      "s": "To do",
       "p": [
         "Kathleen"
       ],
@@ -848,16 +835,6 @@
       ],
       "due": "2026-12-17",
       "url": "https://app.notion.com/p/43898db6692b81d1892cc6bd43c2f1d0"
-    },
-    {
-      "n": "YOUTUBE BACKEND: Test Kitchen (live Wed 12/23)",
-      "b": "Kathleen's Tasks",
-      "s": "Christine",
-      "p": [
-        "Kathleen"
-      ],
-      "due": "2026-12-21",
-      "url": "https://app.notion.com/p/43b98db6692b81b48baae6b5aef96d86"
     },
     {
       "n": "BLOG BUILD: Already Booked Virgin Voyages? How to Still Get the Sale",
@@ -967,7 +944,7 @@
       "p": [
         "Sophia"
       ],
-      "due": "2026-12-21",
+      "due": "2026-12-30",
       "url": "https://app.notion.com/p/43398db6692b811a8c4bfba2a4b14244"
     },
     {
@@ -1017,7 +994,7 @@
       "p": [
         "Sophia"
       ],
-      "due": "2026-12-21",
+      "due": "2027-01-11",
       "url": "https://app.notion.com/p/43698db6692b8137bbaae71d177edeb8"
     },
     {
@@ -1155,9 +1132,9 @@
       "url": "https://app.notion.com/p/43398db6692b814989b2f4757efafc5d"
     },
     {
-      "n": "Celebrity Embarkation Tips: Kevin first edit due Mon 12/21",
+      "n": "Celebrity Embarkation Tips: Kevin's first edit is in, waiting on your notes",
       "b": "YouTube Videos",
-      "s": "Doing",
+      "s": "Christine",
       "p": [
         "Sophia",
         "Kevin"
@@ -1176,16 +1153,6 @@
       "url": "https://app.notion.com/p/36398db6692b81f097e9fac4f9c71368"
     },
     {
-      "n": "Test Kitchen | MOST HATED Virgin Voyages Restaurant! (live 12/23): Backend done 12/21, scheduled 9 AM ET",
-      "b": "YouTube Videos",
-      "s": "Doing",
-      "p": [
-        "Kathleen"
-      ],
-      "due": "2026-12-21",
-      "url": "https://app.notion.com/p/3ee98db6692b81149218d6bb50eb8cbc"
-    },
-    {
       "n": "St. Maarten Cruise Port: What to Know! (live 12/30): Backend done 12/22, scheduled 9 AM ET",
       "b": "YouTube Videos",
       "s": "Doing",
@@ -1196,13 +1163,11 @@
       "url": "https://app.notion.com/p/3e898db6692b80b3a0c0cc421b105eec"
     },
     {
-      "n": "Every dish at Virgin Voyages Pink Agave! (live 1/6): Fred B-roll second look (V2)",
+      "n": "Every dish at Virgin Voyages Pink Agave! (live 1/6): you have the edit from V1",
       "b": "YouTube Videos",
-      "s": "Doing",
-      "p": [
-        "Fred"
-      ],
-      "due": "2026-12-26",
+      "s": "Christine",
+      "p": [],
+      "due": "2027-01-06",
       "url": "https://app.notion.com/p/3ee98db6692b8165903acc1eb4d42328"
     },
     {
@@ -1216,9 +1181,9 @@
       "url": "https://app.notion.com/p/43c98db6692b81b9a852f4dd4ad90918"
     },
     {
-      "n": "Sound Project: Fred's sound XML template, promised for 12/22",
+      "n": "Sound Project: Fred's folders and XML are in, one question for you",
       "b": "YouTube Videos",
-      "s": "Doing",
+      "s": "Christine",
       "p": [
         "Fred"
       ],
@@ -1281,11 +1246,6 @@
       "n": "Hootsuite YouTube 2027 webinar one-pager",
       "why": "Was due 12/16; the request row has no update since 12/14",
       "url": "https://app.notion.com/p/42398db6692b8129a1e5bfe89c997f93"
-    },
-    {
-      "n": "Overdue on Sophia's board",
-      "why": "Worth It first pass and the Costa Rica clips plan (both due 12/21), and the Story Studio proposal (due 12/18)",
-      "url": "https://app.notion.com/p/43298db6692b81e0b4f9c4bf35f7dbfb"
     }
   ],
   "weekly": [
@@ -1696,28 +1656,6 @@
   ],
   "posts": [
     {
-      "when": "2026-12-22T11:30",
-      "text": "Virgin Voyages at Christmas is a whole vibe 🎄 Would you spend the holidays at sea? A few things you might see",
-      "where": [
-        "Instagram virginvoyagestips",
-        "Facebook Christine Lozada",
-        "TikTok heychristinelozada",
-        "Facebook VV Travel Tips",
-        "TikTok vvcruisetips"
-      ]
-    },
-    {
-      "when": "2026-12-22T13:00",
-      "text": "My Ariya order on Valiant Lady! 🛳️ Which one would you order first?! Starters: - I've had every item, but",
-      "where": [
-        "Instagram virginvoyagestips",
-        "Facebook Christine Lozada",
-        "TikTok heychristinelozada",
-        "Facebook VV Travel Tips",
-        "TikTok vvcruisetips"
-      ]
-    },
-    {
       "when": "2026-12-23T11:00",
       "text": "Virgin Voyages does special holiday dishes at the restaurants 🎄 Which one are you ordering first? A few",
       "where": [
@@ -1846,18 +1784,18 @@
   ],
   "priorities": [
     {
-      "t": "Two quick answers by Wed 12/23",
+      "t": "12/28 email: 3 quick answers",
       "s": "Needs you",
       "c": "red",
-      "d": "Send or skip the Mon 12/28 biweekly, and a quick time with Sophia for Instagram access, so comments and DMs are covered.",
-      "url": "https://app.notion.com/p/43898db6692b814184c9d22cc0207c0f"
+      "d": "Your opening story, the End of Year Bonus, and the Travel tag. The rest is built in Kit and QA'd.",
+      "url": "https://app.notion.com/p/43f98db6692b81cd9eddccf0b4755d05"
     },
     {
-      "t": "Test Kitchen, live Wed 12/23, 9 AM ET",
-      "s": "With you",
-      "c": "warn",
-      "d": "Backend is done and scheduled. Give it a last look on the card before it goes live.",
-      "url": "https://app.notion.com/p/43b98db6692b81b48baae6b5aef96d86"
+      "t": "TikTok login code",
+      "s": "Needs you",
+      "c": "red",
+      "d": "The last account Sophia needs for the holiday engagement cover.",
+      "url": "https://app.notion.com/p/43f98db6692b81eb827bfcd7d9849ff6"
     },
     {
       "t": "St. Maarten, live Wed 12/30, 9 AM ET",
@@ -1881,21 +1819,14 @@
       "url": "https://app.notion.com/p/3e498db6692b8135a7d3f139cf9775db"
     },
     {
-      "t": "Pink Agave, live Wed 1/6",
-      "s": "On track",
+      "t": "Worth It reels, due Wed 12/30",
+      "s": "In progress",
       "c": "ok",
-      "d": "V1 is QA'd and the notes are with Fred. V2 is due Sat 12/26.",
-      "url": "https://app.notion.com/p/3ee98db6692b8165903acc1eb4d42328"
+      "d": "Bottomless Brunch re-cut is in Drive. The other 9 are next.",
+      "url": "https://app.notion.com/p/43398db6692b811a8c4bfba2a4b14244"
     }
   ],
   "videos": [
-    {
-      "n": "Test Kitchen: MOST HATED Virgin Voyages Restaurant!",
-      "live": "2026-12-23",
-      "stage": "Backend done, scheduled 9 AM ET",
-      "who": "Kathleen",
-      "url": "https://app.notion.com/p/3ee98db6692b81149218d6bb50eb8cbc"
-    },
     {
       "n": "St. Maarten Cruise Port: What to Know!",
       "live": "2026-12-30",
@@ -1906,8 +1837,8 @@
     {
       "n": "Every dish at Pink Agave",
       "live": "2027-01-06",
-      "stage": "V1 QA'd; Fred's V2 due Sat 12/26",
-      "who": "Fred",
+      "stage": "You're taking over the edit from V1",
+      "who": "Christine",
       "url": "https://app.notion.com/p/3ee98db6692b8165903acc1eb4d42328"
     },
     {
@@ -1934,7 +1865,7 @@
     {
       "n": "Celebrity Embarkation Tips",
       "live": null,
-      "stage": "Kevin's first edit was due Mon 12/21",
+      "stage": "First edit is in and checked; waiting on your notes",
       "who": "Kevin",
       "url": "https://app.notion.com/p/43498db6692b818fb342d16cdd75fb1b"
     },
@@ -1948,7 +1879,7 @@
     {
       "n": "Sound project: Fred's sound XML template",
       "live": null,
-      "stage": "Fred promised it for Tue 12/22",
+      "stage": "Folders and XML delivered 12/23; one question for you",
       "who": "Fred",
       "url": "https://app.notion.com/p/3f598db6692b8122aba3dc861f6fbf75"
     }
@@ -1967,7 +1898,7 @@
     {
       "when": "2026-12-09",
       "what": "Welcome email series (7 emails)",
-      "status": "Your 7 changes are in Kit (Kath, 12/22); Sophia's final QA is next"
+      "status": "All 7 changes live and QA'd 12/23; 3 small fixes for Kath Mon 1/4"
     },
     {
       "when": "2026-12-14",
@@ -1977,7 +1908,7 @@
     {
       "when": "2026-12-28",
       "what": "Biweekly email",
-      "status": "Send or skip? Your call by Wed 12/23"
+      "status": "Built in Kit and QA'd, not scheduled. Needs your 3 answers"
     }
   ],
   "links": {
@@ -2410,7 +2341,7 @@
   ],
   "week": {
     "label": "Week of Dec 21: team break starts 12/23",
-    "focus": "Test Kitchen live Wed 12/23, then replies, daily checks and posting run on Sophia's cover until Jan 4.",
+    "focus": "Test Kitchen is live. Replies, daily checks and posting run on Sophia's cover until Jan 4.",
     "stats": []
   },
   "playbooks": {
