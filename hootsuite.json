@@ -1,42 +1,13 @@
 {
-  "checked_at": "2026-12-23T07:11:48Z",
+  "checked_at": "2026-12-24T08:52:32Z",
   "by": "Claude, daily Hootsuite check",
-  "window": "Wed 12/23 to Fri 12/25 (Eastern)",
-  "next_check": "Thu 12/24 10:00 AM Manila (Wed 12/23 9:00 PM ET)",
-  "summary": "All clear through Christmas Day. No rule breaks, no feed-look flags.",
+  "window": "Thu 12/24 to Sat 12/26 (Eastern)",
+  "next_check": "Fri 12/25 10:00 AM Manila (Thu 12/24 9:00 PM ET)",
+  "summary": "All clear through Saturday. No rule breaks, no feed-look flags.",
   "card": "https://app.notion.com/p/42c98db6692b813fb8e0f7b64180d28c",
   "loom": "https://www.loom.com/share/0df3a013403e45f49789b9c8ffcf7eed",
   "flags": [],
   "days": [
-    {
-      "date": "2026-12-23",
-      "label": "Wed 12/23",
-      "total": 10,
-      "posts": [
-        {
-          "time": "11:00 AM",
-          "text": "Holiday dishes carousel, 7 slides",
-          "where": [
-            "IG VV Tips",
-            "FB Christine Lozada",
-            "FB VV Travel Tips"
-          ]
-        },
-        {
-          "time": "2:00 PM",
-          "text": "$3,040 price drop reel",
-          "where": [
-            "IG VV Tips",
-            "FB Christine Lozada",
-            "FB VV Travel Tips",
-            "FB Jason Carter",
-            "TikTok heychristinelozada",
-            "TikTok vvcruisetips",
-            "TikTok jasoncartertravel"
-          ]
-        }
-      ]
-    },
     {
       "date": "2026-12-24",
       "label": "Thu 12/24",
@@ -88,6 +59,35 @@
             "FB VV Travel Tips",
             "TikTok heychristinelozada",
             "TikTok vvcruisetips"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "label": "Sat 12/26",
+      "total": 10,
+      "posts": [
+        {
+          "time": "11:00 AM",
+          "text": "What night is Scarlet Night clip",
+          "where": [
+            "IG VV Tips",
+            "FB Christine Lozada",
+            "FB VV Travel Tips",
+            "TikTok heychristinelozada",
+            "TikTok vvcruisetips"
+          ]
+        },
+        {
+          "time": "1:00 PM",
+          "text": "Hawaii sold out reel with JC",
+          "where": [
+            "IG VV Tips",
+            "FB VV Travel Tips",
+            "FB Jason Carter",
+            "TikTok vvcruisetips",
+            "TikTok jasoncartertravel"
           ]
         }
       ]
