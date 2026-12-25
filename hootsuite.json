@@ -1,53 +1,60 @@
 {
-  "checked_at": "2026-12-24T08:52:32Z",
+  "checked_at": "2026-12-25T04:29:07Z",
   "by": "Claude, daily Hootsuite check",
-  "window": "Thu 12/24 to Sat 12/26 (Eastern)",
-  "next_check": "Fri 12/25 10:00 AM Manila (Thu 12/24 9:00 PM ET)",
-  "summary": "All clear through Saturday. No rule breaks, no feed-look flags.",
+  "window": "Fri 12/25 to Mon 12/28 (Eastern), weekend check",
+  "next_check": "Mon 12/28 10:00 AM Manila (Sun 12/27 9:00 PM ET)",
+  "summary": "Saturday is too full on VV Tips: 3 posts on Instagram, the last two 30 minutes apart. Friday, Sunday and Monday are clear.",
   "card": "https://app.notion.com/p/42c98db6692b813fb8e0f7b64180d28c",
   "loom": "https://www.loom.com/share/0df3a013403e45f49789b9c8ffcf7eed",
-  "flags": [],
-  "days": [
+  "flags": [
     {
-      "date": "2026-12-24",
-      "label": "Thu 12/24",
-      "total": 9,
-      "posts": [
-        {
-          "time": "11:00 AM",
-          "text": "Bingo with the Diva tips reel",
-          "where": [
-            "IG VV Tips",
-            "FB Christine Lozada",
-            "FB VV Travel Tips",
-            "TikTok heychristinelozada",
-            "TikTok vvcruisetips"
-          ]
-        },
-        {
-          "time": "5:00 PM",
-          "text": "Merry Christmas card",
-          "where": [
-            "IG VV Tips",
-            "FB Christine Lozada",
-            "FB VV Travel Tips",
-            "FB Jason Carter"
-          ]
-        }
-      ]
+      "sev": "Urgent",
+      "when": "Sat 12/26, 9:30 AM ET",
+      "acct": "IG VV Tips and FB VV Travel Tips",
+      "post": "Pink Agave order carousel",
+      "issue": "3 posts on each of these accounts Saturday. The limit is 2.",
+      "fix": "Move the carousel on both accounts to Fri 1/1, 3:00 PM ET. That day has 1 post now, so this makes 2, over the January goal of one a day.",
+      "owner": "Christine to OK, Sophia to arrange (Kathleen is off until Mon 1/4)",
+      "status": "Open"
     },
+    {
+      "sev": "Fix today",
+      "when": "Sat 12/26, 12:30 PM ET",
+      "acct": "IG VV Tips",
+      "post": "What night is Scarlet Night clip",
+      "issue": "Goes out 30 minutes before the Hawaii reel at 1:00 PM on the same account.",
+      "fix": "Set the Instagram copy to 11:00 AM ET, the same time as its Facebook and TikTok copies. Do this together with the Pink Agave move.",
+      "owner": "Christine to OK, Sophia to arrange (Kathleen is off until Mon 1/4)",
+      "status": "Open"
+    },
+    {
+      "sev": "Heads up",
+      "when": "Thu 12/24, 11:00 and 11:33 AM ET",
+      "acct": "TikTok vvcruisetips",
+      "post": "Bingo with the Diva tips reel",
+      "issue": "Hootsuite shows it sent twice, 33 minutes apart.",
+      "fix": "Check TikTok. If both are up, decide which copy to keep.",
+      "owner": "Christine",
+      "status": "Open"
+    }
+  ],
+  "days": [
     {
       "date": "2026-12-25",
       "label": "Fri 12/25",
-      "total": 8,
+      "total": 12,
       "posts": [
         {
-          "time": "11:30 AM",
-          "text": "Pink Agave order carousel, 6 slides",
+          "time": "9:00 AM",
+          "text": "Small gift Christmas meme reel",
           "where": [
             "IG VV Tips",
             "FB Christine Lozada",
-            "FB VV Travel Tips"
+            "FB VV Travel Tips",
+            "FB Jason Carter",
+            "TikTok heychristinelozada",
+            "TikTok vvcruisetips",
+            "TikTok jasoncartertravel"
           ]
         },
         {
@@ -66,11 +73,55 @@
     {
       "date": "2026-12-26",
       "label": "Sat 12/26",
-      "total": 10,
+      "total": 13,
       "posts": [
+        {
+          "time": "9:30 AM",
+          "text": "Pink Agave order carousel, 6 slides",
+          "where": [
+            "IG VV Tips",
+            "FB Christine Lozada",
+            "FB VV Travel Tips"
+          ]
+        },
         {
           "time": "11:00 AM",
           "text": "What night is Scarlet Night clip",
+          "where": [
+            "FB Christine Lozada",
+            "FB VV Travel Tips",
+            "TikTok heychristinelozada",
+            "TikTok vvcruisetips"
+          ]
+        },
+        {
+          "time": "12:30 PM",
+          "text": "What night is Scarlet Night clip",
+          "where": [
+            "IG VV Tips"
+          ]
+        },
+        {
+          "time": "1:00 PM",
+          "text": "Hawaii sold out reel with JC",
+          "where": [
+            "IG VV Tips",
+            "FB VV Travel Tips",
+            "FB Jason Carter",
+            "TikTok vvcruisetips",
+            "TikTok jasoncartertravel"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "label": "Sun 12/27",
+      "total": 10,
+      "posts": [
+        {
+          "time": "11:45 AM",
+          "text": "Rule #1: do what makes you happy",
           "where": [
             "IG VV Tips",
             "FB Christine Lozada",
@@ -81,11 +132,44 @@
         },
         {
           "time": "1:00 PM",
-          "text": "Hawaii sold out reel with JC",
+          "text": "CEO Nirmal card trick reel",
           "where": [
             "IG VV Tips",
+            "FB Christine Lozada",
+            "FB VV Travel Tips",
+            "TikTok heychristinelozada",
+            "TikTok vvcruisetips"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "label": "Mon 12/28",
+      "total": 14,
+      "posts": [
+        {
+          "time": "10:45 AM",
+          "text": "Giveaway: Beach Club at Bimini video",
+          "where": [
+            "IG VV Tips",
+            "FB Christine Lozada",
             "FB VV Travel Tips",
             "FB Jason Carter",
+            "TikTok heychristinelozada",
+            "TikTok vvcruisetips",
+            "TikTok jasoncartertravel"
+          ]
+        },
+        {
+          "time": "3:30 PM",
+          "text": "Thank you for the feedback reel",
+          "where": [
+            "IG VV Tips",
+            "FB Christine Lozada",
+            "FB VV Travel Tips",
+            "FB Jason Carter",
+            "TikTok heychristinelozada",
             "TikTok vvcruisetips",
             "TikTok jasoncartertravel"
           ]
