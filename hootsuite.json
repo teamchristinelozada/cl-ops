@@ -1,19 +1,29 @@
 {
-  "checked_at": "2026-12-28T05:42:30Z",
+  "checked_at": "2026-12-29T02:44:54Z",
   "by": "Claude, daily Hootsuite check",
   "window": "Mon 12/28 to Wed 12/30 (Eastern)",
-  "next_check": "Tue 12/29 10:00 AM Manila (Mon 12/28 9:00 PM ET)",
-  "summary": "No rule breaks in the queue Monday to Wednesday. Wednesday goes over the limit once the deal carousel is added, so one reel should move first.",
+  "next_check": "Wed 12/30 10:00 AM Manila (Tue 12/29 9:00 PM ET)",
+  "summary": "Monday's feedback reel is live 3 times on the vvcruisetips TikTok. Tuesday and Wednesday have no rule breaks; Wednesday still needs the deal carousel and one reel moved.",
   "card": "https://app.notion.com/p/42c98db6692b813fb8e0f7b64180d28c",
   "loom": "https://www.loom.com/share/0df3a013403e45f49789b9c8ffcf7eed",
   "flags": [
+    {
+      "sev": "Fix today",
+      "when": "Mon 12/28, 3:30 PM and twice at 3:38 PM ET",
+      "acct": "TikTok vvcruisetips",
+      "post": "Thank you for the feedback reel",
+      "issue": "The same video is live 3 times. The scheduled copy went out at 3:30 PM, then 2 more were sent from Hootsuite at 3:38 PM.",
+      "fix": "Keep the 3:30 PM copy and delete the two 3:38 PM copies in TikTok: https://www.tiktok.com/@vvcruisetips/video/7724456930663517460 and https://www.tiktok.com/@vvcruisetips/video/7724456909503237377",
+      "owner": "Christine to OK, Sophia to arrange (Kathleen is off until Mon 1/4)",
+      "status": "Open"
+    },
     {
       "sev": "Heads up",
       "when": "Wed 12/30, 11:00 AM ET",
       "acct": "IG VV Tips and FB VV Travel Tips",
       "post": "Cheapest Sailings deal carousel (not in Hootsuite yet)",
       "issue": "Planned for 11:00 AM but not scheduled yet. Adding it makes 3 posts on each of these accounts (limit is 2), 30 minutes before the sale quote reel.",
-      "fix": "Move the Extra Virgin reel (Wed 1:00 PM, all 5 accounts) to Thu 1/7, 1:00 PM ET, and give the carousel the Wed 1:00 PM slot. The sale quote reel stays at 11:30 AM.",
+      "fix": "Move the Extra Virgin reel (Wed 1:00 PM, all 5 accounts) to Wed 1/13, 1:00 PM ET, a day with nothing scheduled, and give the carousel the Wed 1:00 PM slot. The sale quote reel stays at 11:30 AM.",
       "owner": "Christine to OK, Sophia to arrange (Kathleen is off until Mon 1/4)",
       "status": "Open"
     },
@@ -23,7 +33,7 @@
       "acct": "IG VV Tips",
       "post": "Cabin tablet clip and late dining clip",
       "issue": "Both Instagram posts are clips cut from long videos. Tuesday is meme day.",
-      "fix": "Optional: move only the Instagram copy of the cabin tablet clip to Fri 1/1, 3:00 PM ET. Facebook and TikTok stay.",
+      "fix": "Optional, fine to leave. If you want a different look, move only the Instagram copy of the cabin tablet clip to an empty January day. Facebook and TikTok stay.",
       "owner": "Christine to OK, Sophia to arrange (Kathleen is off until Mon 1/4)",
       "status": "Open"
     }
@@ -32,7 +42,7 @@
     {
       "date": "2026-12-28",
       "label": "Mon 12/28",
-      "total": 14,
+      "total": 16,
       "posts": [
         {
           "time": "10:45 AM",
@@ -58,6 +68,13 @@
             "TikTok heychristinelozada",
             "TikTok vvcruisetips",
             "TikTok jasoncartertravel"
+          ]
+        },
+        {
+          "time": "3:38 PM",
+          "text": "Thank you feedback reel, 2 extra copies",
+          "where": [
+            "TikTok vvcruisetips"
           ]
         }
       ]
